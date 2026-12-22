@@ -425,7 +425,7 @@ export interface SiegeInForce {
   /** WHAT lasts: absent — the city gives `amount` more mana each day (the
    *  ramp); `forge` — its owner's relics cost `amount` less; `blessing` —
    *  every creature its owner casts arrives with a +amount/+amount counter. */
-  what?: 'forge' | 'blessing' | 'masons';
+  what?: 'forge' | 'blessing' | 'masons' | 'hostBuff';
   /** How: a `legendary` effect (a spell that stays in force — one per
    *  player), a plain `spell` (none in our set: a spell whose effect
    *  lasts is a Legendary Effect), a creature's `arrival`, `fallen` or `breach` line, its
@@ -1064,6 +1064,7 @@ export function siegeEffectForRole(effect: SiegeEffect, defending: boolean): str
     case 'frenzy':
     case 'attach':
     case 'attach keyword':
+    case 'hostBuff':
       return defending ? SIEGE_NO_HOST : null;
     case 'damage':
       return defending || effect.any || effect.mine ? null : SIEGE_NO_HOST;
@@ -1087,6 +1088,7 @@ export function siegeEffectForRole(effect: SiegeEffect, defending: boolean): str
     case 'relic mana':
     case 'income':
     case 'rebuildEachDusk':
+    case 'hostBuff':
       return null;
     case 'break':
       // the attacker's creature either way — freed of curses, or stripped of boons
@@ -1903,6 +1905,22 @@ export function resolveSiegeDay(
     const card = playing?.card;
     inEffect.push({ cardId: card?.id ?? source, name: card?.name ?? board.get(source)?.base.name, userId: actor, text });
   };
+  // THE HOST BUFF IN FORCE — a Decree's standing +N/+N over its caster's
+  // host today: standing creatures now, joins at the gate. The buff pushed
+  // into the day's map is day-local; the decree itself lasts the week and
+  // is read back here at every dawn.
+  for (const f of state.inForce) {
+    if (f.what !== 'hostBuff') continue;
+    const list = buffs.get(f.userId) ?? [];
+    list.push({ attack: f.amount, defence: f.amount, subTypes: null });
+    buffs.set(f.userId, list);
+    for (const c of board.values()) {
+      if (c.dead || c.base.userId !== f.userId) continue;
+      c.attack += f.amount;
+      c.defence += f.amount;
+    }
+    events.push({ slot: 0, userId: f.userId, ...(f.name ? { cardName: f.name } : {}), kind: 'strengthened', text: `${f.name ?? 'the decree'} holds — the host stands +${f.amount}/+${f.amount}` });
+  }
 
   /** A creature shrinks for the day: its attack (unless OVERRUN — my
    *  attack cannot be reduced) and its defence. A blow that would kill a
@@ -2169,6 +2187,25 @@ export function resolveSiegeDay(
         state.inForce.push({ userId: actor, cardId: legendary?.id ?? tokenKey[0], name: legendary?.name, day: input.day, amount: effect.amount, what: 'masons', via: legendary ? 'legendary' : inForceVia(tokenKey[1]) });
         emit('strengthened', `${siegeEffectSummary(effect)} — from this dusk`);
         return;
+      case 'hostBuff': {
+        // EVERY CREATURE OF MINE STANDS BIGGER — in force from now on, for
+        // the week (the Decree of Conscription); the dawn reads it back.
+        // Standing creatures grow at once; the day's later joins take the
+        // buff from the map at the gate.
+        state.inForce.push({ userId: actor, cardId: legendary?.id ?? tokenKey[0], name: legendary?.name, day: input.day, amount: effect.amount, what: 'hostBuff', via: legendary ? 'legendary' : inForceVia(tokenKey[1]) });
+        const list = buffs.get(actor) ?? [];
+        list.push({ attack: effect.amount, defence: effect.amount, subTypes: null });
+        buffs.set(actor, list);
+        for (const c of board.values()) {
+          if (c.dead || c.base.userId !== actor) continue;
+          c.attack += effect.amount;
+          c.defence += effect.amount;
+          touch(c, 'strengthened');
+        }
+        overHost(actor, tokenKey[0], siegeEffectSummary(effect));
+        emit('strengthened', `${siegeEffectSummary(effect)} — from now on`);
+        return;
+      }
       case 'rewind': {
         // every relic of mine that was used today is ready again
         const used = state.relics.filter((a) => a.userId === actor && !a.gone && a.usedDay === input.day);

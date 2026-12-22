@@ -567,9 +567,9 @@
 | The Crook of the Shepherd King | saffron | none | Relic — Equipment | — | this project | [face](print/saffron/c73457d8-eb84-4cc7-b3f8-3d3be9580abf.webp) |
 | The Crowned Crocodile | saffron | houseOfNobles | Creature — Crocodile | — | this project | [face](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) |
 | The Dawn Heron | saffron | gaian | Creature — Bird | — | this project | [face](print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.webp) |
-| The Decree of Conscription | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp) |
-| The Decree of Granaries | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.webp) |
-| The Decree of Masons | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.webp) |
+| The Decree of Conscription | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp) |
+| The Decree of Granaries | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.webp) |
+| The Decree of Masons | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.webp) |
 | The Devourer of Hearts | saffron | darkLegion | Creature — Devourer | — | this project | [face](print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp) |
 | The Diver of the Fords | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp) |
 | The Dune Wolf | saffron | redBanner | Creature — Jackal | — | this project | [face](print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.webp) |

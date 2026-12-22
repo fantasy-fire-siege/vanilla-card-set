@@ -299,13 +299,13 @@ const saffronEquipment = (...args: Parameters<typeof relic>): OwnCard => ({
   subTypes: ['Equipment'],
 });
 
-/** A Saffron DECREE — a Legendary Effect in the court's words (the same
- *  mechanic: one in force per player, a new one replaces it). */
+/** A Saffron DECREE — a Legendary Effect whose NAME carries the court's
+ *  flavour; the card itself is a Legendary Effect like any other. */
 const saffronDecree = (...args: Parameters<typeof scaleSpell>): OwnCard => ({
   ...saffron(scaleSpell(...args)),
-  typeLine: 'Spell — Decree',
-  subType: 'Decree',
-  subTypes: ['Decree'],
+  typeLine: 'Spell — Legendary Effect',
+  subType: 'Legendary Effect',
+  subTypes: ['Legendary Effect'],
 });
 
 /** A Saffron CITY — a wall, no cost, one bonus for its defender. */
@@ -858,7 +858,7 @@ const OWN_CARD_LIST: OwnCard[] = [
   // · the EMPIRE is the towns of the pharaoh: the court's word, in force
   saffronDecree('c95894e8-6211-4464-aacf-e203bb188bd0', 'The Decree of Masons', 'empire', 4, 'uncommon', 'Each dusk your castle gains 1 defence.', 'The wall goes up on schedule. It is not a suggestion; it has never been a suggestion.'),
   saffronDecree('08ef76e1-1e73-43e6-8d06-1ec5dd441ed2', 'The Decree of Granaries', 'empire', 2, 'uncommon', 'Your city gives 1 more mana each day.', 'A tenth more each day. The scribes call it the river\'s share.'),
-  saffronDecree('ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b', 'The Decree of Conscription', 'empire', 5, 'rare', 'Creatures you cast arrive with a +1/+1 counter.', 'Every farm sends a son. The decree does not ask which son.'),
+  saffronDecree('ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b', 'The Decree of Conscription', 'empire', 4, 'rare', 'Your host gets +1/+1.', 'Every farm sends a son. The decree does not ask which son.'),
   // · the DARK LEGION is the shadow court: servants who answer for their masters
   saffron(scaleCreature('e6fcd862-c5e1-4ed1-b5b2-940c644430ff', 'The Answering Servant', 'darkLegion', 'Ushabti', 2, 'common', 1, 3, 'Servant.', 'The ledger calls the master\'s name. A smaller name is buried.')),
   saffron(scaleCreature('edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42', 'The Tomb\'s Retinue', 'darkLegion', 'Ushabti', 4, 'uncommon', 2, 4, 'Servant.\nArrival: Put a 1/1 Ushabti token onto your board.', 'Nobody serves alone in the Duat. There is a roster.')),
@@ -873,11 +873,11 @@ const OWN_CARD_LIST: OwnCard[] = [
   saffronEnchantment('8c4e1437-2899-4903-9f08-dc5d19800f9f', 'The Ankh of the Morning', 'empire', 3, 'uncommon', 'Enchanted creature gets +2/+2.\nEnchanted creature has flying.', 'The morning\'s promise — more of you, higher, by dusk.'),
   saffronEnchantment('7fcc1cb8-49a1-4dd5-8f79-609653a34ee4', 'The Second Death', 'darkLegion', 5, 'uncommon', 'Enchanted creature gets -2/-2.\nEnchanted creature cannot attack.', 'The first death is a formality. The court keeps a second stamp.'),
   saffronEnchantment('d0d25820-cf8f-4418-bbfd-0266f440f2d9', 'The Shade of the Sycamore', 'gaian', 2, 'common', 'Enchanted creature gets +1/+2.\nEnchanted creature has ranged.', 'Under its shade no spell finds you. The tree vouches.'),
-  saffronEnchantment('62419bb4-c032-4409-bb2d-c4681880fafc', 'The Red Brand', 'redBanner', 2, 'common', 'Enchanted creature gets +2/+1.\nEnchanted creature has deadly.', 'The brand says the band owns you. What it marks, the band collects.'),
+  saffronEnchantment('62419bb4-c032-4409-bb2d-c4681880fafc', 'The Red Brand', 'redBanner', 3, 'uncommon', 'Enchanted creature gets +2/+1.\nEnchanted creature has deadly.', 'The brand says the band owns you. What it marks, the band collects.'),
   saffronEnchantment('21217e54-1243-4703-907c-78e4b4180e84', 'The River\'s Push', 'houseOfNobles', 2, 'common', 'Enchanted creature gets +1/+1.\nEnchanted creature has overrun.', 'The current does not argue. It simply does not stop.'),
   // · the REGALIA and the god-pointing relics (Neutral — an attacker's tools)
-  saffronEquipment('dadfad54-3f88-47fd-82af-2ffc9678f906', 'The Khopesh', 2, 'common', 'Equip: Bearer gets +2/+0.\nBearer has deadly.', 'A farm tool with opinions.'),
-  saffronEquipment('c73457d8-eb84-4cc7-b3f8-3d3be9580abf', 'The Crook of the Shepherd King', 3, 'uncommon', 'Equip: Bearer gets +1/+2.\nBearer has overrun.', 'The shepherd\'s crook pulls the flock forward. Nothing pulls it back.'),
+  saffronEquipment('dadfad54-3f88-47fd-82af-2ffc9678f906', 'The Khopesh', 2, 'common', 'Equip: Bearer gets +2/+0.\nBearer has overrun.', 'A farm tool with opinions. Its cut cannot be dimmed.'),
+  saffronEquipment('c73457d8-eb84-4cc7-b3f8-3d3be9580abf', 'The Crook of the Shepherd King', 3, 'uncommon', 'Equip: Bearer gets +1/+2.\nBearer has ranged.', 'The shepherd\'s crook wards the flock. Nothing marks what it shelters.'),
   saffron(relic('9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0', 'The Jar of the River', 2, 'common', 'Sacrifice: Gain 2 mana of the battlefield\'s faction today.', 'River water, sealed wet. It spends anywhere; water always does.')),
   saffron(relic('fe6e39af-c5c4-457a-a50e-ea6dea1e80df', 'The Standard of the Dawn', 4, 'uncommon', 'Use: Your opponent\'s spells cost 1 more today.', 'It is raised at first light, and every toll booth copies it by noon.')),
   // · the CURVE — one small body per faction, on mechanics the set keeps
