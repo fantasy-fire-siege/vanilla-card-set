@@ -271,6 +271,66 @@ const oliveCity = (guid: string, name: string, faction: string, wall: number, ru
   imageArt: `art/${guid}.webp`,
 });
 
+/** A card of the SAFFRON set (card-sets.ts) — ancient Egypt, filed like
+ *  Olive's (the makers above write Power Creep's). */
+const saffron = (card: OwnCard): OwnCard => ({ ...card, set: 'saffron' });
+
+/** A Saffron EVENT — a spell by another name on its type line. */
+const saffronEvent = (...args: Parameters<typeof scaleSpell>): OwnCard => ({
+  ...saffron(scaleSpell(...args)),
+  type: 'Event',
+  typeLine: 'Event',
+  subType: 'Event',
+});
+
+/** A Saffron ENCHANTMENT — it stays on its creature. */
+const saffronEnchantment = (...args: Parameters<typeof scaleSpell>): OwnCard => ({
+  ...saffron(scaleSpell(...args)),
+  type: 'Enchantment',
+  typeLine: 'Enchantment',
+  subType: 'Enchantment',
+});
+
+/** A Saffron EQUIPMENT. */
+const saffronEquipment = (...args: Parameters<typeof relic>): OwnCard => ({
+  ...saffron(relic(...args)),
+  typeLine: 'Relic — Equipment',
+  subType: 'Equipment',
+  subTypes: ['Equipment'],
+});
+
+/** A Saffron DECREE — a Legendary Effect in the court's words (the same
+ *  mechanic: one in force per player, a new one replaces it). */
+const saffronDecree = (...args: Parameters<typeof scaleSpell>): OwnCard => ({
+  ...saffron(scaleSpell(...args)),
+  typeLine: 'Spell — Decree',
+  subType: 'Decree',
+  subTypes: ['Decree'],
+});
+
+/** A Saffron CITY — a wall, no cost, one bonus for its defender. */
+const saffronCity = (guid: string, name: string, faction: string, wall: number, ruleText: string, flavorText: string): OwnCard => ({
+  guid,
+  name,
+  set: 'saffron',
+  faction,
+  type: 'City',
+  typeLine: 'City',
+  subType: 'City',
+  subTypes: [],
+  cost: null,
+  rarity: 'uncommon',
+  loyalty: 3,
+  attack: null,
+  defense: String(wall),
+  ruleText,
+  flavorText,
+  artist: '',
+  artworkLicensor: '',
+  ...NO_PRINT,
+  imageArt: `art/${guid}.webp`,
+});
+
 const OWN_CARD_LIST: OwnCard[] = [
   {
     guid: '6eecf39b-86b7-4312-a61b-b84f731cd25a',
@@ -677,6 +737,155 @@ const OWN_CARD_LIST: OwnCard[] = [
   olive(scaleCreature('45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49', 'The Grave Colossus', 'darkLegion', 'Shade', 4, 'uncommon', 3, 3, 'Breach: The enemy castle\'s bonus is disabled today.', 'A city\'s luck is only as old as its dead. It carries all of them.')),
   olive(scaleCreature('f236276b-2827-4b83-b2f1-eb02c27ef2b8', 'Grave Tither', 'darkLegion', 'Shade', 2, 'common', 1, 1, 'Sacrifice: Gain 2 Dark Legion mana today.', 'The dead tithe too. They always paid on time.')),
   olive(relic('45ea02da-bdab-470d-aaeb-022bc3ec7d11', 'The Campaign Chest', 4, 'rare', 'Use: Gain 2 mana of the battlefield\'s faction today.', 'It rides at the back of the column, and everything ahead of it moves faster.')),
+  // the EIGHTH WAVE — five fillers, one per faction, on mechanics the set
+  // already had: a curve-topper's courier, a lot-cast sweeper, a hillside
+  // `Use:`, a holding relic and the Legion's libation for its dead.
+  olive(scaleCreature('6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4', 'Torch Courier', 'empire', 'Human', 1, 'common', 1, 1, 'Infiltrate.\nFallen: Deal 2 damage to the enemy castle.', 'She was stopped at the gate twice. Neither time was the second time.')),
+  oliveEvent('e81aca1f-5162-470f-bd6b-440299bf0365', 'Cast Lots', 'redBanner', 2, 'common', 'Deal 1 damage to every creature.', 'The short reed marches. It has never once been argued with.'),
+  olive(scaleCreature('4a891fe6-f830-4f00-8127-c77a056b4e24', 'Beekeeper of Hymettus', 'gaian', 'Human', 2, 'uncommon', 1, 2, 'Use: Deal 1 damage to target creature of yours.', 'He has been stung so often the wasps apologise first.')),
+  oliveEquipment('3c212929-f8d7-44c1-8c3e-0b6a3d057986', 'Salvaged Anchor', 2, 'common', 'Equip: Bearer gets +0/+3.', 'The ship was lost. The holding was not.'),
+  olive(scaleSpell('cc40ebc9-f097-42c5-ab19-a21fb4250f44', 'The Quiet Libation', 'darkLegion', 2, 'uncommon', 'Put two 1/1 Shade tokens onto your board.', 'Pour a little less each year. He notices the generosity, not the sum.')),
+  // SAFFRON (card-sets.ts) — ancient Egypt, one great river and the desert
+  // around both, under the Two Pharaohs: the Pharaoh of the Day (the
+  // Empire's) and the Pharaoh of the Dawn (the shadow court's), who claim
+  // to be the gods of day and night and keep the peace together — the other
+  // three factions suffer it. NO god cards: the divinities exist as claims
+  // and as relics that point at them, never as creatures (card-sets.md
+  // "Saffron"). The cards file beside their artwork (card-assets/new/saffron-set/).
+  // · the EMPIRE is the towns of the pharaoh: scribes, soldiers, monuments
+  saffron(scaleCreature('359901c8-f4f7-4505-8709-fd85f6580486', 'The Scribe of the Great House', 'empire', 'Human', 2, 'common', 1, 2, 'Once: Gain 2 Empire mana today.', 'He writes what is. What is, therefore, behaves.')),
+  saffron(scaleCreature('1366a050-7ae4-43af-8e5b-734f5172f239', 'Falcon of the Morning', 'empire', 'Bird', 4, 'uncommon', 3, 2, 'Flying, ranged.', 'The sun rises on a wing. Everyone downriver agrees not to discuss it.')),
+  saffronCity('5ea72a1e-7b38-4835-8360-87c0d25f75eb', 'The Pharaoh\'s Needle', 'empire', 6, 'A creature that hits your castle takes 1 damage.', 'The day-king\'s needle keeps the hour, and the hour keeps the peace.'),
+  // · the GAIA is the oases and their beasts: crocodiles, caravans, the harvest
+  saffron(scaleSpell('4cb9b91f-b681-4697-8072-197f295feb32', 'Harvest of Saffron', 'gaian', 2, 'uncommon', 'Gain 2 Gaian mana today.\nYour host gets +1/+0 today.', 'The river does the accounting. Nobody argues with the interest.')),
+  saffron(scaleCreature('ba0df579-dccd-477c-8c9d-6555ef3b06bd', 'Nilotic Crocodile', 'gaian', 'Crocodile', 4, 'uncommon', 3, 3, 'Overrun.', 'Holy in one town, hungry in every town.')),
+  saffron(scaleCreature('8aea766c-8eb4-42eb-8f88-26094cf00373', 'Crocodile of the Fire Ring', 'gaian', 'Crocodile', 5, 'rare', 4, 4, 'Overrun.\nWounded: Put a +1/+1 counter on me.', 'The circle of lamps is not a trap. It is an invitation.')),
+  saffronCity('6cf79beb-1433-4f0e-9b8e-d2946a334d28', 'Flood Registers', 'gaian', 5, 'Creatures do not attack the day they arrive.', 'Notched for every year of the good water. The bad years are the gaps.'),
+  // · the RED BANNER is the sand nomads: the ambush of cities and caravans
+  saffron(scaleCreature('9a1aa19f-f95e-4920-8cec-3439d6b6705c', 'Chariot Vanguard', 'redBanner', 'Human', 3, 'uncommon', 3, 2, 'Charge.', 'The horses eat better than the infantry. Everyone knows. Nobody says.')),
+  // · the HOUSE OF NOBLES is the river people: divers, reed towns, the Serpent River's monsters
+  saffron(scaleSpell('8032a94a-2d70-453b-8b11-97909852eb39', 'Ka Replica', 'houseOfNobles', 4, 'uncommon', 'Put a token copy of target creature onto your board.', 'The statue was not a portrait. It was a spare.')),
+  saffron(relic('7b18600b-db0e-4f3d-97bc-c1a79d354091', 'Barge of the Sun', 3, 'uncommon', 'Use: Target creature gains ranged today.', 'It crosses the sky every day. Yours is not the army it favours.')),
+  // · the DARK LEGION is the shadow court: the Duat and its shadow pharaoh
+  saffron(scaleSpell('e95a43db-f250-4846-96fe-046c8dc8269e', 'Canopic Ward', 'darkLegion', 2, 'uncommon', 'Target creature gets +0/+2 today.\nYour castle gains 1 defence.', 'Four jars, four organs, one promise: nothing important is lost.')),
+  saffron(scaleSpell('9f92fbc6-9700-44f3-957a-cd89b5a703a6', 'Breath of Ammit', 'darkLegion', 3, 'uncommon', 'Destroy target creature with attack 2 or less.', 'The scales are fair. The devourer does not wait for the second weighing.')),
+  // · the EMPIRE is the towns of the pharaoh: scribes, soldiers, monuments
+  saffronCity('c90d0128-c2ea-4bd8-952e-22027254a353', 'The Seat of the Vizier', 'empire', 6, 'A creature that hits your castle takes 3 damage.', 'The vizier hears every petition. Most are denied on the stairs.'),
+  saffron(scaleSpell('6ae28d93-cc14-4187-8bcf-0b982c0858ce', 'The Royal Tithe', 'empire', 2, 'common', 'Gain 2 Empire mana today.\nYour castle gains 1 defence.', 'A tenth of everything, counted twice.')),
+  saffron(scaleCreature('9bba46d9-6bda-4dc7-a5c0-613a496dcb63', 'Doorsworn Guard', 'empire', 'Soldier', 3, 'common', 1, 3, 'Arrival: Your castle gains 2 defence.', 'He has one oath and one door, in that order.')),
+  saffron(scaleCreature('630158c2-db00-4a52-8dcc-1bebf444dbb4', 'Keeper of the Seal', 'empire', 'Human', 1, 'common', 1, 1, 'Once: Gain 1 Empire mana today.', 'The seal is wax. The authority is not.')),
+  // · the RED BANNER is the sand nomads: the ambush of cities and caravans
+  saffronCity('b7f4a6a8-5e3a-48ca-b109-c80b28dc6918', 'The Moving Camp', 'redBanner', 5, 'At most 4 creatures hit your castle each day.', 'By morning the camp is three miles away. The map is a rumour.'),
+  saffron(scaleCreature('bc006f06-1cd5-4e9e-b154-df1804bc21b5', 'Dune Raider', 'redBanner', 'Human', 2, 'common', 2, 1, 'Infiltrate.', 'He does not hate the caravan. He loves what is in it.')),
+  saffron(scaleCreature('cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b', 'Bow Rider', 'redBanner', 'Human', 3, 'uncommon', 2, 2, 'Ranged.', 'They shoot on the gallop. Accuracy is for sieges.')),
+  saffronEvent('3d15c8ba-b306-4dbd-b65f-687cb730d255', 'Night Ambush', 'redBanner', 3, 'common', 'Deal 2 damage to target creature.\nYour host gets +1/+0 today.', 'The horn finished blowing. The ambush had already left.'),
+  // · the GAIA is the oases and their beasts: crocodiles, caravans, the harvest
+  saffronCity('d4a543e0-d954-40aa-ae46-152817c00069', 'The Oasis of the Salt Road', 'gaian', 5, 'The first creature the attacker casts each day costs 1 more.', 'Every caravan waters here, and pays. The walls drink after.'),
+  saffron(scaleCreature('335e0f78-b56f-4629-bbb7-6533fbd30b27', 'Ibis Flock', 'gaian', 'Bird', 1, 'common', 1, 1, 'Swarm.', 'One is an omen. A hundred are a harvest failure.')),
+  saffron(scaleCreature('69e4c2d6-9a98-48d6-b691-1c36e7830cb3', 'Caravan Master', 'gaian', 'Human', 3, 'uncommon', 2, 3, 'Arrival: Gain 2 Gaian mana today.', 'Salt going out, saffron coming back, and a cut of both.')),
+  // · the HOUSE OF NOBLES is the river people: divers, reed towns, the Serpent River's monsters
+  saffronCity('0f3ca6cf-2edd-4f88-91a8-4dfd698cc301', 'The Reed Town of the Bends', 'houseOfNobles', 6, 'Only creatures at dusk damage your castle.', 'The river bends twice. What comes at noon finds nothing to land on.'),
+  saffron(scaleCreature('44713b95-ec3b-42cf-8178-acbb300f176c', 'Ford Serpent', 'houseOfNobles', 'River Serpent', 5, 'rare', 4, 5, 'Focussed strike.', 'The ford is named for what it takes.')),
+  saffron(scaleSpell('ccc8eb12-7425-430a-8e43-2c9a81e42557', 'River\'s Turn', 'houseOfNobles', 2, 'common', 'Return target creature to its owner\'s hand.', 'The river changed its mind. So should you.')),
+  // · the DARK LEGION is the shadow court: the Duat and its shadow pharaoh
+  saffronCity('f3d74b3f-72a1-4981-96f4-3e0ea05f7801', 'The Silent Court', 'darkLegion', 6, 'Creatures with attack 1 or less deal no damage to your castle.', 'The court does not dignify small knives, and does not open for them.'),
+  saffron(scaleCreature('d1c01539-8af8-456e-9dbf-c0a230ab53aa', 'Ushabti Sentinel', 'darkLegion', 'Ushabti', 2, 'common', 1, 2, 'Arrival: Put a 1/1 Shade token onto your board.', 'The tomb needs servants. The servants need no supper.')),
+  saffron(scaleSpell('d7b47629-bbaf-4f06-b0b0-e93fd7b99c80', 'The Court\'s Tithe', 'darkLegion', 2, 'common', 'Target creature gets -2/-1 today.', 'Everyone pays. The court decides what you are.')),
+  // · the RELICS point at divinities that never show themselves
+  saffron(relic('8d7c7e27-6ccf-44e3-8cc9-6490a67d1b7c', 'Copper of the Fords', 2, 'common', 'Sacrifice: Gain 2 House of Nobles mana today.', 'River-copper, minted by nobody. It spends anyway.')),
+  saffron(relic('86bbee5c-026a-45ab-9244-91c96a240ddd', 'Ember of the Day Furnace', 3, 'uncommon', 'Sacrifice: The enemy castle\'s bonus is disabled today.', 'A coal from the furnace that lights the day. Smother their city\'s little sun with it.')),
+  // · the THIRD WAVE (Saffron 13–22, card-assets/new/saffron-set/) — the Two
+  //   Pharaohs at last: claimants, never gods — no miracles, only what the
+  //   court writes down. The set stands alone: no card asks for a second
+  //   colour (card-sets.test.ts), so the peace they keep stays out of the
+  //   price. The wave's manifest is card-assets/new/saffron-set/manifest_wave3.md.
+  // · the EMPIRE is the towns of the pharaoh: the Day court. "Dawn" is the
+  //   night claimant's title-word (card-sets.md 0.65) — the day pharaoh
+  //   brings the DAY (the artwork's title said "the Dawn"; renamed).
+  saffron(scaleCreature('458728ce-3bcf-48a4-894f-9434275178a3', 'The Pharaoh Ascendant', 'empire', 'Pharaoh', 5, 'rare', 4, 4, 'Flying.\nAfterlife.\nArrival: Your host gets +1/+1 today.', 'He does not raise the sun. He hovers where it rises, and the court writes down that he did.')),
+  saffron(scaleCreature('95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1', 'The Star-Priest of Iunu', 'empire', 'Human', 3, 'uncommon', 1, 3, 'Use: Shield target creature.', 'He has compared tonight\'s sky with the chart. The chart wins. Stand behind it.')),
+  saffronCity('a11569e7-b564-4d3e-9292-ef80a2c6a893', 'The Great Pylon of the Rising Sun', 'empire', 6, 'Creatures with attack 2 or less deal no damage to your castle.', 'It goes up on schedule. The schedule has outlasted three floods and two dynasties.'),
+  // · the GAIA is the oases and their beasts: the heron who is his own father
+  saffron(scaleCreature('0a40d4ac-c548-4cde-878e-24f3368e3f7b', 'The Dawn Heron', 'gaian', 'Bird', 4, 'rare', 3, 3, 'Flying.\nFallen: Put a 1/1 Bird token onto your board.', 'He is his own father. The family resemblance is exact.')),
+  saffron(scaleCreature('0ea450fa-e72d-49d5-9ec0-149406c890b4', 'The Serpopard Twins', 'gaian', 'Serpopard', 4, 'uncommon', 2, 3, 'Swarm.\nArrival: Put a token copy of me onto your board.', 'They hunt in single file. The file has two ends and no middle.')),
+  // · the HOUSE OF NOBLES is the river people: the feast of the lotus
+  saffronEvent('8228f30e-2898-441b-8c64-8313ac41c8eb', 'The Lotus Barge', 'houseOfNobles', 3, 'uncommon', 'Creatures deal no damage to your castle today.', 'On the feast of the lotus the oars keep time and every blade stays wrapped.'),
+  // · the DARK LEGION is the shadow court: the Duat and its shadow pharaoh
+  saffron(scaleCreature('0699bf78-698a-4df4-8152-c35a7d027538', 'The Bringer of the Dusk', 'darkLegion', 'Pharaoh', 5, 'rare', 4, 5, 'Afterlife.\nArrival: The enemy castle\'s bonus is disabled today.', 'The last light is lowered by hand, one step at a time.')),
+  saffronCity('9d4d687a-6131-4705-8414-919e92fce891', 'The Labyrinth of the Twelve Gates', 'darkLegion', 7, 'Your castle takes no damage on Wednesday.', 'They reached the glowing court on the second day. It had been expecting them since the first.'),
+  saffronEvent('69ff78e8-10e9-4ea9-af51-6f2a16ee6107', 'The Weighing of the Heart', 'darkLegion', 2, 'uncommon', 'Destroy target creature with a +1/+1 counter.', 'The feather never argues. What outgrew it is already owed.'),
+  // · the RELICS point at divinities that never show themselves: Khepri
+  saffron(relic('b409f584-a247-4a21-afc3-c68ab08d01f9', 'The Scarab of Khepri', 3, 'uncommon', 'Use: Target creature gains flying today.', 'Every morning he rolls the sun up the sky. This morning he has a passenger.')),
+  // · the FOURTH WAVE (Saffron 23–32, card-assets/new/saffron-set/manifest_wave4.md)
+  //   — the god artworks, and not one god among them: every divinity is a
+  //   claimant, a beast or a relic (the set's rule), and no creature is
+  //   NAMED — the gods are told by epithet, never by personal name. Sekhmet
+  //   is the Red Banner's CHAMPION OF THE DESERT; the river towns crown
+  //   their crocodile; the star scribe has written tonight's spells down
+  //   already. Both pharaohs carry AFTERLIFE (card-script.md): the first
+  //   time each week they die, they stand again at dawn — the day king and
+  //   the night king each claim the sun's own trick. 458728ce's artwork was
+  //   REPLACED (vol3): the day pharaoh now hovers, winged — renamed the
+  //   Pharaoh Ascendant, and the defence he gained on the terrace he pays
+  //   for the wings.
+  // · the EMPIRE is the towns of the pharaoh: monuments that rest
+  saffron(scaleCreature('16cb0bdb-3ab0-4b46-99b6-a2afb220ed07', 'The Sphinx of the Twin Horizons', 'empire', 'Sphinx', 6, 'rare', 5, 6, 'Fatigue.', 'Between its paws the day begins and the day ends. It has never once been asked to choose.')),
+  saffron(scaleCreature('3f5534a8-8566-4469-a064-2f79d02c6014', 'The Serpent Gate', 'empire', 'Idol', 4, 'uncommon', 3, 4, 'Bodyguard.', 'She does not guard the gate. She is the gate, and she is closed.')),
+  // · the DARK LEGION is the shadow court: the Duat and its beasts
+  saffron(scaleCreature('d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b', 'The Devourer of Hearts', 'darkLegion', 'Devourer', 5, 'rare', 4, 4, 'Breach: Deal 2 damage to the enemy castle.', 'She waits beside the scales. She has never once had to wait long.')),
+  saffron(scaleCreature('27de51dd-8209-40a4-83d8-619e7c2b90bc', 'The World Serpent', 'darkLegion', 'World Serpent', 6, 'rare', 9, 9, 'Indestructible.\nFatigue.', 'The spears of light fall every night. By morning it is still there, and longer.')),
+  saffron(scaleCreature('f7f49a77-542a-49cd-86bb-c7dbcc4d139a', 'The Ba-Bird of the West', 'darkLegion', 'Bird', 3, 'uncommon', 1, 2, 'Flying.\nOnce: Return target fallen creature to the board.', 'It knows the way into the west, and, for a few, the way back.')),
+  saffron(scaleSpell('0540e531-9a81-4bd9-98b1-6d3deb1d4ec4', 'The Sun Barque of Ra', 'darkLegion', 6, 'rare', 'Your host hits the castle now.', 'Neither court may tax the crossing. It is in the peace, twice, in small print.')),
+  // · the RED BANNER is the sand nomads: their champion
+  saffron(scaleCreature('f0357718-0074-480d-b4ed-8015bc1a10b6', 'Champion of the Desert', 'redBanner', 'Champion', 4, 'rare', 3, 3, 'Dual attack.\nAfterlife.', 'She wears the day king\'s crown into his own desert. Neither court has dared ask for it back.')),
+  // · the HOUSE OF NOBLES is the river people: the crowned crocodile, the scribe of spells
+  saffron(scaleCreature('5089f955-679f-44a4-9b40-f5c33889944e', 'The Crowned Crocodile', 'houseOfNobles', 'Crocodile', 6, 'rare', 4, 6, 'Afterlife.\nFatigue.\nWounded: Put a +1/+1 counter on me.', 'The river towns say he IS the flood. He has done nothing to discourage them.')),
+  saffron(scaleCreature('33d836e4-23f5-4922-941f-9f9aeec9fd48', 'The Star Scribe', 'houseOfNobles', 'Human', 4, 'rare', 2, 2, 'Arrival: Neutralise the next spell your opponent casts.', 'Everything you are about to cast was written down last night. He has the papyrus to prove it.')),
+  // · the FIFTH WAVE (Saffron 33–43, card-assets/new/saffron-set/manifest_wave5.md)
+  //   — three keywords of the river and the raid, and the court's Decrees.
+  //   TIDE: the flood rises all week (+1/+0 at each dawn). PLUNDER: the sack
+  //   feeds the war band (+1/+0 each dusk a hit lands). SERVANT: the ushabti
+  //   answers for its master (the first aimed kill each day takes the
+  //   servant instead). The DECREE is a Legendary Effect in the court's
+  //   words, and the Masons is its one new lasting line: a wall that mends.
+  // · the GAIA is the oases and their beasts: the flood and its harvest
+  saffron(scaleCreature('0b2b4f95-63a3-4a94-8f1c-559bfb507445', 'The River Horse', 'gaian', 'Hippo', 5, 'rare', 2, 6, 'Tide.', 'All week the river rises, and all week it eats.')),
+  saffronEvent('85a08417-bed9-4e16-8f50-88eb8cf8f37a', 'The Sickle Moon', 'gaian', 3, 'common', 'Deal 3 damage to any target.', 'Harvest begins at the sickle moon. The standing wheat has been warned.'),
+  // · the RED BANNER is the sand nomads: the raid, and what it feeds
+  saffron(scaleCreature('2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907', 'The Dune Wolf', 'redBanner', 'Jackal', 3, 'uncommon', 2, 2, 'Plunder.', 'It eats only what it watched being taken.')),
+  saffron(scaleCreature('4d3068ae-cae9-4ff6-85b1-54d77638fce8', 'The Veterans of the Dunes', 'redBanner', 'Human', 5, 'rare', 3, 4, 'Charge.\nPlunder.', 'Their swords are the oldest iron in the desert. So are they.')),
+  saffronEvent('46ae8162-44b2-4d80-b814-fbef6d3586b4', 'The First Arrow', 'redBanner', 1, 'common', 'Deal 1 damage to any target.', 'The horn is later. The arrow is now.'),
+  // · the EMPIRE is the towns of the pharaoh: the court's word, in force
+  saffronDecree('c95894e8-6211-4464-aacf-e203bb188bd0', 'The Decree of Masons', 'empire', 4, 'uncommon', 'Each dusk your castle gains 1 defence.', 'The wall goes up on schedule. It is not a suggestion; it has never been a suggestion.'),
+  saffronDecree('08ef76e1-1e73-43e6-8d06-1ec5dd441ed2', 'The Decree of Granaries', 'empire', 2, 'uncommon', 'Your city gives 1 more mana each day.', 'A tenth more each day. The scribes call it the river\'s share.'),
+  saffronDecree('ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b', 'The Decree of Conscription', 'empire', 5, 'rare', 'Creatures you cast arrive with a +1/+1 counter.', 'Every farm sends a son. The decree does not ask which son.'),
+  // · the DARK LEGION is the shadow court: servants who answer for their masters
+  saffron(scaleCreature('e6fcd862-c5e1-4ed1-b5b2-940c644430ff', 'The Answering Servant', 'darkLegion', 'Ushabti', 2, 'common', 1, 3, 'Servant.', 'The ledger calls the master\'s name. A smaller name is buried.')),
+  saffron(scaleCreature('edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42', 'The Tomb\'s Retinue', 'darkLegion', 'Ushabti', 4, 'uncommon', 2, 4, 'Servant.\nArrival: Put a 1/1 Ushabti token onto your board.', 'Nobody serves alone in the Duat. There is a roster.')),
+  // · the HOUSE OF NOBLES is the river people: the pearl trade
+  saffronCity('59dddad4-7e11-4efe-9354-be93bcbfb2ed', 'The Pearl Quay', 'houseOfNobles', 5, 'The first creature the attacker casts each day costs 2 more.', 'The divers bring up what the river hid. The river has hidden a great deal.'),
+  // · the SIXTH WAVE (Saffron 44–57, card-assets/new/saffron-set/manifest_wave6.md)
+  //   — the set's first ENCHANTMENTS and EQUIPMENT: one boon per faction
+  //   (the court blesses, the Duat withers, the sycamore shades, the brand
+  //   marks, the river pushes), the desert's regalia, and two more relics
+  //   that point at divinities — plus the curve fillers the draft wanted.
+  // · the ENCHANTMENTS — one per faction, boon or curse
+  saffronEnchantment('8c4e1437-2899-4903-9f08-dc5d19800f9f', 'The Ankh of the Morning', 'empire', 3, 'uncommon', 'Enchanted creature gets +2/+2.\nEnchanted creature has flying.', 'The morning\'s promise — more of you, higher, by dusk.'),
+  saffronEnchantment('7fcc1cb8-49a1-4dd5-8f79-609653a34ee4', 'The Second Death', 'darkLegion', 5, 'uncommon', 'Enchanted creature gets -2/-2.\nEnchanted creature cannot attack.', 'The first death is a formality. The court keeps a second stamp.'),
+  saffronEnchantment('d0d25820-cf8f-4418-bbfd-0266f440f2d9', 'The Shade of the Sycamore', 'gaian', 2, 'common', 'Enchanted creature gets +1/+2.\nEnchanted creature has ranged.', 'Under its shade no spell finds you. The tree vouches.'),
+  saffronEnchantment('62419bb4-c032-4409-bb2d-c4681880fafc', 'The Red Brand', 'redBanner', 2, 'common', 'Enchanted creature gets +2/+1.\nEnchanted creature has deadly.', 'The brand says the band owns you. What it marks, the band collects.'),
+  saffronEnchantment('21217e54-1243-4703-907c-78e4b4180e84', 'The River\'s Push', 'houseOfNobles', 2, 'common', 'Enchanted creature gets +1/+1.\nEnchanted creature has overrun.', 'The current does not argue. It simply does not stop.'),
+  // · the REGALIA and the god-pointing relics (Neutral — an attacker's tools)
+  saffronEquipment('dadfad54-3f88-47fd-82af-2ffc9678f906', 'The Khopesh', 2, 'common', 'Equip: Bearer gets +2/+0.\nBearer has deadly.', 'A farm tool with opinions.'),
+  saffronEquipment('c73457d8-eb84-4cc7-b3f8-3d3be9580abf', 'The Crook of the Shepherd King', 3, 'uncommon', 'Equip: Bearer gets +1/+2.\nBearer has overrun.', 'The shepherd\'s crook pulls the flock forward. Nothing pulls it back.'),
+  saffron(relic('9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0', 'The Jar of the River', 2, 'common', 'Sacrifice: Gain 2 mana of the battlefield\'s faction today.', 'River water, sealed wet. It spends anywhere; water always does.')),
+  saffron(relic('fe6e39af-c5c4-457a-a50e-ea6dea1e80df', 'The Standard of the Dawn', 4, 'uncommon', 'Use: Your opponent\'s spells cost 1 more today.', 'It is raised at first light, and every toll booth copies it by noon.')),
+  // · the CURVE — one small body per faction, on mechanics the set keeps
+  saffron(scaleCreature('2636e121-9d53-441f-93c7-9ce6d9491deb', 'The Diver of the Fords', 'houseOfNobles', 'Human', 2, 'common', 1, 3, 'Infiltrate.', 'He goes under where the ford is guarded, and comes up where it is not.')),
+  saffron(scaleCreature('34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf', 'The Pool Lion', 'gaian', 'Lion', 3, 'common', 2, 2, 'Wounded: I gain overrun today.', 'The pools are hers by custom. The custom is written in scars.')),
+  saffron(scaleCreature('75cc9e74-2f2c-4857-8d80-26a891e1287d', 'The Fire Carrier', 'redBanner', 'Human', 1, 'common', 1, 1, 'Charge.', 'He carries the raid\'s first fire. The camp calls him careful. The camp is wrong.')),
+  saffron(scaleCreature('af2d05a8-046a-403f-b1d3-85810ab6ce05', 'The Wrapping Bearer', 'darkLegion', 'Human', 3, 'common', 2, 3, 'Fallen: Put a 1/1 Shade token onto your board.', 'She wraps the honoured dead. What she wraps does not always stay wrapped.')),
+  saffron(scaleCreature('a9e6ef49-f490-4039-a5cf-3aa5c8ba0662', 'The Papyrus Clerk', 'empire', 'Human', 2, 'common', 1, 2, 'Arrival: Gain 1 Empire mana today.', 'He has counted you already. Twice, if you are important.')),
 ];
 
 /** Our own cards, each with the print of its set. */

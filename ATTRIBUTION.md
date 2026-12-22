@@ -28,14 +28,16 @@ Arcmage's card frames (CC BY-SA 4.0, Arcmage / wtactics.org).
 
 ## This project's own cards
 
-181 of the 629 cards are not Arcmage cards, and `cards.json` marks each
+260 of the 709 cards are not Arcmage cards, and `cards.json` marks each
 with `"own": true`:
 
 - one in Vanilla: Reinforcements, the card every unnamed token stands on;
 - the 55 of Power Creep: the five Legendary Conquerors, the relics, the
   three time spells, the five hate spells and more;
-- the 125 of Olive (a set of ancient Greece that stands on its own, still
-  growing).
+- the 130 of Olive (a set of ancient Greece that stands on its own, still
+  growing);
+- the 75 of Saffron (ancient Egypt under two pharaohs who claim to be
+  gods, and are not — still growing).
 
 Their names and rules texts are this project's own. Their artwork was made
 for this project from written briefs and is not Arcmage content; no artist

@@ -507,6 +507,19 @@
   "tile": "print/olive/afaca546-adbb-44b8-ad0b-3b7f4d88a748.s.webp"
  },
  {
+  "id": "7b18600b-db0e-4f3d-97bc-c1a79d354091",
+  "name": "Barge of the Sun",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/7b18600b-db0e-4f3d-97bc-c1a79d354091.webp",
+  "tile": "print/saffron/7b18600b-db0e-4f3d-97bc-c1a79d354091.s.webp"
+ },
+ {
   "id": "b5cb9237-8084-4d44-b31c-9d001928de51",
   "name": "Barracks",
   "set": "vanilla",
@@ -570,6 +583,19 @@
   "own": false,
   "file": "print/vanilla/d7956279-7d26-47bc-afc7-3a87af1af724.webp",
   "tile": "print/vanilla/d7956279-7d26-47bc-afc7-3a87af1af724.s.webp"
+ },
+ {
+  "id": "4a891fe6-f830-4f00-8127-c77a056b4e24",
+  "name": "Beekeeper of Hymettus",
+  "set": "olive",
+  "faction": "gaian",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/olive/4a891fe6-f830-4f00-8127-c77a056b4e24.webp",
+  "tile": "print/olive/4a891fe6-f830-4f00-8127-c77a056b4e24.s.webp"
  },
  {
   "id": "e48c62a9-6ab2-4da0-9c02-c6194f43e7d8",
@@ -884,6 +910,19 @@
   "tile": "print/vanilla/626a283c-957b-4ce4-bc2a-1e7c21f0dbd7.s.webp"
  },
  {
+  "id": "cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b",
+  "name": "Bow Rider",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.webp",
+  "tile": "print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.s.webp"
+ },
+ {
   "id": "ec0154c1-9b9f-487a-9ed9-4db223a38c11",
   "name": "Bracer of the Octopus",
   "set": "vanilla",
@@ -934,6 +973,19 @@
   "own": true,
   "file": "print/olive/435eca0d-f0bc-4a5c-8c82-b5855849480d.webp",
   "tile": "print/olive/435eca0d-f0bc-4a5c-8c82-b5855849480d.s.webp"
+ },
+ {
+  "id": "9f92fbc6-9700-44f3-957a-cd89b5a703a6",
+  "name": "Breath of Ammit",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/9f92fbc6-9700-44f3-957a-cd89b5a703a6.webp",
+  "tile": "print/saffron/9f92fbc6-9700-44f3-957a-cd89b5a703a6.s.webp"
  },
  {
   "id": "f2ee5fa8-fca5-4637-a9c5-78d0c583584a",
@@ -1079,6 +1131,19 @@
   "tile": "print/vanilla/5df799f2-8796-4d0d-abe0-dced3ece38d1.s.webp"
  },
  {
+  "id": "e95a43db-f250-4846-96fe-046c8dc8269e",
+  "name": "Canopic Ward",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/e95a43db-f250-4846-96fe-046c8dc8269e.webp",
+  "tile": "print/saffron/e95a43db-f250-4846-96fe-046c8dc8269e.s.webp"
+ },
+ {
   "id": "aaef97fd-9bc7-4435-a13e-729e9575717e",
   "name": "Canyon of Stavine",
   "set": "vanilla",
@@ -1118,6 +1183,19 @@
   "tile": "print/vanilla/9b9dc3f2-0898-431f-8a33-01ac7f98881d.s.webp"
  },
  {
+  "id": "69e4c2d6-9a98-48d6-b691-1c36e7830cb3",
+  "name": "Caravan Master",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/69e4c2d6-9a98-48d6-b691-1c36e7830cb3.webp",
+  "tile": "print/saffron/69e4c2d6-9a98-48d6-b691-1c36e7830cb3.s.webp"
+ },
+ {
   "id": "e19d9e8b-fa7c-4353-8d0e-5b66b49ebfa4",
   "name": "Card Collector",
   "set": "vanilla",
@@ -1142,6 +1220,19 @@
   "own": false,
   "file": "print/vanilla/34cc33ce-106c-4faa-bbbc-8a8b72c59717.webp",
   "tile": "print/vanilla/34cc33ce-106c-4faa-bbbc-8a8b72c59717.s.webp"
+ },
+ {
+  "id": "e81aca1f-5162-470f-bd6b-440299bf0365",
+  "name": "Cast Lots",
+  "set": "olive",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/olive/e81aca1f-5162-470f-bd6b-440299bf0365.webp",
+  "tile": "print/olive/e81aca1f-5162-470f-bd6b-440299bf0365.s.webp"
  },
  {
   "id": "fde7125b-923d-42cf-bccd-87ec176b06ab",
@@ -1222,6 +1313,19 @@
   "tile": "print/vanilla/afeee7b3-3e0c-474d-a265-2bb2eae62a94.s.webp"
  },
  {
+  "id": "f0357718-0074-480d-b4ed-8015bc1a10b6",
+  "name": "Champion of the Desert",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Champion",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.webp",
+  "tile": "print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.s.webp"
+ },
+ {
   "id": "3f2fa3df-d997-4cf3-ac0a-b5b389dde17a",
   "name": "Champion of the Sun",
   "set": "vanilla",
@@ -1246,6 +1350,19 @@
   "own": false,
   "file": "print/vanilla/b7249f63-3fd0-4ecd-b01a-15c7d7469dd4.webp",
   "tile": "print/vanilla/b7249f63-3fd0-4ecd-b01a-15c7d7469dd4.s.webp"
+ },
+ {
+  "id": "9a1aa19f-f95e-4920-8cec-3439d6b6705c",
+  "name": "Chariot Vanguard",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.webp",
+  "tile": "print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.s.webp"
  },
  {
   "id": "7551e602-b8f6-43c2-8f52-2c5ea0557286",
@@ -1352,6 +1469,19 @@
   "tile": "print/vanilla/c816fa46-fd19-4351-bcec-f9c536fdb33b.s.webp"
  },
  {
+  "id": "8d7c7e27-6ccf-44e3-8cc9-6490a67d1b7c",
+  "name": "Copper of the Fords",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/8d7c7e27-6ccf-44e3-8cc9-6490a67d1b7c.webp",
+  "tile": "print/saffron/8d7c7e27-6ccf-44e3-8cc9-6490a67d1b7c.s.webp"
+ },
+ {
   "id": "33b537bd-7d63-49d0-a3ee-7faac37866a9",
   "name": "Coral Labyrinth",
   "set": "vanilla",
@@ -1402,6 +1532,19 @@
   "own": false,
   "file": "print/vanilla/003338dc-7bb7-460e-85f9-49480000aed6.webp",
   "tile": "print/vanilla/003338dc-7bb7-460e-85f9-49480000aed6.s.webp"
+ },
+ {
+  "id": "8aea766c-8eb4-42eb-8f88-26094cf00373",
+  "name": "Crocodile of the Fire Ring",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Crocodile",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.webp",
+  "tile": "print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.s.webp"
  },
  {
   "id": "13a6535d-7930-4fb0-88cb-3323cdc8f6d4",
@@ -1820,6 +1963,19 @@
   "tile": "print/olive/5108b5c2-b67f-44e2-a6ab-f3c399994459.s.webp"
  },
  {
+  "id": "9bba46d9-6bda-4dc7-a5c0-613a496dcb63",
+  "name": "Doorsworn Guard",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Soldier",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.webp",
+  "tile": "print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.s.webp"
+ },
+ {
   "id": "8adc2f98-78c0-4314-abd5-4c945020e5e0",
   "name": "Drag to the Deep",
   "set": "olive",
@@ -1961,6 +2117,19 @@
   "own": false,
   "file": "print/vanilla/cc32f6ce-cf79-4884-8493-2b28dfd256ca.webp",
   "tile": "print/vanilla/cc32f6ce-cf79-4884-8493-2b28dfd256ca.s.webp"
+ },
+ {
+  "id": "bc006f06-1cd5-4e9e-b154-df1804bc21b5",
+  "name": "Dune Raider",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/bc006f06-1cd5-4e9e-b154-df1804bc21b5.webp",
+  "tile": "print/saffron/bc006f06-1cd5-4e9e-b154-df1804bc21b5.s.webp"
  },
  {
   "id": "c4605664-ab8f-4008-8377-61970b0509ad",
@@ -2249,6 +2418,19 @@
   "tile": "print/vanilla/327c5e57-d19e-4379-a543-4a392ce6d191.s.webp"
  },
  {
+  "id": "86bbee5c-026a-45ab-9244-91c96a240ddd",
+  "name": "Ember of the Day Furnace",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/86bbee5c-026a-45ab-9244-91c96a240ddd.webp",
+  "tile": "print/saffron/86bbee5c-026a-45ab-9244-91c96a240ddd.s.webp"
+ },
+ {
   "id": "b901ad5e-8e26-430b-b644-d2f95a805ebe",
   "name": "Emerald Chest",
   "set": "power-creep",
@@ -2431,6 +2613,19 @@
   "tile": "print/vanilla/5fb6256d-1a8b-4883-ac0e-b903db15d826.s.webp"
  },
  {
+  "id": "1366a050-7ae4-43af-8e5b-734f5172f239",
+  "name": "Falcon of the Morning",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Bird",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.webp",
+  "tile": "print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.s.webp"
+ },
+ {
   "id": "ac88c304-fa49-4ba8-987d-04dbf15534de",
   "name": "Falconer",
   "set": "vanilla",
@@ -2600,6 +2795,19 @@
   "tile": "print/vanilla/86d0be1d-3c1b-4aca-8e8c-fce2f448843b.s.webp"
  },
  {
+  "id": "6cf79beb-1433-4f0e-9b8e-d2946a334d28",
+  "name": "Flood Registers",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/6cf79beb-1433-4f0e-9b8e-d2946a334d28.webp",
+  "tile": "print/saffron/6cf79beb-1433-4f0e-9b8e-d2946a334d28.s.webp"
+ },
+ {
   "id": "248661ac-2eb2-41f2-9a64-8f294aabc88e",
   "name": "Flying Fortress",
   "set": "vanilla",
@@ -2624,6 +2832,19 @@
   "own": false,
   "file": "print/vanilla/b9951f4e-1c63-4a03-b7b2-787e904effaa.webp",
   "tile": "print/vanilla/b9951f4e-1c63-4a03-b7b2-787e904effaa.s.webp"
+ },
+ {
+  "id": "44713b95-ec3b-42cf-8178-acbb300f176c",
+  "name": "Ford Serpent",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — River Serpent",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp",
+  "tile": "print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.s.webp"
  },
  {
   "id": "fe68f069-6e7f-4d66-9db9-c76a4338b53d",
@@ -3107,6 +3328,19 @@
   "tile": "print/vanilla/2458db5c-0fd7-4f4c-98e7-b15b3de092cd.s.webp"
  },
  {
+  "id": "4cb9b91f-b681-4697-8072-197f295feb32",
+  "name": "Harvest of Saffron",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/4cb9b91f-b681-4697-8072-197f295feb32.webp",
+  "tile": "print/saffron/4cb9b91f-b681-4697-8072-197f295feb32.s.webp"
+ },
+ {
   "id": "eed4f35c-f588-465a-9c39-0a19cddafe15",
   "name": "Haunted Graveyard",
   "set": "vanilla",
@@ -3326,6 +3560,19 @@
   "own": false,
   "file": "print/vanilla/9babf15e-101a-4d52-9c97-c0fb50a8fb88.webp",
   "tile": "print/vanilla/9babf15e-101a-4d52-9c97-c0fb50a8fb88.s.webp"
+ },
+ {
+  "id": "335e0f78-b56f-4629-bbb7-6533fbd30b27",
+  "name": "Ibis Flock",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Bird",
+  "cost": 1,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/335e0f78-b56f-4629-bbb7-6533fbd30b27.webp",
+  "tile": "print/saffron/335e0f78-b56f-4629-bbb7-6533fbd30b27.s.webp"
  },
  {
   "id": "ecb9b65b-39aa-4106-973a-2ee3ec649897",
@@ -3549,6 +3796,19 @@
   "tile": "print/vanilla/d82feac4-f3c7-4c0b-ab97-20d983e275a0.s.webp"
  },
  {
+  "id": "8032a94a-2d70-453b-8b11-97909852eb39",
+  "name": "Ka Replica",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Spell",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/8032a94a-2d70-453b-8b11-97909852eb39.webp",
+  "tile": "print/saffron/8032a94a-2d70-453b-8b11-97909852eb39.s.webp"
+ },
+ {
   "id": "d7fe5a63-27f2-4956-b16a-5bdb4c8ef697",
   "name": "Kai Dorellis",
   "set": "vanilla",
@@ -3638,6 +3898,19 @@
   "own": true,
   "file": "print/olive/f566c2fb-d6f8-4876-b9b6-07f2d325c5e7.webp",
   "tile": "print/olive/f566c2fb-d6f8-4876-b9b6-07f2d325c5e7.s.webp"
+ },
+ {
+  "id": "630158c2-db00-4a52-8dcc-1bebf444dbb4",
+  "name": "Keeper of the Seal",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 1,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.webp",
+  "tile": "print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.s.webp"
  },
  {
   "id": "1057ff5b-e743-4021-ab49-073df438a495",
@@ -4732,6 +5005,19 @@
   "tile": "print/vanilla/01a2436d-8874-49a0-9f4d-154c61ae6651.s.webp"
  },
  {
+  "id": "3d15c8ba-b306-4dbd-b65f-687cb730d255",
+  "name": "Night Ambush",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/3d15c8ba-b306-4dbd-b65f-687cb730d255.webp",
+  "tile": "print/saffron/3d15c8ba-b306-4dbd-b65f-687cb730d255.s.webp"
+ },
+ {
   "id": "47b9ee5f-9a93-4c4c-a4fc-2ad5a306c8c0",
   "name": "Nightgaunt",
   "set": "vanilla",
@@ -4756,6 +5042,19 @@
   "own": false,
   "file": "print/vanilla/e2985a28-ee20-4b9e-908c-dddcd2aa1493.webp",
   "tile": "print/vanilla/e2985a28-ee20-4b9e-908c-dddcd2aa1493.s.webp"
+ },
+ {
+  "id": "ba0df579-dccd-477c-8c9d-6555ef3b06bd",
+  "name": "Nilotic Crocodile",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Crocodile",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ba0df579-dccd-477c-8c9d-6555ef3b06bd.webp",
+  "tile": "print/saffron/ba0df579-dccd-477c-8c9d-6555ef3b06bd.s.webp"
  },
  {
   "id": "97f9e03b-9666-48d0-a44e-2ad59ae2e578",
@@ -5512,6 +5811,19 @@
   "tile": "print/vanilla/78f9feb6-6f9d-409d-a844-4af86882e8f5.s.webp"
  },
  {
+  "id": "ccc8eb12-7425-430a-8e43-2c9a81e42557",
+  "name": "River's Turn",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ccc8eb12-7425-430a-8e43-2c9a81e42557.webp",
+  "tile": "print/saffron/ccc8eb12-7425-430a-8e43-2c9a81e42557.s.webp"
+ },
+ {
   "id": "1301cb08-782a-4444-b2c4-2611b08b71bd",
   "name": "Rock Scorpion",
   "set": "vanilla",
@@ -5692,6 +6004,19 @@
   "own": true,
   "file": "print/olive/739d65e2-01c3-4c4d-9127-12fa89c2fb51.webp",
   "tile": "print/olive/739d65e2-01c3-4c4d-9127-12fa89c2fb51.s.webp"
+ },
+ {
+  "id": "3c212929-f8d7-44c1-8c3e-0b6a3d057986",
+  "name": "Salvaged Anchor",
+  "set": "olive",
+  "faction": "none",
+  "type": "Relic — Equipment",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/olive/3c212929-f8d7-44c1-8c3e-0b6a3d057986.webp",
+  "tile": "print/olive/3c212929-f8d7-44c1-8c3e-0b6a3d057986.s.webp"
  },
  {
   "id": "a7229396-f9ec-4516-b83d-73e3291b5527",
@@ -6812,6 +7137,45 @@
   "tile": "print/olive/588dbd61-5389-468e-a6be-84b5b40c3da9.s.webp"
  },
  {
+  "id": "8c4e1437-2899-4903-9f08-dc5d19800f9f",
+  "name": "The Ankh of the Morning",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Enchantment",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/8c4e1437-2899-4903-9f08-dc5d19800f9f.webp",
+  "tile": "print/saffron/8c4e1437-2899-4903-9f08-dc5d19800f9f.s.webp"
+ },
+ {
+  "id": "e6fcd862-c5e1-4ed1-b5b2-940c644430ff",
+  "name": "The Answering Servant",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp",
+  "tile": "print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.s.webp"
+ },
+ {
+  "id": "f7f49a77-542a-49cd-86bb-c7dbcc4d139a",
+  "name": "The Ba-Bird of the West",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Bird",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp",
+  "tile": "print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.s.webp"
+ },
+ {
   "id": "5b6a8023-001f-4c05-821a-9c4d633c75d3",
   "name": "The Book of Leaves",
   "set": "vanilla",
@@ -6823,6 +7187,19 @@
   "own": false,
   "file": "print/vanilla/5b6a8023-001f-4c05-821a-9c4d633c75d3.webp",
   "tile": "print/vanilla/5b6a8023-001f-4c05-821a-9c4d633c75d3.s.webp"
+ },
+ {
+  "id": "0699bf78-698a-4df4-8152-c35a7d027538",
+  "name": "The Bringer of the Dusk",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Pharaoh",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp",
+  "tile": "print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.s.webp"
  },
  {
   "id": "95f57eb0-7867-466a-bfcb-871f9a071de4",
@@ -6890,6 +7267,136 @@
   "tile": "print/vanilla/748181b3-64b4-485a-bacf-5bf47ccd89b2.s.webp"
  },
  {
+  "id": "d7b47629-bbaf-4f06-b0b0-e93fd7b99c80",
+  "name": "The Court's Tithe",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d7b47629-bbaf-4f06-b0b0-e93fd7b99c80.webp",
+  "tile": "print/saffron/d7b47629-bbaf-4f06-b0b0-e93fd7b99c80.s.webp"
+ },
+ {
+  "id": "c73457d8-eb84-4cc7-b3f8-3d3be9580abf",
+  "name": "The Crook of the Shepherd King",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic — Equipment",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/c73457d8-eb84-4cc7-b3f8-3d3be9580abf.webp",
+  "tile": "print/saffron/c73457d8-eb84-4cc7-b3f8-3d3be9580abf.s.webp"
+ },
+ {
+  "id": "5089f955-679f-44a4-9b40-f5c33889944e",
+  "name": "The Crowned Crocodile",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — Crocodile",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp",
+  "tile": "print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.s.webp"
+ },
+ {
+  "id": "0a40d4ac-c548-4cde-878e-24f3368e3f7b",
+  "name": "The Dawn Heron",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Bird",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.webp",
+  "tile": "print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.s.webp"
+ },
+ {
+  "id": "ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b",
+  "name": "The Decree of Conscription",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Spell — Decree",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp",
+  "tile": "print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.s.webp"
+ },
+ {
+  "id": "08ef76e1-1e73-43e6-8d06-1ec5dd441ed2",
+  "name": "The Decree of Granaries",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Spell — Decree",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.webp",
+  "tile": "print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.s.webp"
+ },
+ {
+  "id": "c95894e8-6211-4464-aacf-e203bb188bd0",
+  "name": "The Decree of Masons",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Spell — Decree",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.webp",
+  "tile": "print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.s.webp"
+ },
+ {
+  "id": "d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b",
+  "name": "The Devourer of Hearts",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Devourer",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp",
+  "tile": "print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.s.webp"
+ },
+ {
+  "id": "2636e121-9d53-441f-93c7-9ce6d9491deb",
+  "name": "The Diver of the Fords",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp",
+  "tile": "print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.s.webp"
+ },
+ {
+  "id": "2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907",
+  "name": "The Dune Wolf",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Jackal",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.webp",
+  "tile": "print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.s.webp"
+ },
+ {
   "id": "c76f79ea-5471-4a15-b89b-fee907fe8867",
   "name": "The Earth-Shaker",
   "set": "olive",
@@ -6929,6 +7436,19 @@
   "tile": "print/olive/00d4772d-7844-4217-8948-8f384178ed1d.s.webp"
  },
  {
+  "id": "75cc9e74-2f2c-4857-8d80-26a891e1287d",
+  "name": "The Fire Carrier",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 1,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/75cc9e74-2f2c-4857-8d80-26a891e1287d.webp",
+  "tile": "print/saffron/75cc9e74-2f2c-4857-8d80-26a891e1287d.s.webp"
+ },
+ {
   "id": "1bfa8ad8-f177-4251-b351-e01fa06a89f4",
   "name": "The Fire-Drake of the Pass",
   "set": "olive",
@@ -6940,6 +7460,19 @@
   "own": true,
   "file": "print/olive/1bfa8ad8-f177-4251-b351-e01fa06a89f4.webp",
   "tile": "print/olive/1bfa8ad8-f177-4251-b351-e01fa06a89f4.s.webp"
+ },
+ {
+  "id": "46ae8162-44b2-4d80-b814-fbef6d3586b4",
+  "name": "The First Arrow",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 1,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.webp",
+  "tile": "print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.s.webp"
  },
  {
   "id": "251e5e5a-30d4-4d78-9bf9-deadd9b3162b",
@@ -6966,6 +7499,19 @@
   "own": true,
   "file": "print/olive/45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49.webp",
   "tile": "print/olive/45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49.s.webp"
+ },
+ {
+  "id": "a11569e7-b564-4d3e-9292-ef80a2c6a893",
+  "name": "The Great Pylon of the Rising Sun",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.webp",
+  "tile": "print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.s.webp"
  },
  {
   "id": "cd0497ef-00a0-4bbe-9c30-7b03718954f2",
@@ -7020,6 +7566,45 @@
   "tile": "print/olive/c9475deb-ecab-4890-8ba9-3ae1434ce079.s.webp"
  },
  {
+  "id": "9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0",
+  "name": "The Jar of the River",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.webp",
+  "tile": "print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.s.webp"
+ },
+ {
+  "id": "dadfad54-3f88-47fd-82af-2ffc9678f906",
+  "name": "The Khopesh",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic — Equipment",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/dadfad54-3f88-47fd-82af-2ffc9678f906.webp",
+  "tile": "print/saffron/dadfad54-3f88-47fd-82af-2ffc9678f906.s.webp"
+ },
+ {
+  "id": "9d4d687a-6131-4705-8414-919e92fce891",
+  "name": "The Labyrinth of the Twelve Gates",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp",
+  "tile": "print/saffron/9d4d687a-6131-4705-8414-919e92fce891.s.webp"
+ },
+ {
   "id": "fb50fbc1-9777-4303-b0af-5c2a03702b14",
   "name": "The Lead Coin",
   "set": "olive",
@@ -7059,6 +7644,32 @@
   "tile": "print/olive/2828fad8-5464-4464-a3b4-f8f3994a4890.s.webp"
  },
  {
+  "id": "8228f30e-2898-441b-8c64-8313ac41c8eb",
+  "name": "The Lotus Barge",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Event",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.webp",
+  "tile": "print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.s.webp"
+ },
+ {
+  "id": "b7f4a6a8-5e3a-48ca-b109-c80b28dc6918",
+  "name": "The Moving Camp",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.webp",
+  "tile": "print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.s.webp"
+ },
+ {
   "id": "32458756-44f5-46c8-8055-ff5981459e83",
   "name": "The Narrow Strait",
   "set": "olive",
@@ -7085,6 +7696,19 @@
   "tile": "print/vanilla/4b5cfa8e-bc47-40d9-b814-704813621fc0.s.webp"
  },
  {
+  "id": "d4a543e0-d954-40aa-ae46-152817c00069",
+  "name": "The Oasis of the Salt Road",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.webp",
+  "tile": "print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.s.webp"
+ },
+ {
   "id": "6d911926-2fb1-42ba-a525-d234b1147abb",
   "name": "The Olive Grove",
   "set": "olive",
@@ -7096,6 +7720,58 @@
   "own": true,
   "file": "print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.webp",
   "tile": "print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.s.webp"
+ },
+ {
+  "id": "a9e6ef49-f490-4039-a5cf-3aa5c8ba0662",
+  "name": "The Papyrus Clerk",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp",
+  "tile": "print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.s.webp"
+ },
+ {
+  "id": "59dddad4-7e11-4efe-9354-be93bcbfb2ed",
+  "name": "The Pearl Quay",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp",
+  "tile": "print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.s.webp"
+ },
+ {
+  "id": "458728ce-3bcf-48a4-894f-9434275178a3",
+  "name": "The Pharaoh Ascendant",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Pharaoh",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp",
+  "tile": "print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.s.webp"
+ },
+ {
+  "id": "5ea72a1e-7b38-4835-8360-87c0d25f75eb",
+  "name": "The Pharaoh's Needle",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.webp",
+  "tile": "print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.s.webp"
  },
  {
   "id": "eefd8b82-ed20-450b-9bb1-3feffa7de4b6",
@@ -7111,6 +7787,58 @@
   "tile": "print/olive/eefd8b82-ed20-450b-9bb1-3feffa7de4b6.s.webp"
  },
  {
+  "id": "34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf",
+  "name": "The Pool Lion",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Lion",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.webp",
+  "tile": "print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.s.webp"
+ },
+ {
+  "id": "cc40ebc9-f097-42c5-ab19-a21fb4250f44",
+  "name": "The Quiet Libation",
+  "set": "olive",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.webp",
+  "tile": "print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.s.webp"
+ },
+ {
+  "id": "62419bb4-c032-4409-bb2d-c4681880fafc",
+  "name": "The Red Brand",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Enchantment",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/62419bb4-c032-4409-bb2d-c4681880fafc.webp",
+  "tile": "print/saffron/62419bb4-c032-4409-bb2d-c4681880fafc.s.webp"
+ },
+ {
+  "id": "0f3ca6cf-2edd-4f88-91a8-4dfd698cc301",
+  "name": "The Reed Town of the Bends",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp",
+  "tile": "print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.s.webp"
+ },
+ {
   "id": "f257b244-c85f-4b0a-a2c2-e5cc4118928a",
   "name": "The Reef's Sting",
   "set": "olive",
@@ -7122,6 +7850,19 @@
   "own": true,
   "file": "print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.webp",
   "tile": "print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.s.webp"
+ },
+ {
+  "id": "0b2b4f95-63a3-4a94-8f1c-559bfb507445",
+  "name": "The River Horse",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Hippo",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.webp",
+  "tile": "print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.s.webp"
  },
  {
   "id": "19e727a7-d945-41a7-a5de-81a129c47553",
@@ -7137,6 +7878,84 @@
   "tile": "print/olive/19e727a7-d945-41a7-a5de-81a129c47553.s.webp"
  },
  {
+  "id": "21217e54-1243-4703-907c-78e4b4180e84",
+  "name": "The River's Push",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Enchantment",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp",
+  "tile": "print/saffron/21217e54-1243-4703-907c-78e4b4180e84.s.webp"
+ },
+ {
+  "id": "6ae28d93-cc14-4187-8bcf-0b982c0858ce",
+  "name": "The Royal Tithe",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/6ae28d93-cc14-4187-8bcf-0b982c0858ce.webp",
+  "tile": "print/saffron/6ae28d93-cc14-4187-8bcf-0b982c0858ce.s.webp"
+ },
+ {
+  "id": "b409f584-a247-4a21-afc3-c68ab08d01f9",
+  "name": "The Scarab of Khepri",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.webp",
+  "tile": "print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.s.webp"
+ },
+ {
+  "id": "359901c8-f4f7-4505-8709-fd85f6580486",
+  "name": "The Scribe of the Great House",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp",
+  "tile": "print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.s.webp"
+ },
+ {
+  "id": "c90d0128-c2ea-4bd8-952e-22027254a353",
+  "name": "The Seat of the Vizier",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.webp",
+  "tile": "print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.s.webp"
+ },
+ {
+  "id": "7fcc1cb8-49a1-4dd5-8f79-609653a34ee4",
+  "name": "The Second Death",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Enchantment",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/7fcc1cb8-49a1-4dd5-8f79-609653a34ee4.webp",
+  "tile": "print/saffron/7fcc1cb8-49a1-4dd5-8f79-609653a34ee4.s.webp"
+ },
+ {
   "id": "feb590af-f97c-447d-ac9a-5fc5247c40b3",
   "name": "The Senate's Backroom",
   "set": "vanilla",
@@ -7148,6 +7967,58 @@
   "own": false,
   "file": "print/vanilla/feb590af-f97c-447d-ac9a-5fc5247c40b3.webp",
   "tile": "print/vanilla/feb590af-f97c-447d-ac9a-5fc5247c40b3.s.webp"
+ },
+ {
+  "id": "3f5534a8-8566-4469-a064-2f79d02c6014",
+  "name": "The Serpent Gate",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Idol",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp",
+  "tile": "print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.s.webp"
+ },
+ {
+  "id": "0ea450fa-e72d-49d5-9ec0-149406c890b4",
+  "name": "The Serpopard Twins",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Serpopard",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.webp",
+  "tile": "print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.s.webp"
+ },
+ {
+  "id": "d0d25820-cf8f-4418-bbfd-0266f440f2d9",
+  "name": "The Shade of the Sycamore",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Enchantment",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.webp",
+  "tile": "print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.s.webp"
+ },
+ {
+  "id": "85a08417-bed9-4e16-8f50-88eb8cf8f37a",
+  "name": "The Sickle Moon",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Event",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/85a08417-bed9-4e16-8f50-88eb8cf8f37a.webp",
+  "tile": "print/saffron/85a08417-bed9-4e16-8f50-88eb8cf8f37a.s.webp"
  },
  {
   "id": "d0f24d60-15e7-4956-9340-54caf15f7a5b",
@@ -7163,6 +8034,71 @@
   "tile": "print/olive/d0f24d60-15e7-4956-9340-54caf15f7a5b.s.webp"
  },
  {
+  "id": "f3d74b3f-72a1-4981-96f4-3e0ea05f7801",
+  "name": "The Silent Court",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "City",
+  "cost": null,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp",
+  "tile": "print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.s.webp"
+ },
+ {
+  "id": "16cb0bdb-3ab0-4b46-99b6-a2afb220ed07",
+  "name": "The Sphinx of the Twin Horizons",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Sphinx",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp",
+  "tile": "print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.s.webp"
+ },
+ {
+  "id": "fe6e39af-c5c4-457a-a50e-ea6dea1e80df",
+  "name": "The Standard of the Dawn",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/fe6e39af-c5c4-457a-a50e-ea6dea1e80df.webp",
+  "tile": "print/saffron/fe6e39af-c5c4-457a-a50e-ea6dea1e80df.s.webp"
+ },
+ {
+  "id": "33d836e4-23f5-4922-941f-9f9aeec9fd48",
+  "name": "The Star Scribe",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — Human",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp",
+  "tile": "print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.s.webp"
+ },
+ {
+  "id": "95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1",
+  "name": "The Star-Priest of Iunu",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.webp",
+  "tile": "print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.s.webp"
+ },
+ {
   "id": "d5c1e6a6-529b-4536-bce4-679ed39a14d2",
   "name": "The Strait Leviathan",
   "set": "olive",
@@ -7174,6 +8110,32 @@
   "own": true,
   "file": "print/olive/d5c1e6a6-529b-4536-bce4-679ed39a14d2.webp",
   "tile": "print/olive/d5c1e6a6-529b-4536-bce4-679ed39a14d2.s.webp"
+ },
+ {
+  "id": "0540e531-9a81-4bd9-98b1-6d3deb1d4ec4",
+  "name": "The Sun Barque of Ra",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.webp",
+  "tile": "print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.s.webp"
+ },
+ {
+  "id": "edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42",
+  "name": "The Tomb's Retinue",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.webp",
+  "tile": "print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.s.webp"
  },
  {
   "id": "aecea24a-f44e-4b70-8528-a948109b2e7f",
@@ -7228,6 +8190,32 @@
   "tile": "print/olive/ac479e48-4922-4a0d-a8c0-1d7391734600.s.webp"
  },
  {
+  "id": "4d3068ae-cae9-4ff6-85b1-54d77638fce8",
+  "name": "The Veterans of the Dunes",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp",
+  "tile": "print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.s.webp"
+ },
+ {
+  "id": "69ff78e8-10e9-4ea9-af51-6f2a16ee6107",
+  "name": "The Weighing of the Heart",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Event",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/69ff78e8-10e9-4ea9-af51-6f2a16ee6107.webp",
+  "tile": "print/saffron/69ff78e8-10e9-4ea9-af51-6f2a16ee6107.s.webp"
+ },
+ {
   "id": "9e4afe2f-76ca-4a39-9543-6045c7373ef1",
   "name": "The Whirlpool Gate",
   "set": "olive",
@@ -7265,6 +8253,32 @@
   "own": true,
   "file": "print/olive/012e7899-b0e2-4820-8d92-d689b700116c.webp",
   "tile": "print/olive/012e7899-b0e2-4820-8d92-d689b700116c.s.webp"
+ },
+ {
+  "id": "27de51dd-8209-40a4-83d8-619e7c2b90bc",
+  "name": "The World Serpent",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — World Serpent",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/27de51dd-8209-40a4-83d8-619e7c2b90bc.webp",
+  "tile": "print/saffron/27de51dd-8209-40a4-83d8-619e7c2b90bc.s.webp"
+ },
+ {
+  "id": "af2d05a8-046a-403f-b1d3-85810ab6ce05",
+  "name": "The Wrapping Bearer",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/af2d05a8-046a-403f-b1d3-85810ab6ce05.webp",
+  "tile": "print/saffron/af2d05a8-046a-403f-b1d3-85810ab6ce05.s.webp"
  },
  {
   "id": "1d9ecfac-882d-4692-ae7e-b805a6c3e1ab",
@@ -7395,6 +8409,19 @@
   "own": true,
   "file": "print/olive/46bf074e-ef2a-466d-82b8-34e30a4fce28.webp",
   "tile": "print/olive/46bf074e-ef2a-466d-82b8-34e30a4fce28.s.webp"
+ },
+ {
+  "id": "6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4",
+  "name": "Torch Courier",
+  "set": "olive",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 1,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/olive/6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4.webp",
+  "tile": "print/olive/6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4.s.webp"
  },
  {
   "id": "9f99fd52-76f5-4569-8ecc-b694ec5da1b0",
@@ -7720,6 +8747,19 @@
   "own": true,
   "file": "print/power-creep/82be25a6-88c0-4724-863f-41af097f20fe.webp",
   "tile": "print/power-creep/82be25a6-88c0-4724-863f-41af097f20fe.s.webp"
+ },
+ {
+  "id": "d1c01539-8af8-456e-9dbf-c0a230ab53aa",
+  "name": "Ushabti Sentinel",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d1c01539-8af8-456e-9dbf-c0a230ab53aa.webp",
+  "tile": "print/saffron/d1c01539-8af8-456e-9dbf-c0a230ab53aa.s.webp"
  },
  {
   "id": "70e49db2-94a9-4417-9ad9-ae477b58a20d",

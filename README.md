@@ -1,7 +1,8 @@
 # An open source trading card game — all cards included
 
 Printed card faces of the **Vanilla** set, its expansion **Power Creep**,
-and **Olive**, a set that stands alone: 629 cards across
+**Olive**, a set that stands alone, and **Saffron**, another:
+709 cards across
 five factions, built on the libre card game
 [Arcmage](https://arcmage.org). Everything here is free to print, to
 change and to build on.
@@ -10,7 +11,8 @@ change and to build on.
 | --- | --- | --- |
 | Vanilla | 449 | The base set: all 448 cards of Arcmage with rules texts of this project's own, and one card of its own |
 | Power Creep | 55 | An expansion played with Vanilla — the strong cards with a price: five Legendary Conquerors (creatures of two colours, whose cost needs one mana of a second faction — a *Pact*), sixteen relics, three time spells, five hate spells, and more |
-| Olive | 125 | Ancient Greece, a set that stands on its own — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the new *suppress* rule: a breach can switch the defender's city bonus off for a day (`The enemy castle's bonus is disabled today.`) — the Siege-Breaker, for good. Still growing: more waves are coming |
+| Olive | 130 | Ancient Greece, a set that stands on its own — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the new *suppress* rule: a breach can switch the defender's city bonus off for a day (`The enemy castle's bonus is disabled today.`) — the Siege-Breaker, for good. Still growing: more waves are coming |
+| Saffron | 75 | Ancient Egypt under the Two Pharaohs — a king of the day and a king of the night who claim to be gods and are not: no god cards, only claims, beasts and relics. The set grew rules of its own: *Afterlife* (the first death each week is answered at dawn), *Tide*, *Plunder*, *Servant* and the *Decree* (a Legendary Effect in the court's words) |
 
 Every face carries the name of its set, beside its faction's.
 

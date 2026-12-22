@@ -1,6 +1,6 @@
 # Card index
 
-629 cards, sorted by name. Each has a full face (630×880) and a tile (252×352, `.s.webp`) in `print/<set>/`.
+709 cards, sorted by name. Each has a full face (630×880) and a tile (252×352, `.s.webp`) in `print/<set>/`.
 
 | Card | Set | Faction | Type | Artist | Artwork from | File |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -43,11 +43,13 @@
 | Baldras | vanilla | empire | Creature — Human Thug | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/c7d5d896-24f7-4f7c-b46b-f02ca5ba127f.webp) |
 | Bane | vanilla | darkLegion | Creature — Undead Skeleton | Chris Wilson | Battle for Wesnoth | [face](print/vanilla/c6ab3b04-d7a0-4b0f-b625-6cdafa5c336d.webp) |
 | Barefoot Philosopher | olive | empire | Creature — Human | — | this project | [face](print/olive/afaca546-adbb-44b8-ad0b-3b7f4d88a748.webp) |
+| Barge of the Sun | saffron | none | Relic | — | this project | [face](print/saffron/7b18600b-db0e-4f3d-97bc-c1a79d354091.webp) |
 | Barracks | vanilla | empire | City | Santiago Iborra | wtactics.org | [face](print/vanilla/b5cb9237-8084-4d44-b31c-9d001928de51.webp) |
 | Battering Ram | vanilla | empire | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/05e24047-1ed1-40d7-9c3b-a5769422cdd8.webp) |
 | Battle Frenzy | vanilla | redBanner | Spell | Liza Alyakova | wtactics.org | [face](print/vanilla/4ee82eb2-dba2-469d-96ef-575bde972fc9.webp) |
 | Battle Tortoise | vanilla | darkLegion | Creature — Reptile | doofus-01 | Battle for Wesnoth addon 'Archaic Era' | [face](print/vanilla/32367211-59ad-4594-b4a0-4b394e9df1f2.webp) |
 | Bearer | vanilla | empire | Creature — Soldier | Santiago Iborra | wtactics.org | [face](print/vanilla/d7956279-7d26-47bc-afc7-3a87af1af724.webp) |
+| Beekeeper of Hymettus | olive | gaian | Creature — Human | — | this project | [face](print/olive/4a891fe6-f830-4f00-8127-c77a056b4e24.webp) |
 | Begone | vanilla | empire | Creature — Human | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/e48c62a9-6ab2-4da0-9c02-c6194f43e7d8.webp) |
 | Benevolent Baron | vanilla | houseOfNobles | Creature — Human | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/c979c3ad-ee9f-4edf-a404-83ea994b38f2.webp) |
 | Bera Fencer | vanilla | empire | Creature — Human | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/7139d484-e0ca-4429-a69b-6afd4099e141.webp) |
@@ -72,10 +74,12 @@
 | Bottled Potion | vanilla | empire | Creature | Unrealsmoker (BramastaAji / mbah baji) | wtactics.org | [face](print/vanilla/7e48586b-bbb7-43f9-8618-bc1a75df018c.webp) |
 | Boulder-Roller | olive | darkLegion | Creature — Shade | — | this project | [face](print/olive/0e16456a-4fa5-4610-ac86-effd07c8f28f.webp) |
 | Bouncer | vanilla | empire | Creature — Ogre Thug | Bora Orcal | Battle for Wesnoth | [face](print/vanilla/626a283c-957b-4ce4-bc2a-1e7c21f0dbd7.webp) |
+| Bow Rider | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/cc1ef4b8-eacd-46a5-b8e6-cca72ceab12b.webp) |
 | Bracer of the Octopus | vanilla | houseOfNobles | Enchantment | Santiago Iborra | wtactics.org | [face](print/vanilla/ec0154c1-9b9f-487a-9ed9-4db223a38c11.webp) |
 | Brass Hive | power-creep | none | Relic | — | this project | [face](print/power-creep/b386600d-bba0-4249-bc12-97cff929e0b7.webp) |
 | Brave Approach | vanilla | empire | Spell | Nico Goeminne | wtactics.org | [face](print/vanilla/ec38ff9c-026f-4d56-b464-199407db7c5b.webp) |
 | Break the Sigil | olive | gaian | Spell | — | this project | [face](print/olive/435eca0d-f0bc-4a5c-8c82-b5855849480d.webp) |
+| Breath of Ammit | saffron | darkLegion | Spell | — | this project | [face](print/saffron/9f92fbc6-9700-44f3-957a-cd89b5a703a6.webp) |
 | Bronze Colossus | power-creep | none | Relic | — | this project | [face](print/power-creep/f2ee5fa8-fca5-4637-a9c5-78d0c583584a.webp) |
 | Bronze Spearpoint | olive | redBanner | Event | — | this project | [face](print/olive/02509827-c8cb-4c5b-80dc-c1d1e18b041b.webp) |
 | Brugur | vanilla | redBanner | Creature — Troll | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/57d5c7fb-9f8e-4e38-9db5-27219371b402.webp) |
@@ -87,19 +91,24 @@
 | Burning Stores | olive | redBanner | Event | — | this project | [face](print/olive/c582c47f-0cdc-4916-b7b2-0bbe13d3f527.webp) |
 | Cadhar Pass | vanilla | darkLegion | City | AI Generated | wtactics.org | [face](print/vanilla/22f56df9-24ba-4268-b0f3-542a032e7b0f.webp) |
 | Call to Aid | vanilla | gaian | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/5df799f2-8796-4d0d-abe0-dced3ece38d1.webp) |
+| Canopic Ward | saffron | darkLegion | Spell | — | this project | [face](print/saffron/e95a43db-f250-4846-96fe-046c8dc8269e.webp) |
 | Canyon of Stavine | vanilla | redBanner | City | Santiago Iborra | wtactics.org | [face](print/vanilla/aaef97fd-9bc7-4435-a13e-729e9575717e.webp) |
 | Capensis Scorpion | vanilla | darkLegion | Creature — Shadow | doofus-01 | Battle for Wesnoth | [face](print/vanilla/684e1ca7-0e44-4aad-8256-ed95ef8a402f.webp) |
 | Captain Athos | vanilla | houseOfNobles | Creature — Human Sailor | AI Generated | wtactics.org | [face](print/vanilla/9b9dc3f2-0898-431f-8a33-01ac7f98881d.webp) |
+| Caravan Master | saffron | gaian | Creature — Human | — | this project | [face](print/saffron/69e4c2d6-9a98-48d6-b691-1c36e7830cb3.webp) |
 | Card Collector | vanilla | empire | Creature — Human | Santiago Iborra | wtactics.org | [face](print/vanilla/e19d9e8b-fa7c-4353-8d0e-5b66b49ebfa4.webp) |
 | Carpe Diem | vanilla | houseOfNobles | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/34cc33ce-106c-4faa-bbbc-8a8b72c59717.webp) |
+| Cast Lots | olive | redBanner | Event | — | this project | [face](print/olive/e81aca1f-5162-470f-bd6b-440299bf0365.webp) |
 | Cave of the White Tree | vanilla | darkLegion | City — Hidden | Stefan Keller | Stefan Keller | [face](print/vanilla/fde7125b-923d-42cf-bccd-87ec176b06ab.webp) |
 | Censer-Bearer | olive | empire | Creature — Human | — | this project | [face](print/olive/0ea3cca6-55c1-4a5b-a327-cdc4b7923ec1.webp) |
 | Centaur Outrider | olive | gaian | Creature — Centaur | — | this project | [face](print/olive/d0fcb065-b13e-4fd4-946b-58c17470e8f7.webp) |
 | Centaur's Bow | vanilla | none | Relic — Equipment | Santiago Iborra | wtactics.org | [face](print/vanilla/853c888c-5dd8-48bc-a059-398deea0099f.webp) |
 | Centaur's Staff | vanilla | none | Relic — Equipment | Santiago Iborra | wtactics.org | [face](print/vanilla/168ee0ba-d0df-49f2-8829-10c67b9e46f2.webp) |
 | Chamber of  the Codex | vanilla | houseOfNobles | City | Lari Nieminen ln (zookeeper) | Battle for Wesnoth | [face](print/vanilla/afeee7b3-3e0c-474d-a265-2bb2eae62a94.webp) |
+| Champion of the Desert | saffron | redBanner | Creature — Champion | — | this project | [face](print/saffron/f0357718-0074-480d-b4ed-8015bc1a10b6.webp) |
 | Champion of the Sun | vanilla | redBanner | Creature — Soldier | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/3f2fa3df-d997-4cf3-ac0a-b5b389dde17a.webp) |
 | Changing Winds | vanilla | redBanner | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/b7249f63-3fd0-4ecd-b01a-15c7d7469dd4.webp) |
+| Chariot Vanguard | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/9a1aa19f-f95e-4920-8cec-3439d6b6705c.webp) |
 | Charlatan | vanilla | empire | Creature — Human | Santiago Iborra | wtactics.org | [face](print/vanilla/7551e602-b8f6-43c2-8f52-2c5ea0557286.webp) |
 | Chimera | vanilla | gaian | Creature — Lion Cat | doofus-01 | Battle for Wesnoth addon 'Archaic Era' | [face](print/vanilla/aacf0333-7473-4c6e-95a5-f0fdac93876e.webp) |
 | Cinder Wyrm | power-creep | redBanner | Creature — Dragon | — | this project | [face](print/power-creep/f53c2cc7-9108-4fb6-9109-deb8571c8141.webp) |
@@ -108,10 +117,12 @@
 | City Without Walls | olive | redBanner | City | — | this project | [face](print/olive/9c1fa8d1-28fc-4abd-b606-173741799202.webp) |
 | Coin for the Ferryman | olive | darkLegion | Spell | — | this project | [face](print/olive/871c8d46-d414-45c1-bf12-37ff8e1c5775.webp) |
 | Conscript | vanilla | empire | Creature — Soldier | Santiago Iborra | wtactics.org | [face](print/vanilla/c816fa46-fd19-4351-bcec-f9c536fdb33b.webp) |
+| Copper of the Fords | saffron | none | Relic | — | this project | [face](print/saffron/8d7c7e27-6ccf-44e3-8cc9-6490a67d1b7c.webp) |
 | Coral Labyrinth | vanilla | houseOfNobles | City | Santiago Iborra | wtactics.org | [face](print/vanilla/33b537bd-7d63-49d0-a3ee-7faac37866a9.webp) |
 | Corvoidea | vanilla | gaian | City | Stefan Keller | Stefan Keller | [face](print/vanilla/b790faf7-ecf4-4a70-8968-d73df4485819.webp) |
 | Court Mimic | power-creep | houseOfNobles | Creature — Merfolk | — | this project | [face](print/power-creep/deaec02f-1912-4bf1-8c17-9f4f6cf30689.webp) |
 | Crelanu | vanilla | houseOfNobles | Creature — Human Wizard | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/003338dc-7bb7-460e-85f9-49480000aed6.webp) |
+| Crocodile of the Fire Ring | saffron | gaian | Creature — Crocodile | — | this project | [face](print/saffron/8aea766c-8eb4-42eb-8f88-26094cf00373.webp) |
 | Crop Token | vanilla | gaian | Creature — Flower | Santiago Iborra | wtactics.org | [face](print/vanilla/13a6535d-7930-4fb0-88cb-3323cdc8f6d4.webp) |
 | Crown of Ash | vanilla | gaian | Spell | Liza Alyakova | wtacticts.org | [face](print/vanilla/c56e33a9-8341-4fba-b1be-8086c9eb2c89.webp) |
 | Crown of Ivy | olive | gaian | Enchantment | — | this project | [face](print/olive/fdfd28eb-4df0-4be2-afe7-e13794e733e6.webp) |
@@ -144,6 +155,7 @@
 | Dimensional Pocket | vanilla | empire | Spell | Santiago Iborra | wtactics.org | [face](print/vanilla/fdc5e072-f3bb-4156-992f-16d322651fd9.webp) |
 | Django | vanilla | redBanner | Creature — Orc | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/936dcdee-f28f-4a7c-84fb-d244ec9a5da8.webp) |
 | Dolphin Rider | olive | houseOfNobles | Creature — Seafolk Mariner | — | this project | [face](print/olive/5108b5c2-b67f-44e2-a6ab-f3c399994459.webp) |
+| Doorsworn Guard | saffron | empire | Creature — Soldier | — | this project | [face](print/saffron/9bba46d9-6bda-4dc7-a5c0-613a496dcb63.webp) |
 | Drag to the Deep | olive | houseOfNobles | Spell | — | this project | [face](print/olive/8adc2f98-78c0-4314-abd5-4c945020e5e0.webp) |
 | Dragon Armor | vanilla | empire | Enchantment | Santiago Iborra | wtactics.org | [face](print/vanilla/04ade3ab-2ebc-449f-902e-af1558b689c7.webp) |
 | Dragon Bath | vanilla | redBanner | City | Santiago Iborra | wtactics.org | [face](print/vanilla/77c05acb-abff-4bc3-9189-3d5b77021d8f.webp) |
@@ -155,6 +167,7 @@
 | Drugur | vanilla | redBanner | Creature — Troll | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/2c7eccba-5e9e-4c42-9c15-88cb34880fc7.webp) |
 | Dryad of the Young Olive | olive | gaian | Creature — Dryad | — | this project | [face](print/olive/0ff74730-c516-4f9f-98ff-7285b0902346.webp) |
 | Dufus | vanilla | houseOfNobles | Creature — Merfolk | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/cc32f6ce-cf79-4884-8493-2b28dfd256ca.webp) |
+| Dune Raider | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/bc006f06-1cd5-4e9e-b154-df1804bc21b5.webp) |
 | Durstorn | vanilla | empire | Creature — Imp | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/c4605664-ab8f-4008-8377-61970b0509ad.webp) |
 | Dusk Knight | vanilla | empire | Creature — Knight Soldier | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/56fb76b4-9133-455f-9913-2ab70eea56bd.webp) |
 | Duskband | vanilla | redBanner | City | Santiago Iborra | wtactics.org | [face](print/vanilla/55f49da3-ea6c-45bf-bfe3-3ef2d08808fc.webp) |
@@ -177,6 +190,7 @@
 | Elvish Scout | vanilla | gaian | Creature — Elf | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/baf33cd0-246e-458f-8a53-ac1927a57b9e.webp) |
 | Elvish Shaman | vanilla | gaian | Creature — Elf | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/c2817f5d-fe1e-452c-9d99-744239d25944.webp) |
 | Elvish Sorceress | vanilla | gaian | Creature — Elf | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/327c5e57-d19e-4379-a543-4a392ce6d191.webp) |
+| Ember of the Day Furnace | saffron | none | Relic | — | this project | [face](print/saffron/86bbee5c-026a-45ab-9244-91c96a240ddd.webp) |
 | Emerald Chest | power-creep | none | Relic | — | this project | [face](print/power-creep/b901ad5e-8e26-430b-b644-d2f95a805ebe.webp) |
 | Emma of White | vanilla | houseOfNobles | Creature — Human Keeper | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/1cb12833-f079-4f9f-b99e-5e868feb6660.webp) |
 | Enchanted Forest | vanilla | gaian | City | Santiago Iborra | wtactics.org | [face](print/vanilla/b5b07238-d7d0-47f2-abe0-a1d45b028d94.webp) |
@@ -191,6 +205,7 @@
 | Faction Recall | power-creep | houseOfNobles | Event | — | this project | [face](print/power-creep/568b9b1c-5836-4016-9d1f-dc1002e853b0.webp) |
 | Faction Signet | power-creep | none | Relic | — | this project | [face](print/power-creep/798c326f-a14d-48ef-acb6-08fd5535e08a.webp) |
 | Fading Morale | vanilla | empire | Enchantment | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/5fb6256d-1a8b-4883-ac0e-b903db15d826.webp) |
+| Falcon of the Morning | saffron | empire | Creature — Bird | — | this project | [face](print/saffron/1366a050-7ae4-43af-8e5b-734f5172f239.webp) |
 | Falconer | vanilla | gaian | Creature — Human | Santiago Iborra | wtactics.org | [face](print/vanilla/ac88c304-fa49-4ba8-987d-04dbf15534de.webp) |
 | Fallen Lancer | olive | darkLegion | Creature — Shade | — | this project | [face](print/olive/748d5e05-b1eb-4781-8701-34decb110d6c.webp) |
 | Farmland | vanilla | gaian | City | Santiago Iborra | wtactics.org | [face](print/vanilla/bc91e84b-f231-4997-8e94-7f9fcdddc982.webp) |
@@ -204,8 +219,10 @@
 | First Mate | vanilla | houseOfNobles | Creature — Human Sailor | Emilien Rotival | Emilien Rotival (Battle for Wesnoth) | [face](print/vanilla/d25b8ad7-5448-40d2-8ce0-c33807c3b51d.webp) |
 | First Rain | olive | gaian | Spell — Legendary Effect | — | this project | [face](print/olive/12f94bc7-a2c0-47a2-ab6d-69e3576e0c99.webp) |
 | Flartar | vanilla | empire | Creature — Human Thug | Phil Barber | Battle for Wesnoth | [face](print/vanilla/86d0be1d-3c1b-4aca-8e8c-fce2f448843b.webp) |
+| Flood Registers | saffron | gaian | City | — | this project | [face](print/saffron/6cf79beb-1433-4f0e-9b8e-d2946a334d28.webp) |
 | Flying Fortress | vanilla | gaian | City | Santiago Iborra | wtactics.org | [face](print/vanilla/248661ac-2eb2-41f2-9a64-8f294aabc88e.webp) |
 | Footsoldier | vanilla | empire | Creature — Soldier | Santiago Iborra | wtactics.org | [face](print/vanilla/b9951f4e-1c63-4a03-b7b2-787e904effaa.webp) |
+| Ford Serpent | saffron | houseOfNobles | Creature — River Serpent | — | this project | [face](print/saffron/44713b95-ec3b-42cf-8178-acbb300f176c.webp) |
 | Forgiving Vampire | vanilla | darkLegion | Creature — Vampire | Santiago Iborra | wtactics.org | [face](print/vanilla/fe68f069-6e7f-4d66-9db9-c76a4338b53d.webp) |
 | Fortuna | vanilla | empire | Creature — Legend Human | Unrealsmoker (BramastaAji / mbah baji) | wtactics.org | [face](print/vanilla/373f13d5-087c-4cf5-8847-14057d49f5c4.webp) |
 | Foul Imps | vanilla | darkLegion | Creature — Imp | Santiago Iborra | wtactics.org | [face](print/vanilla/e040f4e6-5826-4ff2-aa37-267d204b254d.webp) |
@@ -243,6 +260,7 @@
 | Guincho | vanilla | redBanner | City | Santiago Iborra | wtactics.org | [face](print/vanilla/bc00fbc3-1550-414a-8f81-66ecb29c36b5.webp) |
 | Gutter Swarm | power-creep | darkLegion | Creature — Rat | — | this project | [face](print/power-creep/5d14e4ef-88bf-4d9f-bc1b-3e3ae5dce897.webp) |
 | Gwabbo | vanilla | houseOfNobles | Creature — Merfolk | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/2458db5c-0fd7-4f4c-98e7-b15b3de092cd.webp) |
+| Harvest of Saffron | saffron | gaian | Spell | — | this project | [face](print/saffron/4cb9b91f-b681-4697-8072-197f295feb32.webp) |
 | Haunted Graveyard | vanilla | darkLegion | City | Santiago Iborra | wtactics.org | [face](print/vanilla/eed4f35c-f588-465a-9c39-0a19cddafe15.webp) |
 | Heart of Marble | olive | empire | Enchantment | — | this project | [face](print/olive/08c2721f-32ad-40e3-b7d7-44177202a6e3.webp) |
 | Heavy Infantry | vanilla | empire | Creature — Soldier | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/6b9f5ff9-50ad-4c4c-8da6-7a493ae6fef2.webp) |
@@ -260,6 +278,7 @@
 | Hydra Spawn | vanilla | darkLegion | Creature — Hydra | Santiago Iborra | wtactics.org | [face](print/vanilla/10e27011-c906-4ce3-b48c-93382cc68606.webp) |
 | Hydra's Awakening | vanilla | darkLegion | Spell | Santiago Iborra | wtactics.org | [face](print/vanilla/c201b2b5-ed36-4aa2-84d7-c948b2eba30d.webp) |
 | Hydra's Lair | vanilla | darkLegion | City | Santiago Iborra | wtactics.org | [face](print/vanilla/9babf15e-101a-4d52-9c97-c0fb50a8fb88.webp) |
+| Ibis Flock | saffron | gaian | Creature — Bird | — | this project | [face](print/saffron/335e0f78-b56f-4629-bbb7-6533fbd30b27.webp) |
 | Ice Owl | vanilla | gaian | Creature — Owl Bird | doofus-01 | Battle for Wesnoth addon 'Archaic Era' | [face](print/vanilla/ecb9b65b-39aa-4106-973a-2ee3ec649897.webp) |
 | Ice Seal | vanilla | gaian | Creature — Seal | doofus-01 | Battle for Wesnoth addon 'Archaic Era' | [face](print/vanilla/685c3639-d2db-4b9a-9311-8d04b7ae097b.webp) |
 | Idol of Copan | vanilla | houseOfNobles | City | Frederick Catherwood | Views of ancient monuments in Central America, Chiapas and Yucatan (www.oldbookillustrations.com) | [face](print/vanilla/954f4d21-6d01-48d6-a5db-c71d99cfacbf.webp) |
@@ -277,6 +296,7 @@
 | Jet Chest | power-creep | none | Relic | — | this project | [face](print/power-creep/551af1a7-d89b-491b-8dad-0005ba3d2698.webp) |
 | Jetto | vanilla | empire | Creature — Thug | Christian Sirviö | Battle for Wesnoth | [face](print/vanilla/0951154f-4317-4eec-ada1-ed6260bc1e58.webp) |
 | Jevyan's Advice | vanilla | darkLegion | Spell | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/d82feac4-f3c7-4c0b-ab97-20d983e275a0.webp) |
+| Ka Replica | saffron | houseOfNobles | Spell | — | this project | [face](print/saffron/8032a94a-2d70-453b-8b11-97909852eb39.webp) |
 | Kai Dorellis | vanilla | houseOfNobles | Creature — Merfolk | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/d7fe5a63-27f2-4956-b16a-5bdb4c8ef697.webp) |
 | Kai Krellis | vanilla | houseOfNobles | Creature — Merfolk | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/9ead45ac-4893-46e7-b048-0851442c9604.webp) |
 | Kaleh, son of Garak | vanilla | redBanner | Creature — Elf Human | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/f563c442-146e-4c4f-9534-dc8581be0a67.webp) |
@@ -284,6 +304,7 @@
 | Karma | vanilla | houseOfNobles | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/c8268d0c-aeec-4290-be42-6da290430049.webp) |
 | Kaɾka Sunɔ | vanilla | empire | City | Santiago Iborra | wtactics.org | [face](print/vanilla/6d2aba61-787b-4f9c-8654-d27175a655ee.webp) |
 | Keeper of the Orchard | olive | gaian | Creature — Human | — | this project | [face](print/olive/f566c2fb-d6f8-4876-b9b6-07f2d325c5e7.webp) |
+| Keeper of the Seal | saffron | empire | Creature — Human | — | this project | [face](print/saffron/630158c2-db00-4a52-8dcc-1bebf444dbb4.webp) |
 | Keeper of the White Root | olive | gaian | Creature — Human | — | this project | [face](print/olive/1057ff5b-e743-4021-ab49-073df438a495.webp) |
 | Kelp Forest | vanilla | houseOfNobles | City | Santiago Iborra | wtactics.org | [face](print/vanilla/a6dd17d6-9f29-40ff-bf06-46672b0cfa5a.webp) |
 | Keres' Touch | olive | darkLegion | Spell | — | this project | [face](print/olive/ac5b7b14-02e6-4422-953d-db01213f3a85.webp) |
@@ -368,8 +389,10 @@
 | Net-Cutter | olive | houseOfNobles | Creature — Seafolk | — | this project | [face](print/olive/92b4ba8b-559a-414d-b1a5-d268c428780c.webp) |
 | New Wine | olive | gaian | Spell | — | this project | [face](print/olive/9539a1ce-2fa2-45c0-8fa5-d4714ba6dd12.webp) |
 | Nhuk | vanilla | redBanner | Creature — Orc | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/01a2436d-8874-49a0-9f4d-154c61ae6651.webp) |
+| Night Ambush | saffron | redBanner | Event | — | this project | [face](print/saffron/3d15c8ba-b306-4dbd-b65f-687cb730d255.webp) |
 | Nightgaunt | vanilla | darkLegion | Creature — Shadow | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/47b9ee5f-9a93-4c4c-a4fc-2ad5a306c8c0.webp) |
 | Nightingale | vanilla | gaian | Creature — Bird | Santiago Iborra | wtactics.org | [face](print/vanilla/e2985a28-ee20-4b9e-908c-dddcd2aa1493.webp) |
+| Nilotic Crocodile | saffron | gaian | Creature — Crocodile | — | this project | [face](print/saffron/ba0df579-dccd-477c-8c9d-6555ef3b06bd.webp) |
 | Nirvana of the Undead | vanilla | darkLegion | City | Santiago Iborra | wtactics.org | [face](print/vanilla/97f9e03b-9666-48d0-a44e-2ad59ae2e578.webp) |
 | Nourished Flower | vanilla | gaian | Creature — Flower | Santiago Iborra | wtactics.org | [face](print/vanilla/44836060-f6c4-432e-8122-8442ac9ab21a.webp) |
 | Numb of the Deep | olive | houseOfNobles | Spell | — | this project | [face](print/olive/bb33cc6b-a684-4a57-83c9-5e4d7fae1a42.webp) |
@@ -428,6 +451,7 @@
 | Ring of Aquash | vanilla | gaian | Spell | AI Generated | wtactics.org | [face](print/vanilla/1ec313d3-b8b6-43f4-a06f-77ee59ac30e6.webp) |
 | Rise of the Phoenix | vanilla | redBanner | Event | doofus-01 | Battle for Wesnoth addon 'Archaic Era' | [face](print/vanilla/d6e91536-5cbe-4b7f-b5be-1c95feab71c3.webp) |
 | River Temple | vanilla | houseOfNobles | City | Roberts, David | Egypt & Nubia, vol. 2 (www.oldbookillustrations.com) | [face](print/vanilla/78f9feb6-6f9d-409d-a844-4af86882e8f5.webp) |
+| River's Turn | saffron | houseOfNobles | Spell | — | this project | [face](print/saffron/ccc8eb12-7425-430a-8e43-2c9a81e42557.webp) |
 | Rock Scorpion | vanilla | darkLegion | Creature — Shadow | doofus-01 | Battle for Wesnoth | [face](print/vanilla/1301cb08-782a-4444-b2c4-2611b08b71bd.webp) |
 | Roll of the Dice | vanilla | empire | Spell | Santiago Iborra | wtactics.org | [face](print/vanilla/234d8bca-f428-4277-8e28-63e88fad7306.webp) |
 | Rope Trap | vanilla | gaian | Enchantment | Santiago Iborra | wtactics.org | [face](print/vanilla/1b52cb65-e80a-4acd-afb6-1c4759c82577.webp) |
@@ -442,6 +466,7 @@
 | Sailor | vanilla | houseOfNobles | Creature — Human Sailor | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/caae2a09-78f3-4651-ae59-bef26b9b233f.webp) |
 | Salt the Roots | olive | houseOfNobles | Event | — | this project | [face](print/olive/150eaea1-6cf5-4a05-acae-caa8ab2b6f46.webp) |
 | Salvage of the Strait | olive | houseOfNobles | Spell | — | this project | [face](print/olive/739d65e2-01c3-4c4d-9127-12fa89c2fb51.webp) |
+| Salvaged Anchor | olive | none | Relic — Equipment | — | this project | [face](print/olive/3c212929-f8d7-44c1-8c3e-0b6a3d057986.webp) |
 | Sanctuary | vanilla | gaian | City | Santiago Iborra | wtactics.org | [face](print/vanilla/a7229396-f9ec-4516-b83d-73e3291b5527.webp) |
 | Sand Sculpture | vanilla | redBanner | Spell | Santiago Iborra | wtactics.org | [face](print/vanilla/93f27f7c-6bc2-4632-ba69-1898e13ab087.webp) |
 | Santiago, The Painter | vanilla | houseOfNobles | Creature — Human | Santiago Iborra | wtactics.org | [face](print/vanilla/7a0cd6db-e585-4ebf-b23e-a43c3992427d.webp) |
@@ -528,41 +553,94 @@
 | Temple of Ash | vanilla | gaian | City | David Revoy | David Revoy (www.peppercarrot.com) | [face](print/vanilla/b1e4cfc7-3115-4773-986d-1f2769d1171e.webp) |
 | Temple of Ish | vanilla | gaian | City | David Revoy | David Revoy (www.peppercarrot.com) | [face](print/vanilla/3315ea29-23c7-4ece-98d2-9dbdf340b33f.webp) |
 | The Ancient of the Grove | olive | gaian | Creature — Treefolk | — | this project | [face](print/olive/588dbd61-5389-468e-a6be-84b5b40c3da9.webp) |
+| The Ankh of the Morning | saffron | empire | Enchantment | — | this project | [face](print/saffron/8c4e1437-2899-4903-9f08-dc5d19800f9f.webp) |
+| The Answering Servant | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/e6fcd862-c5e1-4ed1-b5b2-940c644430ff.webp) |
+| The Ba-Bird of the West | saffron | darkLegion | Creature — Bird | — | this project | [face](print/saffron/f7f49a77-542a-49cd-86bb-c7dbcc4d139a.webp) |
 | The Book of Leaves | vanilla | gaian | Spell | Liza Alyakova and Nico Goeminne | wtactics.org | [face](print/vanilla/5b6a8023-001f-4c05-821a-9c4d633c75d3.webp) |
+| The Bringer of the Dusk | saffron | darkLegion | Creature — Pharaoh | — | this project | [face](print/saffron/0699bf78-698a-4df4-8152-c35a7d027538.webp) |
 | The Bronze Threshold | olive | darkLegion | City | — | this project | [face](print/olive/95f57eb0-7867-466a-bfcb-871f9a071de4.webp) |
 | The Bronze Titan | olive | empire | Creature — Giant | — | this project | [face](print/olive/e8d72791-e87f-481d-af15-adc913a125e6.webp) |
 | The Bronze-Clad Fury | olive | redBanner | Creature — God | — | this project | [face](print/olive/95a0573a-de30-4a3a-a9ed-695f6d8c2966.webp) |
 | The Campaign Chest | olive | none | Relic | — | this project | [face](print/olive/45ea02da-bdab-470d-aaeb-022bc3ec7d11.webp) |
 | The Council's Verdict | vanilla | gaian | Spell | Unrealsmoker (BramastaAji / mbah baji) | wtactics.org | [face](print/vanilla/748181b3-64b4-485a-bacf-5bf47ccd89b2.webp) |
+| The Court's Tithe | saffron | darkLegion | Spell | — | this project | [face](print/saffron/d7b47629-bbaf-4f06-b0b0-e93fd7b99c80.webp) |
+| The Crook of the Shepherd King | saffron | none | Relic — Equipment | — | this project | [face](print/saffron/c73457d8-eb84-4cc7-b3f8-3d3be9580abf.webp) |
+| The Crowned Crocodile | saffron | houseOfNobles | Creature — Crocodile | — | this project | [face](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) |
+| The Dawn Heron | saffron | gaian | Creature — Bird | — | this project | [face](print/saffron/0a40d4ac-c548-4cde-878e-24f3368e3f7b.webp) |
+| The Decree of Conscription | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp) |
+| The Decree of Granaries | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.webp) |
+| The Decree of Masons | saffron | empire | Spell — Decree | — | this project | [face](print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.webp) |
+| The Devourer of Hearts | saffron | darkLegion | Creature — Devourer | — | this project | [face](print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp) |
+| The Diver of the Fords | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp) |
+| The Dune Wolf | saffron | redBanner | Creature — Jackal | — | this project | [face](print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.webp) |
 | The Earth-Shaker | olive | houseOfNobles | Creature — God | — | this project | [face](print/olive/c76f79ea-5471-4a15-b89b-fee907fe8867.webp) |
 | The Emperor's Peace | power-creep | empire | Spell | — | this project | [face](print/power-creep/2a79a8dd-2569-4ee4-90ee-b89223be87bf.webp) |
 | The Festival City | olive | empire | City | — | this project | [face](print/olive/00d4772d-7844-4217-8948-8f384178ed1d.webp) |
+| The Fire Carrier | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/75cc9e74-2f2c-4857-8d80-26a891e1287d.webp) |
 | The Fire-Drake of the Pass | olive | redBanner | Creature — Dragon | — | this project | [face](print/olive/1bfa8ad8-f177-4251-b351-e01fa06a89f4.webp) |
+| The First Arrow | saffron | redBanner | Event | — | this project | [face](print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.webp) |
 | The Grave | vanilla | darkLegion | City | Stefan Keller | Stefan Keller | [face](print/vanilla/251e5e5a-30d4-4d78-9bf9-deadd9b3162b.webp) |
 | The Grave Colossus | olive | darkLegion | Creature — Shade | — | this project | [face](print/olive/45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49.webp) |
+| The Great Pylon of the Rising Sun | saffron | empire | City | — | this project | [face](print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.webp) |
 | The Grey-Eyed Strategist | olive | empire | Creature — God | — | this project | [face](print/olive/cd0497ef-00a0-4bbe-9c30-7b03718954f2.webp) |
 | The Hollow Horse | olive | none | Relic | — | this project | [face](print/olive/e6dc9e5b-ec17-4239-bcea-f64231cb703a.webp) |
 | The Iron Barracks | olive | redBanner | City | — | this project | [face](print/olive/529c1c0e-8845-4695-972f-39c2b60021b3.webp) |
 | The Iron Bed | olive | redBanner | Spell | — | this project | [face](print/olive/c9475deb-ecab-4890-8ba9-3ae1434ce079.webp) |
+| The Jar of the River | saffron | none | Relic | — | this project | [face](print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.webp) |
+| The Khopesh | saffron | none | Relic — Equipment | — | this project | [face](print/saffron/dadfad54-3f88-47fd-82af-2ffc9678f906.webp) |
+| The Labyrinth of the Twelve Gates | saffron | darkLegion | City | — | this project | [face](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) |
 | The Lead Coin | olive | empire | Enchantment | — | this project | [face](print/olive/fb50fbc1-9777-4303-b0af-5c2a03702b14.webp) |
 | The Long Walls | olive | empire | City | — | this project | [face](print/olive/7db3a8f8-ee3e-4c09-8300-982df5cab916.webp) |
 | The Long Withering | olive | darkLegion | Enchantment | — | this project | [face](print/olive/2828fad8-5464-4464-a3b4-f8f3994a4890.webp) |
+| The Lotus Barge | saffron | houseOfNobles | Event | — | this project | [face](print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.webp) |
+| The Moving Camp | saffron | redBanner | City | — | this project | [face](print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.webp) |
 | The Narrow Strait | olive | houseOfNobles | Event | — | this project | [face](print/olive/32458756-44f5-46c8-8055-ff5981459e83.webp) |
 | The Oak's Purser | vanilla | houseOfNobles | Creature — Human Sailor | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/4b5cfa8e-bc47-40d9-b814-704813621fc0.webp) |
+| The Oasis of the Salt Road | saffron | gaian | City | — | this project | [face](print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.webp) |
 | The Olive Grove | olive | gaian | City | — | this project | [face](print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.webp) |
+| The Papyrus Clerk | saffron | empire | Creature — Human | — | this project | [face](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) |
+| The Pearl Quay | saffron | houseOfNobles | City | — | this project | [face](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) |
+| The Pharaoh Ascendant | saffron | empire | Creature — Pharaoh | — | this project | [face](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) |
+| The Pharaoh's Needle | saffron | empire | City | — | this project | [face](print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.webp) |
 | The Piper of the High Pastures | olive | gaian | Creature — God Satyr | — | this project | [face](print/olive/eefd8b82-ed20-450b-9bb1-3feffa7de4b6.webp) |
+| The Pool Lion | saffron | gaian | Creature — Lion | — | this project | [face](print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.webp) |
+| The Quiet Libation | olive | darkLegion | Spell | — | this project | [face](print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.webp) |
+| The Red Brand | saffron | redBanner | Enchantment | — | this project | [face](print/saffron/62419bb4-c032-4409-bb2d-c4681880fafc.webp) |
+| The Reed Town of the Bends | saffron | houseOfNobles | City | — | this project | [face](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) |
 | The Reef's Sting | olive | houseOfNobles | Enchantment | — | this project | [face](print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.webp) |
+| The River Horse | saffron | gaian | Creature — Hippo | — | this project | [face](print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.webp) |
 | The River of Forgetting | olive | darkLegion | City | — | this project | [face](print/olive/19e727a7-d945-41a7-a5de-81a129c47553.webp) |
+| The River's Push | saffron | houseOfNobles | Enchantment | — | this project | [face](print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp) |
+| The Royal Tithe | saffron | empire | Spell | — | this project | [face](print/saffron/6ae28d93-cc14-4187-8bcf-0b982c0858ce.webp) |
+| The Scarab of Khepri | saffron | none | Relic | — | this project | [face](print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.webp) |
+| The Scribe of the Great House | saffron | empire | Creature — Human | — | this project | [face](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) |
+| The Seat of the Vizier | saffron | empire | City | — | this project | [face](print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.webp) |
+| The Second Death | saffron | darkLegion | Enchantment | — | this project | [face](print/saffron/7fcc1cb8-49a1-4dd5-8f79-609653a34ee4.webp) |
 | The Senate's Backroom | vanilla | empire | City | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/feb590af-f97c-447d-ac9a-5fc5247c40b3.webp) |
+| The Serpent Gate | saffron | empire | Creature — Idol | — | this project | [face](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) |
+| The Serpopard Twins | saffron | gaian | Creature — Serpopard | — | this project | [face](print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.webp) |
+| The Shade of the Sycamore | saffron | gaian | Enchantment | — | this project | [face](print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.webp) |
+| The Sickle Moon | saffron | gaian | Event | — | this project | [face](print/saffron/85a08417-bed9-4e16-8f50-88eb8cf8f37a.webp) |
 | The Siege-Breaker | olive | redBanner | Creature — Giant | — | this project | [face](print/olive/d0f24d60-15e7-4956-9340-54caf15f7a5b.webp) |
+| The Silent Court | saffron | darkLegion | City | — | this project | [face](print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp) |
+| The Sphinx of the Twin Horizons | saffron | empire | Creature — Sphinx | — | this project | [face](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) |
+| The Standard of the Dawn | saffron | none | Relic | — | this project | [face](print/saffron/fe6e39af-c5c4-457a-a50e-ea6dea1e80df.webp) |
+| The Star Scribe | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) |
+| The Star-Priest of Iunu | saffron | empire | Creature — Human | — | this project | [face](print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.webp) |
 | The Strait Leviathan | olive | houseOfNobles | Creature — Sea Monster | — | this project | [face](print/olive/d5c1e6a6-529b-4536-bce4-679ed39a14d2.webp) |
+| The Sun Barque of Ra | saffron | darkLegion | Spell | — | this project | [face](print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.webp) |
+| The Tomb's Retinue | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.webp) |
 | The Trembler's Cloak | olive | redBanner | Enchantment | — | this project | [face](print/olive/aecea24a-f44e-4b70-8528-a948109b2e7f.webp) |
 | The Undertow | olive | houseOfNobles | Enchantment | — | this project | [face](print/olive/d324b6d1-9453-4428-b345-f8455bee5ca7.webp) |
 | The Unseen King | olive | darkLegion | Creature — God | — | this project | [face](print/olive/1b189216-c26c-4efd-9a34-74b585f52310.webp) |
 | The Valley of Echoes | olive | gaian | City | — | this project | [face](print/olive/ac479e48-4922-4a0d-a8c0-1d7391734600.webp) |
+| The Veterans of the Dunes | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp) |
+| The Weighing of the Heart | saffron | darkLegion | Event | — | this project | [face](print/saffron/69ff78e8-10e9-4ea9-af51-6f2a16ee6107.webp) |
 | The Whirlpool Gate | olive | houseOfNobles | City | — | this project | [face](print/olive/9e4afe2f-76ca-4a39-9543-6045c7373ef1.webp) |
 | The Windless Harbour | olive | houseOfNobles | City | — | this project | [face](print/olive/65a88d6f-b218-4974-8664-b5c779a1609a.webp) |
 | The Winged Standard | olive | redBanner | Enchantment | — | this project | [face](print/olive/012e7899-b0e2-4820-8d92-d689b700116c.webp) |
+| The World Serpent | saffron | darkLegion | Creature — World Serpent | — | this project | [face](print/saffron/27de51dd-8209-40a4-83d8-619e7c2b90bc.webp) |
+| The Wrapping Bearer | saffron | darkLegion | Creature — Human | — | this project | [face](print/saffron/af2d05a8-046a-403f-b1d3-85810ab6ce05.webp) |
 | Third-Rank Spear | olive | redBanner | Creature — Spartan Soldier | — | this project | [face](print/olive/1d9ecfac-882d-4692-ae7e-b805a6c3e1ab.webp) |
 | Thirst for Knowledge | vanilla | darkLegion | Spell | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/a32c3e02-c80c-48fa-a76e-16ce250fdc11.webp) |
 | Three-Headed Hound | olive | darkLegion | Creature — Hound | — | this project | [face](print/olive/b1ba4465-5d1b-4f28-a6cd-a9773673ff75.webp) |
@@ -573,6 +651,7 @@
 | Tiger Dragon | vanilla | empire | City — Gate | Stephane Wootha Richard | Stephane Wootha Richard | [face](print/vanilla/78410907-4984-448b-af9d-db5d2721293f.webp) |
 | Time Wheel | power-creep | houseOfNobles | Event | — | this project | [face](print/power-creep/384d8a93-f1f0-4abe-bede-409eaf751cd4.webp) |
 | Tomb Moth | olive | darkLegion | Creature — Moth | — | this project | [face](print/olive/46bf074e-ef2a-466d-82b8-34e30a4fce28.webp) |
+| Torch Courier | olive | empire | Creature — Human | — | this project | [face](print/olive/6e0ad3b8-a3a2-43f9-8ced-79472a0ef8a4.webp) |
 | Touch of Genius | vanilla | houseOfNobles | Event | Santiago Iborra | wtactics.org | [face](print/vanilla/9f99fd52-76f5-4569-8ecc-b694ec5da1b0.webp) |
 | Tower of the Condemned | vanilla | darkLegion | City | Santiago Iborra | wtactics.org | [face](print/vanilla/0d9feb3b-ba79-450d-a3da-dccbd5d88d8a.webp) |
 | Towers of Knowledge | vanilla | houseOfNobles | City | Santiago Iborra | wtactics.org | [face](print/vanilla/fccb84d1-1cae-4765-9c79-9377dc92451a.webp) |
@@ -598,6 +677,7 @@
 | Undone | vanilla | darkLegion | Event | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/aa92598d-c527-43b3-b338-1462f8a81fa3.webp) |
 | Uneasy Pact | vanilla | empire | Spell | Santiago Iborra | wtactics.org | [face](print/vanilla/f614f670-bc62-4328-bbf7-9b2308c5808d.webp) |
 | Unpaid Debt | power-creep | darkLegion | Spell | — | this project | [face](print/power-creep/82be25a6-88c0-4724-863f-41af097f20fe.webp) |
+| Ushabti Sentinel | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/d1c01539-8af8-456e-9dbf-c0a230ab53aa.webp) |
 | Vampire Bat | vanilla | gaian | Creature — Vampire | doofus-01 | Battle for Wesnoth | [face](print/vanilla/70e49db2-94a9-4417-9ad9-ae477b58a20d.webp) |
 | Vanishing Thoughts | vanilla | houseOfNobles | Event | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/fe329092-e35a-4b25-bffc-4cb37beb5045.webp) |
 | Velon | vanilla | gaian | Creature — Elf | Kathrin Polikeit | Battle for Wesnoth | [face](print/vanilla/c74250a7-5f97-4351-a989-6ea2805b8b9f.webp) |

@@ -1,5 +1,5 @@
 /**
- * The card sets — what a league's pool is drawn from. Three today:
+ * The card sets — what a league's pool is drawn from. Four today:
  *
  *  - VANILLA, the base set: the Arcmage snapshot with our texts, each card
  *    credited to its artist, plus the general token card — every card of `SIEGE_CARDS`
@@ -20,6 +20,11 @@
  *    told by epithet and never named — seventy-nine cards of our
  *    own, thirteen per faction and eight more Gaian ones (two cities each)
  *    and six relics. It seats seven players.
+ *  - SAFFRON: ancient Egypt under the Two Pharaohs — the day king of
+ *    the river towns and the dawn king under the sand, whose shared
+ *    "peace" the nomads, the oases and the river people suffer. No god
+ *    cards; divinities only as claims and relics. All seventy-five
+ *    are in, their artwork printed; further waves may follow.
  *
  * A card's face prints its set by NAME, beside the faction's
  * (apps/server/card-game.ts, docs/feat/card-print.md).
@@ -54,7 +59,13 @@ export const OLIVE: CardSet = {
   name: 'Olive',
 };
 
-export const CARD_SETS: CardSet[] = [VANILLA, POWER_CREEP, OLIVE];
+/** Ancient Egypt. */
+export const SAFFRON: CardSet = {
+  code: 'saffron',
+  name: 'Saffron',
+};
+
+export const CARD_SETS: CardSet[] = [VANILLA, POWER_CREEP, OLIVE, SAFFRON];
 
 /** The set an own card names — every other card is Vanilla's. */
 const SET_OF = new Map(OWN_CARDS.filter((c) => c.set).map((c) => [c.guid, c.set!]));

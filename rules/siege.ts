@@ -282,6 +282,11 @@ export interface SiegeCreature {
   /** A CURSE holds it ("Enchanted creature cannot attack.") — it attacks
    *  at no dusk while it stands. */
   bound?: boolean;
+  /** AFTERLIFE — its once-a-week return is spent. A fresh week starts
+   *  with a fresh state, so the flag needs no reset. */
+  afterlifeUsed?: boolean;
+  /** SERVANT — the day it last answered for another creature. */
+  servantDay?: number;
   /** Its ABILITY — used from the board (`head`: one time, once a day, or
    *  by dying for it). `used` — a `Once:` that was used; `usedDay` — the
    *  last day a `Use:` was used: that day the creature does not attack. A
@@ -420,7 +425,7 @@ export interface SiegeInForce {
   /** WHAT lasts: absent — the city gives `amount` more mana each day (the
    *  ramp); `forge` — its owner's relics cost `amount` less; `blessing` —
    *  every creature its owner casts arrives with a +amount/+amount counter. */
-  what?: 'forge' | 'blessing';
+  what?: 'forge' | 'blessing' | 'masons';
   /** How: a `legendary` effect (a spell that stays in force — one per
    *  player), a plain `spell` (none in our set: a spell whose effect
    *  lasts is a Legendary Effect), a creature's `arrival`, `fallen` or `breach` line, its
@@ -1061,7 +1066,7 @@ export function siegeEffectForRole(effect: SiegeEffect, defending: boolean): str
     case 'attach keyword':
       return defending ? SIEGE_NO_HOST : null;
     case 'damage':
-      return defending || effect.any ? null : SIEGE_NO_HOST;
+      return defending || effect.any || effect.mine ? null : SIEGE_NO_HOST;
     case 'weaken':
     case 'destroy':
     case 'freeze':
@@ -1081,6 +1086,7 @@ export function siegeEffectForRole(effect: SiegeEffect, defending: boolean): str
     case 'mana':
     case 'relic mana':
     case 'income':
+    case 'rebuildEachDusk':
       return null;
     case 'break':
       // the attacker's creature either way — freed of curses, or stripped of boons
@@ -1445,6 +1451,30 @@ export function resolveSiegeDay(
   const board = new Map<string, Live>();
   for (const c of state.creatures) {
     board.set(c.cardId, { base: c, attack: c.attack, defence: c.defence, dead: c.dead, frozen: false, shield: false, doomed: false, fresh: false, by: [] });
+  }
+  // DAWN — AFTERLIFE: a creature that carries it and died stands again at
+  // the first dawn after its death, once each week: its body as the board
+  // has it (counters in), healed, no Arrival again — like the revival, it
+  // is simply there. It counts for the swarm from this morning on.
+  for (const c of state.creatures) {
+    if (!c.dead || !c.keywords.includes('afterlife') || c.afterlifeUsed) continue;
+    c.dead = false;
+    c.afterlifeUsed = true;
+    const live = board.get(c.cardId)!;
+    live.dead = false;
+    live.fresh = true;
+    events.push({ slot: 0, cardId: c.cardId, ...(c.name ? { cardName: c.name } : {}), userId: c.userId, kind: 'strengthened', text: `afterlife — ${c.name} returns to the board at dawn — ${c.attack}/${c.defence}` });
+  }
+  // … and TIDE — the flood rises: every standing creature that carries it
+  // gains +1/+0 at each dawn, for good. The dawn it is cast on is spent:
+  // the first rise is the morning after.
+  for (const c of state.creatures) {
+    if (c.dead || !c.keywords.includes('tide')) continue;
+    c.attack += 1;
+    c.countered = true;
+    const live = board.get(c.cardId)!;
+    live.attack += 1;
+    events.push({ slot: 0, cardId: c.cardId, ...(c.name ? { cardName: c.name } : {}), userId: c.userId, kind: 'strengthened', text: `tide — ${c.name} rises with the flood — ${live.attack}/${live.defence}` });
   }
   /** The cards a bounce sent back to hand today. */
   const returned: string[] = [];
@@ -1815,11 +1845,27 @@ export function resolveSiegeDay(
     for (const effect of c.base.wounded ?? []) apply(effect, c.base.userId, undefined, emit, [c.base.cardId, WOUNDED_KEY]);
   };
 
-  /** A spell kills `c` — for good, unless a shield takes it. DEADLY: it
-   *  deals its attack to the castle as it falls (and the defender stopped
-   *  nothing). Returns whether it died. */
-  const kill = (c: Live, emit: Emit, how: string): boolean => {
+  /** SERVANT — the first time each day one of a player's OTHER creatures
+   *  is destroyed by an AIMED effect, a standing servant beside it is sent
+   *  to the Duat instead, and the aimed-at creature is spared. The
+   *  sweepers (the wipe, the blast, the edict) and the dusk's own deaths
+   *  (thorns, frenzy) go around it: nobody answers for a whole army. */
+  const servantAnswersFor = (c: Live, emit: Emit): boolean => {
+    const servant = [...board.values()]
+      .filter((s) => !s.dead && s.base.userId === c.base.userId && s.base.cardId !== c.base.cardId && s.base.keywords.includes('servant') && s.base.servantDay !== input.day)
+      .sort((x, y) => x.base.day - y.base.day || x.base.cardId.localeCompare(y.base.cardId))[0];
+    if (!servant) return false;
+    servant.base.servantDay = input.day;
+    kill(servant, emit, `it answers for ${nameOf(c)} — destroyed`);
+    return true;
+  };
+
+  /** A spell kills `c` — for good, unless a shield takes it or a servant
+   *  answers. DEADLY: it deals its attack to the castle as it falls (and
+   *  the defender stopped nothing). Returns whether it died. */
+  const kill = (c: Live, emit: Emit, how: string, aimed = false): boolean => {
     if (shieldHolds(c, emit)) return false;
+    if (aimed && servantAnswersFor(c, emit)) return false;
     const swing = Math.max(0, c.attack);
     const deadly = keywordsNow(c).has('deadly') && swing > 0;
     if (!deadly && marches(c)) stopped += swing;
@@ -1861,7 +1907,7 @@ export function resolveSiegeDay(
   /** A creature shrinks for the day: its attack (unless OVERRUN — my
    *  attack cannot be reduced) and its defence. A blow that would kill a
    *  SHIELDED creature does nothing at all. */
-  const shrink = (c: Live, attack: number, defence: number, emit: Emit, how: string): 'alive' | 'dead' | 'shielded' => {
+  const shrink = (c: Live, attack: number, defence: number, emit: Emit, how: string, aimed = false): 'alive' | 'dead' | 'shielded' => {
     if (c.defence - defence <= 0 && shieldHolds(c, emit)) return 'shielded';
     if (attack > 0 && !keywordsNow(c).has('overrun')) {
       const taken = Math.min(Math.max(0, c.attack), attack);
@@ -1872,7 +1918,7 @@ export function resolveSiegeDay(
     if (defence > 0) touch(c, 'wounded');
     c.defence -= defence;
     if (c.defence <= 0) {
-      kill(c, emit, how);
+      kill(c, emit, how, aimed);
       return 'dead';
     }
     return 'alive';
@@ -1966,7 +2012,7 @@ export function resolveSiegeDay(
         // SHARPEN — the defended city makes its defender's damage spells hit harder
         const amount = effect.amount + (defending ? sharpen() : 0);
         const credit = stopped;
-        const how = shrink(target, 0, amount, emit, `${amount} damage`);
+        const how = shrink(target, 0, amount, emit, `${amount} damage`, true);
         // a creature of my own that I killed is no credit of the defender's
         if (!defending) stopped = credit;
         if (how === 'alive') {
@@ -1978,14 +2024,14 @@ export function resolveSiegeDay(
       case 'weaken': {
         if (!target || target.dead) return;
         const how = `−${effect.attack}/−${effect.defence}`;
-        if (shrink(target, effect.attack, effect.defence, emit, how) === 'alive') {
+        if (shrink(target, effect.attack, effect.defence, emit, how, true) === 'alive') {
           emit('wounded', `${how} — ${nameOf(target)} is ${target.attack}/${target.defence} today`, target.base.cardId);
         }
         return;
       }
       case 'destroy':
         if (!target || target.dead) return;
-        kill(target, emit, 'destroyed');
+        kill(target, emit, 'destroyed', true);
         return;
       case 'freeze':
         if (!target || target.dead) return;
@@ -2116,6 +2162,12 @@ export function resolveSiegeDay(
         // COUNTERS on what I cast — in force from now on, for the week
         state.inForce.push({ userId: actor, cardId: legendary?.id ?? tokenKey[0], name: legendary?.name, day: input.day, amount: effect.amount, what: 'blessing', via: legendary ? 'legendary' : inForceVia(tokenKey[1]) });
         emit('strengthened', siegeEffectSummary(effect));
+        return;
+      case 'rebuildEachDusk':
+        // A WALL THAT MENDS — in force from now on, for the week: the
+        // defended castle is mended at each dusk (the Decree of Masons)
+        state.inForce.push({ userId: actor, cardId: legendary?.id ?? tokenKey[0], name: legendary?.name, day: input.day, amount: effect.amount, what: 'masons', via: legendary ? 'legendary' : inForceVia(tokenKey[1]) });
+        emit('strengthened', `${siegeEffectSummary(effect)} — from this dusk`);
         return;
       case 'rewind': {
         // every relic of mine that was used today is ready again
@@ -2827,6 +2879,14 @@ export function resolveSiegeDay(
       if (hit.deals <= 0) continue;
       hitCastle(hit.deals, true, c);
       duskEvent('breakthrough', hit.cardId, attackerUserId, `${siegeDualAttacks({ ...c.base, gained: ownGrants.get(c.base.cardId) }, input.day) ? 'dual attack — ' : ''}${hit.deals} hits the castle`);
+      // PLUNDER — the sack feeds the war band: a hit that lands fattens
+      // its maker for good
+      if (c.base.keywords.includes('plunder')) {
+        c.base.attack += 1;
+        c.base.countered = true;
+        c.attack += 1;
+        duskEvent('strengthened', c.base.cardId, attackerUserId, `plunder — ${c.base.name} grows fat on the sacking — ${c.attack}/${c.defence}`);
+      }
       // BREACH — its line resolves, every dusk it gets through
       for (const effect of c.base.breach ?? []) apply(effect, attackerUserId, undefined, atDusk, [hit.cardId, BREACH_KEY]);
       // THORNS — the hit costs it: dead at 0 defence, for good (they do
@@ -2854,6 +2914,14 @@ export function resolveSiegeDay(
       state.wall += rebuild;
       wallGain += rebuild;
       duskEvent('walled', undefined, defenderUserId, `the city rebuilds — the wall rises by ${rebuild}, now ${state.wall}`);
+    }
+    // … and the DECREE OF MASONS — a wall that mends all week, for the
+    // court that holds the city
+    const masons = state.inForce.reduce((sum, f) => sum + (f.what === 'masons' && f.userId === defenderUserId ? f.amount : 0), 0);
+    if (masons > 0 && state.wall > 0) {
+      state.wall += masons;
+      wallGain += masons;
+      duskEvent('walled', undefined, defenderUserId, `the decree holds — the wall rises by ${masons}, now ${state.wall}`);
     }
   }
 
