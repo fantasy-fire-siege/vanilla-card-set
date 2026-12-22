@@ -186,6 +186,9 @@ export const SIEGE_KEYWORDS = Object.keys(SIEGE_KEYWORD_RULES) as SiegeKeyword[]
  *  the faction of the city under siege (siege.md rule 2), the same for
  *  both sides. */
 export const SIEGE_BATTLEFIELD = 'battlefield';
+/** The colour of EVERY-FACTION mana — "mana of every faction": a coin of
+ *  each of the five factions at once (the Coin Nomad's purse). */
+export const SIEGE_EVERY_FACTION = 'every faction';
 
 export type SiegeEffect =
   /** Damage an enemy creature — a wound heals at dusk, a kill is permanent. */
@@ -225,7 +228,7 @@ export type SiegeEffect =
   | { kind: 'token'; count: number; attack: number; defence: number; label: string }
   /** Today's mana pool grows — in the colour the card names, or in the
    *  BATTLEFIELD's: the faction of the city under siege, whoever casts it. */
-  | { kind: 'mana'; faction: Faction | typeof SIEGE_BATTLEFIELD; amount: number }
+  | { kind: 'mana'; faction: Faction | typeof SIEGE_BATTLEFIELD | typeof SIEGE_EVERY_FACTION; amount: number }
   /** Today's mana pool grows by RELIC mana — it pays for casting a
    *  relic and nothing else. */
   | { kind: 'relic mana'; amount: number }
@@ -489,6 +492,7 @@ export const SIEGE_EFFECT_TEMPLATES: { text: string; target: SiegeTarget; note: 
   { text: 'Put a 1/1 Soldier token onto your board.', target: 'none', note: 'counts: a, two, three; any A/D and label' },
   { text: 'Gain 1 Empire mana today.', target: 'none', note: 'factions: Gaian, Dark Legion, Red Banner, House of Nobles, Empire' },
   { text: 'Gain 1 mana of the battlefield\'s faction today.', target: 'none', note: 'BATTLEFIELD mana — the faction of the city under siege, whoever casts it: plain ramp for the defender, and for the attacker a second colour the opponent\'s city chooses' },
+  { text: 'Gain 1 mana of every faction today.', target: 'none', note: 'ALL five factions at once — a coin of every colour in one hand; the nomads carry them mixed' },
   { text: 'Gain 2 relic mana today.', target: 'none', note: 'narrow mana — it pays for casting a relic and nothing else' },
   { text: 'Your city gives 1 more mana each day.', target: 'none', note: 'RAMP — from tomorrow, in the city\'s colour, for the rest of the week; only worth it on a cheap card (cost 1–2) cast early' },
   { text: 'Attackers get -1/-0 today.', target: 'none', note: 'defender only — every attacker at once, dead at 0 defence; or "Attackers without flying get -1/-1 today."' },
@@ -631,6 +635,8 @@ function parseEffect(t: string): SiegeEffect | null {
   if (m) return { kind: 'mana', faction: FACTION_NAMES[m[2]!]!, amount: num(m[1]!) };
   m = t.match(new RegExp(`^gain ${NUM} mana of the battlefield's faction today$`));
   if (m) return { kind: 'mana', faction: SIEGE_BATTLEFIELD, amount: num(m[1]!) };
+  m = t.match(new RegExp(`^gain ${NUM} mana of every faction today$`));
+  if (m) return { kind: 'mana', faction: SIEGE_EVERY_FACTION, amount: num(m[1]!) };
   m = t.match(new RegExp(`^gain ${NUM} relic mana today$`));
   if (m) return { kind: 'relic mana', amount: num(m[1]!) };
   m = t.match(new RegExp(`^your city gives ${NUM} more mana each day$`));
@@ -786,7 +792,9 @@ export function siegeEffectSummary(effect: SiegeEffect): string {
     case 'mana':
       return effect.faction === SIEGE_BATTLEFIELD
         ? `+${effect.amount} mana of the battlefield's faction today`
-        : `+${effect.amount} ${SIEGE_FACTION_LABEL[effect.faction] ?? effect.faction} mana today`;
+        : effect.faction === SIEGE_EVERY_FACTION
+          ? `+${effect.amount} mana of every faction today`
+          : `+${effect.amount} ${SIEGE_FACTION_LABEL[effect.faction] ?? effect.faction} mana today`;
     case 'relic mana':
       return `+${effect.amount} relic mana today`;
     case 'income':

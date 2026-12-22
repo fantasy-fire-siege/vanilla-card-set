@@ -886,6 +886,75 @@ const OWN_CARD_LIST: OwnCard[] = [
   saffron(scaleCreature('75cc9e74-2f2c-4857-8d80-26a891e1287d', 'The Fire Carrier', 'redBanner', 'Human', 1, 'common', 1, 1, 'Charge.', 'He carries the raid\'s first fire. The camp calls him careful. The camp is wrong.')),
   saffron(scaleCreature('af2d05a8-046a-403f-b1d3-85810ab6ce05', 'The Wrapping Bearer', 'darkLegion', 'Human', 3, 'common', 2, 3, 'Fallen: Put a 1/1 Shade token onto your board.', 'She wraps the honoured dead. What she wraps does not always stay wrapped.')),
   saffron(scaleCreature('a9e6ef49-f490-4039-a5cf-3aa5c8ba0662', 'The Papyrus Clerk', 'empire', 'Human', 2, 'common', 1, 2, 'Arrival: Gain 1 Empire mana today.', 'He has counted you already. Twice, if you are important.')),
+  // · the SEVENTH WAVE (Saffron 58–69, card-assets/new/saffron-set/manifest_wave7.md)
+  //   — the flood season, round two: five TIDE bodies across the curve, three
+  //   PLUNDER raiders (one of them takes the wall's job personally), two more
+  //   SERVANTS of the court, and the Gaia's first lasting rite. No new
+  //   mechanics — every line is vocabulary the script already had.
+  // · the GAIA is the oases and their beasts: the flood, and what the silt raises
+  saffron(scaleCreature('31c08ada-d985-4550-bd80-283988e9fd58', 'The Frog of the Inundation', 'gaian', 'Frog', 3, 'uncommon', 1, 3, 'Tide.', 'It swells with the river, and the river has never once been on schedule.')),
+  saffron(scaleCreature('32656f82-f485-4b08-a4a6-c56d68bdf9ab', 'The Ox of the Black Land', 'gaian', 'Ox', 4, 'common', 1, 5, 'Tide.', 'The river writes the field in silt. The ox reads it slowly, all week.')),
+  saffronDecree('ba3df83f-0d7a-411b-918a-c41b4d145344', 'The Rite of the Rich Mud', 'gaian', 5, 'rare', 'Creatures you cast arrive with a +1/+1 counter.', 'Every field receives its silt. This year yours arrives in soldiers.'),
+  // · the HOUSE OF NOBLES is the river people: the deep fords, the cataract trade
+  saffron(scaleCreature('b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29', 'The Eel of the Fords', 'houseOfNobles', 'River Eel', 3, 'common', 1, 4, 'Tide.', 'In spring it was a finger length. The ferryman has stopped guessing.')),
+  saffron(scaleSpell('40110e33-3eae-4003-a813-99624e31c33b', 'The Still Water', 'houseOfNobles', 2, 'common', 'Freeze target creature.', 'The river people do not kill what they can keep until Thursday.')),
+  saffron(scaleCreature('0dbd9b92-5468-4e3e-9fba-01e09490d274', 'The Corsair of the Cataract', 'houseOfNobles', 'Human', 4, 'uncommon', 2, 3, 'Plunder.', 'The cataract takes the boats whole. He takes only what they carried. Division of labour.')),
+  // · the RED BANNER is the sand nomads: the raid keeps its accounts
+  saffron(scaleCreature('3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae', 'The Camel Raider', 'redBanner', 'Camel', 4, 'uncommon', 2, 3, 'Plunder.', 'It drinks once a week and robs daily. The economics are not close.')),
+  saffron(scaleCreature('38b36fad-52f7-49e4-a94c-04dade33e844', 'The Scout of the Salt Pass', 'redBanner', 'Human', 3, 'common', 1, 2, 'Infiltrate.\nPlunder.', 'Three walls guard the pass and one path walks around all of them. He drew the path.')),
+  saffronEvent('cb94892c-8b3d-46d1-b8f8-f55a6dcbf90c', 'The Burning of the Stores', 'redBanner', 2, 'common', 'Deal 2 damage to the enemy castle.', 'The granary burned once by accident. The second fire was the invoice.'),
+  // · the DARK LEGION is the shadow court: two more names on the roster
+  saffron(scaleCreature('4f9458a9-b252-4e69-806f-035e641cbb4d', 'The Court\'s Deputy', 'darkLegion', 'Human', 3, 'uncommon', 1, 3, 'Servant.', 'The court never loses its own. It checks the roster, not the faces.')),
+  saffron(scaleCreature('7672211c-e60c-4191-9578-b7deef1b1046', 'The Warden of the Four Jars', 'darkLegion', 'Ushabti', 6, 'rare', 3, 6, 'Servant.', 'Each jar holds what a man could not spare. The warden has never been asked to lend one back.')),
+  // · the EMPIRE is the towns of the pharaoh: the office that measures the flood
+  saffron(scaleCreature('34faf9dd-112d-47de-96d5-cf00c47ac8dd', 'The Nilometer Keeper', 'empire', 'Human', 4, 'rare', 2, 4, 'Tide.', 'Each dawn he measures the river, and each dawn it is higher. His is the only office that grows.')),
+  // · the EIGHTH WAVE (Saffron 70–79, card-assets/new/saffron-set/manifest_wave8.md)
+  //   — the tops of the curve: a six-cost rare for each warring faction (the
+  //   Red Banner's first six), the set's keywords arriving at the top end,
+  //   and the tools beneath them. No new mechanics.
+  // · the RED BANNER is the sand nomads: the raid's heavy spearhead and its horn
+  saffron(scaleCreature('025da275-44c7-48f3-bdd4-15b3cab6e631', 'The Scythed Chariot', 'redBanner', 'Chariot', 6, 'rare', 3, 4, 'Dual attack.\nPlunder.', 'It arrives like a verdict and stays like a tax.')),
+  saffronEvent('09dc889c-90e7-4153-830b-9f1f30027066', 'The Horn of the Red Camp', 'redBanner', 5, 'rare', 'Your host hits the castle now.', 'The horn says now. The camp has never once argued with the horn.'),
+  // · the GAIA is the oases and their beasts: the flood's biggest bather, the field's second wage
+  saffron(scaleCreature('c74f314a-0016-46d5-babc-6625cdf97341', 'The Elephant of the Reeds', 'gaian', 'Elephant', 6, 'rare', 3, 5, 'Tide.', 'The river grew it. Nobody asked the reeds.')),
+  saffronEvent('7b53ffe4-a6c8-4598-b604-972cae0e5612', 'The Second Harvest', 'gaian', 3, 'common', 'Put a +1/+1 counter on target creature.\nGain 1 Gaian mana today.', 'The field pays twice a year. The second payment keeps.'),
+  // · the HOUSE OF NOBLES is the river people: the bank's last landlord, the ferry's real price
+  saffron(scaleCreature('2be3f78f-6519-4a9b-8d39-2301a61d2e4e', 'The Serpent of the Silver Bank', 'houseOfNobles', 'River Serpent', 6, 'rare', 2, 5, 'Tide.\nPlunder.', 'It grows at both ends of the day. The bank has stopped issuing receipts.')),
+  saffronEvent('d1b02978-694f-46c6-a93c-1a7c51b4ac62', 'The Ferryman\'s Toll', 'houseOfNobles', 3, 'uncommon', 'Return target creature to its owner\'s hand.\nYour opponent\'s spells cost 1 more today.', 'Crossing is free. Not crossing is the expensive part.'),
+  // · the DARK LEGION is the shadow court: the servant who outlasts its clay, the rite that closes
+  saffron(scaleCreature('0977e240-9b73-40ae-b823-a605cdcc3ccd', 'The Ushabti of the Long Service', 'darkLegion', 'Ushabti', 6, 'rare', 3, 5, 'Afterlife.\nServant.', 'Its service outlasts its clay. That is what the clay is for.')),
+  saffron(scaleSpell('a0be3d30-bb3c-4f0e-8672-355adcf96a29', 'The Opening of the Mouth', 'darkLegion', 3, 'uncommon', 'Destroy target creature with defence 3 or less.', 'The rite opens what is closed. What is opened here does not speak again.')),
+  // · the EMPIRE is the towns of the pharaoh: the audit of the enemy walls
+  saffron(scaleCreature('e1954798-e724-4315-a073-ff4aa7295893', 'The Vizier of the Two Lands', 'empire', 'Human', 5, 'rare', 2, 3, 'Use: The enemy castle\'s bonus is disabled today.', 'He audits the enemy walls each morning. The findings are always pending.')),
+  // · the REGALIA (Neutral): the rattle both banks hear
+  saffron(relic('fe280850-85e5-4a12-ab4a-56b696fb555a', 'The Sistrum of the Two Banks', 3, 'uncommon', 'Use: Your host gets +1/+0 today.', 'It rattles for both banks at once. Only your side is listening.')),
+  // · the NINTH WAVE (Saffron 80–89, card-assets/new/saffron-set/manifest_wave9.md)
+  //   — the granary year: cheap mana, so the set's heavy hitters can come
+  //   down (the power table priced every 6-cost uncastable in a sim week).
+  //   Income on bodies and events, a two-granary decree, a
+  //   battlefield-coloured burst chest — and two keyword bridges that pay
+  //   as they serve. No new mechanics.
+  // · the EMPIRE is the towns of the pharaoh: the granaries, and the man who counts them
+  saffronDecree('5035b4e3-3dd0-46ae-aa21-f03a0f79a59a', 'The Decree of the Two Granaries', 'empire', 4, 'rare', 'Your city gives 2 more mana each day.', 'The granaries open two at a time when the titans march. The scribes call it arithmetic.'),
+  saffron(scaleCreature('0dee61b7-42ad-4657-98ea-6c74702d4777', 'The Overseer of the Works', 'empire', 'Human', 3, 'uncommon', 2, 3, 'Arrival: Your city gives 1 more mana each day.', 'He counts what the works will spend before the works spend it.')),
+  // · the GAIA is the oases and their beasts: the flood sets the pace of the year
+  saffronDecree('afd8e7f1-03db-4c21-9b81-92282b98df37', 'The Rhythm of the River', 'gaian', 2, 'common', 'Your city gives 1 more mana each day.', 'The river sets the pace. The fields keep it.'),
+  saffron(scaleCreature('ed82256a-5b04-4456-befc-249006f140db', 'The Keeper of the Flood Stores', 'gaian', 'Human', 2, 'common', 1, 2, 'Arrival: Gain 2 Gaian mana today.', 'The flood stores open by measure. The measure is generous in flood years.')),
+  // · the HOUSE OF NOBLES is the river people: the pearl trade pays out daily
+  saffron(scaleCreature('03f67e65-218b-4112-8fc2-09e86105c242', 'The Pearl Ledger', 'houseOfNobles', 'Human', 3, 'uncommon', 1, 3, 'Use: Gain 2 House of Nobles mana today.', 'Every day two more pearls. The ledger never asks why.')),
+  // · the RED BANNER is the sand nomads: the road belongs to whoever collected last
+  saffronEvent('6fc9a42b-59cd-4555-bb27-b35245fcd26e', 'The Caravan Toll', 'redBanner', 2, 'common', 'Gain 2 Red Banner mana today.', 'Every caravan pays. The road belongs to whoever collected last.'),
+  saffron(scaleCreature('f99bbb37-75ac-469b-a3ea-dde3bfdee640', 'The Raider\'s Tithe', 'redBanner', 'Human', 3, 'uncommon', 2, 2, 'Plunder.\nArrival: Gain 1 Red Banner mana today.', 'The raid collects the road\'s share first. The tithe is what the tithe was.')),
+  // · the DARK LEGION is the shadow court: the dead lend at interest
+  saffronEvent('86f938db-e3e2-4c98-b697-d975f457acae', 'The Tomb\'s Interest', 'darkLegion', 2, 'common', 'Gain 2 Dark Legion mana today.', 'The dead lend at interest. The court collects.'),
+  saffron(scaleCreature('3b71fec8-a298-4d49-bbf8-608bc91bc685', 'The Counting Servant', 'darkLegion', 'Ushabti', 3, 'uncommon', 1, 3, 'Servant.\nArrival: Gain 1 Dark Legion mana today.', 'It counts the grain and answers for its master. Two services, one clay.')),
+  // · the REGALIA (Neutral): the burst chest for the big turn
+  saffron(relic('ee2de31d-e922-4317-9343-af1699cb8934', 'The War Chest of the Two Lands', 2, 'uncommon', 'Sacrifice: Gain 3 mana of the battlefield\'s faction today.', 'Three coins of any river, spent in one hand. The chest does not ask the colour.')),
+  // · the TENTH WAVE (Saffron 90, card-assets/new/saffron-set/manifest_wave10.md)
+  //   — one coin nomad: the granary year's purse-bearer, a coin of every
+  //   colour in one hand. The mana vocabulary grows for it (card-script.md
+  //   0.67): "Gain 1 mana of every faction today."
+  saffron(scaleCreature('958cc2cb-4aa0-464c-891d-805c89bb2525', 'The Coin Nomad', 'gaian', 'Human', 4, 'rare', 1, 1, 'Afterlife.\nOnce: Gain 1 mana of every faction today.', 'It has paid every road\'s toll in the road\'s own coin. The roads have started paying it back.')),
 ];
 
 /** Our own cards, each with the print of its set. */

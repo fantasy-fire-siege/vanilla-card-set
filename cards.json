@@ -7241,6 +7241,32 @@
   "tile": "print/olive/95a0573a-de30-4a3a-a9ed-695f6d8c2966.s.webp"
  },
  {
+  "id": "cb94892c-8b3d-46d1-b8f8-f55a6dcbf90c",
+  "name": "The Burning of the Stores",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/cb94892c-8b3d-46d1-b8f8-f55a6dcbf90c.webp",
+  "tile": "print/saffron/cb94892c-8b3d-46d1-b8f8-f55a6dcbf90c.s.webp"
+ },
+ {
+  "id": "3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae",
+  "name": "The Camel Raider",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Camel",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae.webp",
+  "tile": "print/saffron/3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae.s.webp"
+ },
+ {
   "id": "45ea02da-bdab-470d-aaeb-022bc3ec7d11",
   "name": "The Campaign Chest",
   "set": "olive",
@@ -7254,6 +7280,45 @@
   "tile": "print/olive/45ea02da-bdab-470d-aaeb-022bc3ec7d11.s.webp"
  },
  {
+  "id": "6fc9a42b-59cd-4555-bb27-b35245fcd26e",
+  "name": "The Caravan Toll",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/6fc9a42b-59cd-4555-bb27-b35245fcd26e.webp",
+  "tile": "print/saffron/6fc9a42b-59cd-4555-bb27-b35245fcd26e.s.webp"
+ },
+ {
+  "id": "958cc2cb-4aa0-464c-891d-805c89bb2525",
+  "name": "The Coin Nomad",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Human",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/958cc2cb-4aa0-464c-891d-805c89bb2525.webp",
+  "tile": "print/saffron/958cc2cb-4aa0-464c-891d-805c89bb2525.s.webp"
+ },
+ {
+  "id": "0dbd9b92-5468-4e3e-9fba-01e09490d274",
+  "name": "The Corsair of the Cataract",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — Human",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp",
+  "tile": "print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.s.webp"
+ },
+ {
   "id": "748181b3-64b4-485a-bacf-5bf47ccd89b2",
   "name": "The Council's Verdict",
   "set": "vanilla",
@@ -7265,6 +7330,32 @@
   "own": false,
   "file": "print/vanilla/748181b3-64b4-485a-bacf-5bf47ccd89b2.webp",
   "tile": "print/vanilla/748181b3-64b4-485a-bacf-5bf47ccd89b2.s.webp"
+ },
+ {
+  "id": "3b71fec8-a298-4d49-bbf8-608bc91bc685",
+  "name": "The Counting Servant",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.webp",
+  "tile": "print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.s.webp"
+ },
+ {
+  "id": "4f9458a9-b252-4e69-806f-035e641cbb4d",
+  "name": "The Court's Deputy",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.webp",
+  "tile": "print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.s.webp"
  },
  {
   "id": "d7b47629-bbaf-4f06-b0b0-e93fd7b99c80",
@@ -7358,6 +7449,19 @@
   "tile": "print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.s.webp"
  },
  {
+  "id": "5035b4e3-3dd0-46ae-aa21-f03a0f79a59a",
+  "name": "The Decree of the Two Granaries",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Spell — Legendary Effect",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/5035b4e3-3dd0-46ae-aa21-f03a0f79a59a.webp",
+  "tile": "print/saffron/5035b4e3-3dd0-46ae-aa21-f03a0f79a59a.s.webp"
+ },
+ {
   "id": "d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b",
   "name": "The Devourer of Hearts",
   "set": "saffron",
@@ -7410,6 +7514,32 @@
   "tile": "print/olive/c76f79ea-5471-4a15-b89b-fee907fe8867.s.webp"
  },
  {
+  "id": "b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29",
+  "name": "The Eel of the Fords",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — River Eel",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.webp",
+  "tile": "print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.s.webp"
+ },
+ {
+  "id": "c74f314a-0016-46d5-babc-6625cdf97341",
+  "name": "The Elephant of the Reeds",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Elephant",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/c74f314a-0016-46d5-babc-6625cdf97341.webp",
+  "tile": "print/saffron/c74f314a-0016-46d5-babc-6625cdf97341.s.webp"
+ },
+ {
   "id": "2a79a8dd-2569-4ee4-90ee-b89223be87bf",
   "name": "The Emperor's Peace",
   "set": "power-creep",
@@ -7421,6 +7551,19 @@
   "own": true,
   "file": "print/power-creep/2a79a8dd-2569-4ee4-90ee-b89223be87bf.webp",
   "tile": "print/power-creep/2a79a8dd-2569-4ee4-90ee-b89223be87bf.s.webp"
+ },
+ {
+  "id": "d1b02978-694f-46c6-a93c-1a7c51b4ac62",
+  "name": "The Ferryman's Toll",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Event",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/d1b02978-694f-46c6-a93c-1a7c51b4ac62.webp",
+  "tile": "print/saffron/d1b02978-694f-46c6-a93c-1a7c51b4ac62.s.webp"
  },
  {
   "id": "00d4772d-7844-4217-8948-8f384178ed1d",
@@ -7473,6 +7616,19 @@
   "own": true,
   "file": "print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.webp",
   "tile": "print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.s.webp"
+ },
+ {
+  "id": "31c08ada-d985-4550-bd80-283988e9fd58",
+  "name": "The Frog of the Inundation",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Frog",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/31c08ada-d985-4550-bd80-283988e9fd58.webp",
+  "tile": "print/saffron/31c08ada-d985-4550-bd80-283988e9fd58.s.webp"
  },
  {
   "id": "251e5e5a-30d4-4d78-9bf9-deadd9b3162b",
@@ -7540,6 +7696,19 @@
   "tile": "print/olive/e6dc9e5b-ec17-4239-bcea-f64231cb703a.s.webp"
  },
  {
+  "id": "09dc889c-90e7-4153-830b-9f1f30027066",
+  "name": "The Horn of the Red Camp",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Event",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/09dc889c-90e7-4153-830b-9f1f30027066.webp",
+  "tile": "print/saffron/09dc889c-90e7-4153-830b-9f1f30027066.s.webp"
+ },
+ {
   "id": "529c1c0e-8845-4695-972f-39c2b60021b3",
   "name": "The Iron Barracks",
   "set": "olive",
@@ -7577,6 +7746,19 @@
   "own": true,
   "file": "print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.webp",
   "tile": "print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.s.webp"
+ },
+ {
+  "id": "ed82256a-5b04-4456-befc-249006f140db",
+  "name": "The Keeper of the Flood Stores",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Human",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ed82256a-5b04-4456-befc-249006f140db.webp",
+  "tile": "print/saffron/ed82256a-5b04-4456-befc-249006f140db.s.webp"
  },
  {
   "id": "dadfad54-3f88-47fd-82af-2ffc9678f906",
@@ -7683,6 +7865,19 @@
   "tile": "print/olive/32458756-44f5-46c8-8055-ff5981459e83.s.webp"
  },
  {
+  "id": "34faf9dd-112d-47de-96d5-cf00c47ac8dd",
+  "name": "The Nilometer Keeper",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.webp",
+  "tile": "print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.s.webp"
+ },
+ {
   "id": "4b5cfa8e-bc47-40d9-b814-704813621fc0",
   "name": "The Oak's Purser",
   "set": "vanilla",
@@ -7722,6 +7917,45 @@
   "tile": "print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.s.webp"
  },
  {
+  "id": "a0be3d30-bb3c-4f0e-8672-355adcf96a29",
+  "name": "The Opening of the Mouth",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Spell",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/a0be3d30-bb3c-4f0e-8672-355adcf96a29.webp",
+  "tile": "print/saffron/a0be3d30-bb3c-4f0e-8672-355adcf96a29.s.webp"
+ },
+ {
+  "id": "0dee61b7-42ad-4657-98ea-6c74702d4777",
+  "name": "The Overseer of the Works",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.webp",
+  "tile": "print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.s.webp"
+ },
+ {
+  "id": "32656f82-f485-4b08-a4a6-c56d68bdf9ab",
+  "name": "The Ox of the Black Land",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Creature — Ox",
+  "cost": 4,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/32656f82-f485-4b08-a4a6-c56d68bdf9ab.webp",
+  "tile": "print/saffron/32656f82-f485-4b08-a4a6-c56d68bdf9ab.s.webp"
+ },
+ {
   "id": "a9e6ef49-f490-4039-a5cf-3aa5c8ba0662",
   "name": "The Papyrus Clerk",
   "set": "saffron",
@@ -7733,6 +7967,19 @@
   "own": true,
   "file": "print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp",
   "tile": "print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.s.webp"
+ },
+ {
+  "id": "03f67e65-218b-4112-8fc2-09e86105c242",
+  "name": "The Pearl Ledger",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.webp",
+  "tile": "print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.s.webp"
  },
  {
   "id": "59dddad4-7e11-4efe-9354-be93bcbfb2ed",
@@ -7813,6 +8060,19 @@
   "tile": "print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.s.webp"
  },
  {
+  "id": "f99bbb37-75ac-469b-a3ea-dde3bfdee640",
+  "name": "The Raider's Tithe",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/f99bbb37-75ac-469b-a3ea-dde3bfdee640.webp",
+  "tile": "print/saffron/f99bbb37-75ac-469b-a3ea-dde3bfdee640.s.webp"
+ },
+ {
   "id": "62419bb4-c032-4409-bb2d-c4681880fafc",
   "name": "The Red Brand",
   "set": "saffron",
@@ -7850,6 +8110,32 @@
   "own": true,
   "file": "print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.webp",
   "tile": "print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.s.webp"
+ },
+ {
+  "id": "afd8e7f1-03db-4c21-9b81-92282b98df37",
+  "name": "The Rhythm of the River",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Spell — Legendary Effect",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/afd8e7f1-03db-4c21-9b81-92282b98df37.webp",
+  "tile": "print/saffron/afd8e7f1-03db-4c21-9b81-92282b98df37.s.webp"
+ },
+ {
+  "id": "ba3df83f-0d7a-411b-918a-c41b4d145344",
+  "name": "The Rite of the Rich Mud",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Spell — Legendary Effect",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ba3df83f-0d7a-411b-918a-c41b4d145344.webp",
+  "tile": "print/saffron/ba3df83f-0d7a-411b-918a-c41b4d145344.s.webp"
  },
  {
   "id": "0b2b4f95-63a3-4a94-8f1c-559bfb507445",
@@ -7917,6 +8203,19 @@
   "tile": "print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.s.webp"
  },
  {
+  "id": "38b36fad-52f7-49e4-a94c-04dade33e844",
+  "name": "The Scout of the Salt Pass",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Human",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/38b36fad-52f7-49e4-a94c-04dade33e844.webp",
+  "tile": "print/saffron/38b36fad-52f7-49e4-a94c-04dade33e844.s.webp"
+ },
+ {
   "id": "359901c8-f4f7-4505-8709-fd85f6580486",
   "name": "The Scribe of the Great House",
   "set": "saffron",
@@ -7928,6 +8227,19 @@
   "own": true,
   "file": "print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp",
   "tile": "print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.s.webp"
+ },
+ {
+  "id": "025da275-44c7-48f3-bdd4-15b3cab6e631",
+  "name": "The Scythed Chariot",
+  "set": "saffron",
+  "faction": "redBanner",
+  "type": "Creature — Chariot",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/025da275-44c7-48f3-bdd4-15b3cab6e631.webp",
+  "tile": "print/saffron/025da275-44c7-48f3-bdd4-15b3cab6e631.s.webp"
  },
  {
   "id": "c90d0128-c2ea-4bd8-952e-22027254a353",
@@ -7956,6 +8268,19 @@
   "tile": "print/saffron/7fcc1cb8-49a1-4dd5-8f79-609653a34ee4.s.webp"
  },
  {
+  "id": "7b53ffe4-a6c8-4598-b604-972cae0e5612",
+  "name": "The Second Harvest",
+  "set": "saffron",
+  "faction": "gaian",
+  "type": "Event",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/7b53ffe4-a6c8-4598-b604-972cae0e5612.webp",
+  "tile": "print/saffron/7b53ffe4-a6c8-4598-b604-972cae0e5612.s.webp"
+ },
+ {
   "id": "feb590af-f97c-447d-ac9a-5fc5247c40b3",
   "name": "The Senate's Backroom",
   "set": "vanilla",
@@ -7980,6 +8305,19 @@
   "own": true,
   "file": "print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp",
   "tile": "print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.s.webp"
+ },
+ {
+  "id": "2be3f78f-6519-4a9b-8d39-2301a61d2e4e",
+  "name": "The Serpent of the Silver Bank",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Creature — River Serpent",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.webp",
+  "tile": "print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.s.webp"
  },
  {
   "id": "0ea450fa-e72d-49d5-9ec0-149406c890b4",
@@ -8047,6 +8385,19 @@
   "tile": "print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.s.webp"
  },
  {
+  "id": "fe280850-85e5-4a12-ab4a-56b696fb555a",
+  "name": "The Sistrum of the Two Banks",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 3,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.webp",
+  "tile": "print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.s.webp"
+ },
+ {
   "id": "16cb0bdb-3ab0-4b46-99b6-a2afb220ed07",
   "name": "The Sphinx of the Twin Horizons",
   "set": "saffron",
@@ -8099,6 +8450,19 @@
   "tile": "print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.s.webp"
  },
  {
+  "id": "40110e33-3eae-4003-a813-99624e31c33b",
+  "name": "The Still Water",
+  "set": "saffron",
+  "faction": "houseOfNobles",
+  "type": "Spell",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/40110e33-3eae-4003-a813-99624e31c33b.webp",
+  "tile": "print/saffron/40110e33-3eae-4003-a813-99624e31c33b.s.webp"
+ },
+ {
   "id": "d5c1e6a6-529b-4536-bce4-679ed39a14d2",
   "name": "The Strait Leviathan",
   "set": "olive",
@@ -8123,6 +8487,19 @@
   "own": true,
   "file": "print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.webp",
   "tile": "print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.s.webp"
+ },
+ {
+  "id": "86f938db-e3e2-4c98-b697-d975f457acae",
+  "name": "The Tomb's Interest",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Event",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/86f938db-e3e2-4c98-b697-d975f457acae.webp",
+  "tile": "print/saffron/86f938db-e3e2-4c98-b697-d975f457acae.s.webp"
  },
  {
   "id": "edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42",
@@ -8177,6 +8554,19 @@
   "tile": "print/olive/1b189216-c26c-4efd-9a34-74b585f52310.s.webp"
  },
  {
+  "id": "0977e240-9b73-40ae-b823-a605cdcc3ccd",
+  "name": "The Ushabti of the Long Service",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/0977e240-9b73-40ae-b823-a605cdcc3ccd.webp",
+  "tile": "print/saffron/0977e240-9b73-40ae-b823-a605cdcc3ccd.s.webp"
+ },
+ {
   "id": "ac479e48-4922-4a0d-a8c0-1d7391734600",
   "name": "The Valley of Echoes",
   "set": "olive",
@@ -8201,6 +8591,45 @@
   "own": true,
   "file": "print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp",
   "tile": "print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.s.webp"
+ },
+ {
+  "id": "e1954798-e724-4315-a073-ff4aa7295893",
+  "name": "The Vizier of the Two Lands",
+  "set": "saffron",
+  "faction": "empire",
+  "type": "Creature — Human",
+  "cost": 5,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/e1954798-e724-4315-a073-ff4aa7295893.webp",
+  "tile": "print/saffron/e1954798-e724-4315-a073-ff4aa7295893.s.webp"
+ },
+ {
+  "id": "ee2de31d-e922-4317-9343-af1699cb8934",
+  "name": "The War Chest of the Two Lands",
+  "set": "saffron",
+  "faction": "none",
+  "type": "Relic",
+  "cost": 2,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/ee2de31d-e922-4317-9343-af1699cb8934.webp",
+  "tile": "print/saffron/ee2de31d-e922-4317-9343-af1699cb8934.s.webp"
+ },
+ {
+  "id": "7672211c-e60c-4191-9578-b7deef1b1046",
+  "name": "The Warden of the Four Jars",
+  "set": "saffron",
+  "faction": "darkLegion",
+  "type": "Creature — Ushabti",
+  "cost": 6,
+  "artist": null,
+  "artworkLicensor": null,
+  "own": true,
+  "file": "print/saffron/7672211c-e60c-4191-9578-b7deef1b1046.webp",
+  "tile": "print/saffron/7672211c-e60c-4191-9578-b7deef1b1046.s.webp"
  },
  {
   "id": "69ff78e8-10e9-4ea9-af51-6f2a16ee6107",

@@ -1,6 +1,6 @@
 # Card index
 
-709 cards, sorted by name. Each has a full face (630×880) and a tile (252×352, `.s.webp`) in `print/<set>/`.
+742 cards, sorted by name. Each has a full face (630×880) and a tile (252×352, `.s.webp`) in `print/<set>/`.
 
 | Card | Set | Faction | Type | Artist | Artwork from | File |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,8 +561,15 @@
 | The Bronze Threshold | olive | darkLegion | City | — | this project | [face](print/olive/95f57eb0-7867-466a-bfcb-871f9a071de4.webp) |
 | The Bronze Titan | olive | empire | Creature — Giant | — | this project | [face](print/olive/e8d72791-e87f-481d-af15-adc913a125e6.webp) |
 | The Bronze-Clad Fury | olive | redBanner | Creature — God | — | this project | [face](print/olive/95a0573a-de30-4a3a-a9ed-695f6d8c2966.webp) |
+| The Burning of the Stores | saffron | redBanner | Event | — | this project | [face](print/saffron/cb94892c-8b3d-46d1-b8f8-f55a6dcbf90c.webp) |
+| The Camel Raider | saffron | redBanner | Creature — Camel | — | this project | [face](print/saffron/3a3c9a13-c4dc-4305-8a50-8d7ca10d45ae.webp) |
 | The Campaign Chest | olive | none | Relic | — | this project | [face](print/olive/45ea02da-bdab-470d-aaeb-022bc3ec7d11.webp) |
+| The Caravan Toll | saffron | redBanner | Event | — | this project | [face](print/saffron/6fc9a42b-59cd-4555-bb27-b35245fcd26e.webp) |
+| The Coin Nomad | saffron | gaian | Creature — Human | — | this project | [face](print/saffron/958cc2cb-4aa0-464c-891d-805c89bb2525.webp) |
+| The Corsair of the Cataract | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/0dbd9b92-5468-4e3e-9fba-01e09490d274.webp) |
 | The Council's Verdict | vanilla | gaian | Spell | Unrealsmoker (BramastaAji / mbah baji) | wtactics.org | [face](print/vanilla/748181b3-64b4-485a-bacf-5bf47ccd89b2.webp) |
+| The Counting Servant | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/3b71fec8-a298-4d49-bbf8-608bc91bc685.webp) |
+| The Court's Deputy | saffron | darkLegion | Creature — Human | — | this project | [face](print/saffron/4f9458a9-b252-4e69-806f-035e641cbb4d.webp) |
 | The Court's Tithe | saffron | darkLegion | Spell | — | this project | [face](print/saffron/d7b47629-bbaf-4f06-b0b0-e93fd7b99c80.webp) |
 | The Crook of the Shepherd King | saffron | none | Relic — Equipment | — | this project | [face](print/saffron/c73457d8-eb84-4cc7-b3f8-3d3be9580abf.webp) |
 | The Crowned Crocodile | saffron | houseOfNobles | Creature — Crocodile | — | this project | [face](print/saffron/5089f955-679f-44a4-9b40-f5c33889944e.webp) |
@@ -570,23 +577,30 @@
 | The Decree of Conscription | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/ddf58c6d-95a9-4dc0-b4f5-5e518ac57e3b.webp) |
 | The Decree of Granaries | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/08ef76e1-1e73-43e6-8d06-1ec5dd441ed2.webp) |
 | The Decree of Masons | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/c95894e8-6211-4464-aacf-e203bb188bd0.webp) |
+| The Decree of the Two Granaries | saffron | empire | Spell — Legendary Effect | — | this project | [face](print/saffron/5035b4e3-3dd0-46ae-aa21-f03a0f79a59a.webp) |
 | The Devourer of Hearts | saffron | darkLegion | Creature — Devourer | — | this project | [face](print/saffron/d1b807fa-6e3c-4d2d-9d5e-9a00f885aa5b.webp) |
 | The Diver of the Fords | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/2636e121-9d53-441f-93c7-9ce6d9491deb.webp) |
 | The Dune Wolf | saffron | redBanner | Creature — Jackal | — | this project | [face](print/saffron/2d345c79-7fe9-4b4c-ac5b-ceba6d1e6907.webp) |
 | The Earth-Shaker | olive | houseOfNobles | Creature — God | — | this project | [face](print/olive/c76f79ea-5471-4a15-b89b-fee907fe8867.webp) |
+| The Eel of the Fords | saffron | houseOfNobles | Creature — River Eel | — | this project | [face](print/saffron/b2d1a4dd-92b9-4cd8-88a8-6361ec82cb29.webp) |
+| The Elephant of the Reeds | saffron | gaian | Creature — Elephant | — | this project | [face](print/saffron/c74f314a-0016-46d5-babc-6625cdf97341.webp) |
 | The Emperor's Peace | power-creep | empire | Spell | — | this project | [face](print/power-creep/2a79a8dd-2569-4ee4-90ee-b89223be87bf.webp) |
+| The Ferryman's Toll | saffron | houseOfNobles | Event | — | this project | [face](print/saffron/d1b02978-694f-46c6-a93c-1a7c51b4ac62.webp) |
 | The Festival City | olive | empire | City | — | this project | [face](print/olive/00d4772d-7844-4217-8948-8f384178ed1d.webp) |
 | The Fire Carrier | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/75cc9e74-2f2c-4857-8d80-26a891e1287d.webp) |
 | The Fire-Drake of the Pass | olive | redBanner | Creature — Dragon | — | this project | [face](print/olive/1bfa8ad8-f177-4251-b351-e01fa06a89f4.webp) |
 | The First Arrow | saffron | redBanner | Event | — | this project | [face](print/saffron/46ae8162-44b2-4d80-b814-fbef6d3586b4.webp) |
+| The Frog of the Inundation | saffron | gaian | Creature — Frog | — | this project | [face](print/saffron/31c08ada-d985-4550-bd80-283988e9fd58.webp) |
 | The Grave | vanilla | darkLegion | City | Stefan Keller | Stefan Keller | [face](print/vanilla/251e5e5a-30d4-4d78-9bf9-deadd9b3162b.webp) |
 | The Grave Colossus | olive | darkLegion | Creature — Shade | — | this project | [face](print/olive/45e4ebc1-fb9f-4ad9-aa1f-7c7b23a33f49.webp) |
 | The Great Pylon of the Rising Sun | saffron | empire | City | — | this project | [face](print/saffron/a11569e7-b564-4d3e-9292-ef80a2c6a893.webp) |
 | The Grey-Eyed Strategist | olive | empire | Creature — God | — | this project | [face](print/olive/cd0497ef-00a0-4bbe-9c30-7b03718954f2.webp) |
 | The Hollow Horse | olive | none | Relic | — | this project | [face](print/olive/e6dc9e5b-ec17-4239-bcea-f64231cb703a.webp) |
+| The Horn of the Red Camp | saffron | redBanner | Event | — | this project | [face](print/saffron/09dc889c-90e7-4153-830b-9f1f30027066.webp) |
 | The Iron Barracks | olive | redBanner | City | — | this project | [face](print/olive/529c1c0e-8845-4695-972f-39c2b60021b3.webp) |
 | The Iron Bed | olive | redBanner | Spell | — | this project | [face](print/olive/c9475deb-ecab-4890-8ba9-3ae1434ce079.webp) |
 | The Jar of the River | saffron | none | Relic | — | this project | [face](print/saffron/9f4ae538-b740-4bdd-b3cd-1eb3e10e1ea0.webp) |
+| The Keeper of the Flood Stores | saffron | gaian | Creature — Human | — | this project | [face](print/saffron/ed82256a-5b04-4456-befc-249006f140db.webp) |
 | The Khopesh | saffron | none | Relic — Equipment | — | this project | [face](print/saffron/dadfad54-3f88-47fd-82af-2ffc9678f906.webp) |
 | The Labyrinth of the Twelve Gates | saffron | darkLegion | City | — | this project | [face](print/saffron/9d4d687a-6131-4705-8414-919e92fce891.webp) |
 | The Lead Coin | olive | empire | Enchantment | — | this project | [face](print/olive/fb50fbc1-9777-4303-b0af-5c2a03702b14.webp) |
@@ -595,46 +609,65 @@
 | The Lotus Barge | saffron | houseOfNobles | Event | — | this project | [face](print/saffron/8228f30e-2898-441b-8c64-8313ac41c8eb.webp) |
 | The Moving Camp | saffron | redBanner | City | — | this project | [face](print/saffron/b7f4a6a8-5e3a-48ca-b109-c80b28dc6918.webp) |
 | The Narrow Strait | olive | houseOfNobles | Event | — | this project | [face](print/olive/32458756-44f5-46c8-8055-ff5981459e83.webp) |
+| The Nilometer Keeper | saffron | empire | Creature — Human | — | this project | [face](print/saffron/34faf9dd-112d-47de-96d5-cf00c47ac8dd.webp) |
 | The Oak's Purser | vanilla | houseOfNobles | Creature — Human Sailor | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/4b5cfa8e-bc47-40d9-b814-704813621fc0.webp) |
 | The Oasis of the Salt Road | saffron | gaian | City | — | this project | [face](print/saffron/d4a543e0-d954-40aa-ae46-152817c00069.webp) |
 | The Olive Grove | olive | gaian | City | — | this project | [face](print/olive/6d911926-2fb1-42ba-a525-d234b1147abb.webp) |
+| The Opening of the Mouth | saffron | darkLegion | Spell | — | this project | [face](print/saffron/a0be3d30-bb3c-4f0e-8672-355adcf96a29.webp) |
+| The Overseer of the Works | saffron | empire | Creature — Human | — | this project | [face](print/saffron/0dee61b7-42ad-4657-98ea-6c74702d4777.webp) |
+| The Ox of the Black Land | saffron | gaian | Creature — Ox | — | this project | [face](print/saffron/32656f82-f485-4b08-a4a6-c56d68bdf9ab.webp) |
 | The Papyrus Clerk | saffron | empire | Creature — Human | — | this project | [face](print/saffron/a9e6ef49-f490-4039-a5cf-3aa5c8ba0662.webp) |
+| The Pearl Ledger | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/03f67e65-218b-4112-8fc2-09e86105c242.webp) |
 | The Pearl Quay | saffron | houseOfNobles | City | — | this project | [face](print/saffron/59dddad4-7e11-4efe-9354-be93bcbfb2ed.webp) |
 | The Pharaoh Ascendant | saffron | empire | Creature — Pharaoh | — | this project | [face](print/saffron/458728ce-3bcf-48a4-894f-9434275178a3.webp) |
 | The Pharaoh's Needle | saffron | empire | City | — | this project | [face](print/saffron/5ea72a1e-7b38-4835-8360-87c0d25f75eb.webp) |
 | The Piper of the High Pastures | olive | gaian | Creature — God Satyr | — | this project | [face](print/olive/eefd8b82-ed20-450b-9bb1-3feffa7de4b6.webp) |
 | The Pool Lion | saffron | gaian | Creature — Lion | — | this project | [face](print/saffron/34ff1a4d-d8e9-4e1a-a4d3-fe0d36e810bf.webp) |
 | The Quiet Libation | olive | darkLegion | Spell | — | this project | [face](print/olive/cc40ebc9-f097-42c5-ab19-a21fb4250f44.webp) |
+| The Raider's Tithe | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/f99bbb37-75ac-469b-a3ea-dde3bfdee640.webp) |
 | The Red Brand | saffron | redBanner | Enchantment | — | this project | [face](print/saffron/62419bb4-c032-4409-bb2d-c4681880fafc.webp) |
 | The Reed Town of the Bends | saffron | houseOfNobles | City | — | this project | [face](print/saffron/0f3ca6cf-2edd-4f88-91a8-4dfd698cc301.webp) |
 | The Reef's Sting | olive | houseOfNobles | Enchantment | — | this project | [face](print/olive/f257b244-c85f-4b0a-a2c2-e5cc4118928a.webp) |
+| The Rhythm of the River | saffron | gaian | Spell — Legendary Effect | — | this project | [face](print/saffron/afd8e7f1-03db-4c21-9b81-92282b98df37.webp) |
+| The Rite of the Rich Mud | saffron | gaian | Spell — Legendary Effect | — | this project | [face](print/saffron/ba3df83f-0d7a-411b-918a-c41b4d145344.webp) |
 | The River Horse | saffron | gaian | Creature — Hippo | — | this project | [face](print/saffron/0b2b4f95-63a3-4a94-8f1c-559bfb507445.webp) |
 | The River of Forgetting | olive | darkLegion | City | — | this project | [face](print/olive/19e727a7-d945-41a7-a5de-81a129c47553.webp) |
 | The River's Push | saffron | houseOfNobles | Enchantment | — | this project | [face](print/saffron/21217e54-1243-4703-907c-78e4b4180e84.webp) |
 | The Royal Tithe | saffron | empire | Spell | — | this project | [face](print/saffron/6ae28d93-cc14-4187-8bcf-0b982c0858ce.webp) |
 | The Scarab of Khepri | saffron | none | Relic | — | this project | [face](print/saffron/b409f584-a247-4a21-afc3-c68ab08d01f9.webp) |
+| The Scout of the Salt Pass | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/38b36fad-52f7-49e4-a94c-04dade33e844.webp) |
 | The Scribe of the Great House | saffron | empire | Creature — Human | — | this project | [face](print/saffron/359901c8-f4f7-4505-8709-fd85f6580486.webp) |
+| The Scythed Chariot | saffron | redBanner | Creature — Chariot | — | this project | [face](print/saffron/025da275-44c7-48f3-bdd4-15b3cab6e631.webp) |
 | The Seat of the Vizier | saffron | empire | City | — | this project | [face](print/saffron/c90d0128-c2ea-4bd8-952e-22027254a353.webp) |
 | The Second Death | saffron | darkLegion | Enchantment | — | this project | [face](print/saffron/7fcc1cb8-49a1-4dd5-8f79-609653a34ee4.webp) |
+| The Second Harvest | saffron | gaian | Event | — | this project | [face](print/saffron/7b53ffe4-a6c8-4598-b604-972cae0e5612.webp) |
 | The Senate's Backroom | vanilla | empire | City | Emilien Rotival | Battle for Wesnoth | [face](print/vanilla/feb590af-f97c-447d-ac9a-5fc5247c40b3.webp) |
 | The Serpent Gate | saffron | empire | Creature — Idol | — | this project | [face](print/saffron/3f5534a8-8566-4469-a064-2f79d02c6014.webp) |
+| The Serpent of the Silver Bank | saffron | houseOfNobles | Creature — River Serpent | — | this project | [face](print/saffron/2be3f78f-6519-4a9b-8d39-2301a61d2e4e.webp) |
 | The Serpopard Twins | saffron | gaian | Creature — Serpopard | — | this project | [face](print/saffron/0ea450fa-e72d-49d5-9ec0-149406c890b4.webp) |
 | The Shade of the Sycamore | saffron | gaian | Enchantment | — | this project | [face](print/saffron/d0d25820-cf8f-4418-bbfd-0266f440f2d9.webp) |
 | The Sickle Moon | saffron | gaian | Event | — | this project | [face](print/saffron/85a08417-bed9-4e16-8f50-88eb8cf8f37a.webp) |
 | The Siege-Breaker | olive | redBanner | Creature — Giant | — | this project | [face](print/olive/d0f24d60-15e7-4956-9340-54caf15f7a5b.webp) |
 | The Silent Court | saffron | darkLegion | City | — | this project | [face](print/saffron/f3d74b3f-72a1-4981-96f4-3e0ea05f7801.webp) |
+| The Sistrum of the Two Banks | saffron | none | Relic | — | this project | [face](print/saffron/fe280850-85e5-4a12-ab4a-56b696fb555a.webp) |
 | The Sphinx of the Twin Horizons | saffron | empire | Creature — Sphinx | — | this project | [face](print/saffron/16cb0bdb-3ab0-4b46-99b6-a2afb220ed07.webp) |
 | The Standard of the Dawn | saffron | none | Relic | — | this project | [face](print/saffron/fe6e39af-c5c4-457a-a50e-ea6dea1e80df.webp) |
 | The Star Scribe | saffron | houseOfNobles | Creature — Human | — | this project | [face](print/saffron/33d836e4-23f5-4922-941f-9f9aeec9fd48.webp) |
 | The Star-Priest of Iunu | saffron | empire | Creature — Human | — | this project | [face](print/saffron/95d1ef53-2b2d-49a4-bfd1-db2dce20cbe1.webp) |
+| The Still Water | saffron | houseOfNobles | Spell | — | this project | [face](print/saffron/40110e33-3eae-4003-a813-99624e31c33b.webp) |
 | The Strait Leviathan | olive | houseOfNobles | Creature — Sea Monster | — | this project | [face](print/olive/d5c1e6a6-529b-4536-bce4-679ed39a14d2.webp) |
 | The Sun Barque of Ra | saffron | darkLegion | Spell | — | this project | [face](print/saffron/0540e531-9a81-4bd9-98b1-6d3deb1d4ec4.webp) |
+| The Tomb's Interest | saffron | darkLegion | Event | — | this project | [face](print/saffron/86f938db-e3e2-4c98-b697-d975f457acae.webp) |
 | The Tomb's Retinue | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/edbfc0a3-50e3-4e1b-a08f-58adcbdf0b42.webp) |
 | The Trembler's Cloak | olive | redBanner | Enchantment | — | this project | [face](print/olive/aecea24a-f44e-4b70-8528-a948109b2e7f.webp) |
 | The Undertow | olive | houseOfNobles | Enchantment | — | this project | [face](print/olive/d324b6d1-9453-4428-b345-f8455bee5ca7.webp) |
 | The Unseen King | olive | darkLegion | Creature — God | — | this project | [face](print/olive/1b189216-c26c-4efd-9a34-74b585f52310.webp) |
+| The Ushabti of the Long Service | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/0977e240-9b73-40ae-b823-a605cdcc3ccd.webp) |
 | The Valley of Echoes | olive | gaian | City | — | this project | [face](print/olive/ac479e48-4922-4a0d-a8c0-1d7391734600.webp) |
 | The Veterans of the Dunes | saffron | redBanner | Creature — Human | — | this project | [face](print/saffron/4d3068ae-cae9-4ff6-85b1-54d77638fce8.webp) |
+| The Vizier of the Two Lands | saffron | empire | Creature — Human | — | this project | [face](print/saffron/e1954798-e724-4315-a073-ff4aa7295893.webp) |
+| The War Chest of the Two Lands | saffron | none | Relic | — | this project | [face](print/saffron/ee2de31d-e922-4317-9343-af1699cb8934.webp) |
+| The Warden of the Four Jars | saffron | darkLegion | Creature — Ushabti | — | this project | [face](print/saffron/7672211c-e60c-4191-9578-b7deef1b1046.webp) |
 | The Weighing of the Heart | saffron | darkLegion | Event | — | this project | [face](print/saffron/69ff78e8-10e9-4ea9-af51-6f2a16ee6107.webp) |
 | The Whirlpool Gate | olive | houseOfNobles | City | — | this project | [face](print/olive/9e4afe2f-76ca-4a39-9543-6045c7373ef1.webp) |
 | The Windless Harbour | olive | houseOfNobles | City | — | this project | [face](print/olive/65a88d6f-b218-4974-8664-b5c779a1609a.webp) |

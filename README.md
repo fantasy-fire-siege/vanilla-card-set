@@ -2,7 +2,7 @@
 
 Printed card faces of the **Vanilla** set, its expansion **Power Creep**,
 **Olive**, a set that stands alone, and **Saffron**, another:
-709 cards across
+742 cards across
 five factions, built on the libre card game
 [Arcmage](https://arcmage.org). Everything here is free to print, to
 change and to build on.
@@ -11,8 +11,8 @@ change and to build on.
 | --- | --- | --- |
 | Vanilla | 449 | The base set: all 448 cards of Arcmage with rules texts of this project's own, and one card of its own |
 | Power Creep | 55 | An expansion played with Vanilla — the strong cards with a price: five Legendary Conquerors (creatures of two colours, whose cost needs one mana of a second faction — a *Pact*), sixteen relics, three time spells, five hate spells, and more |
-| Olive | 130 | Ancient Greece, a set that stands on its own — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the new *suppress* rule: a breach can switch the defender's city bonus off for a day (`The enemy castle's bonus is disabled today.`) — the Siege-Breaker, for good. Still growing: more waves are coming |
-| Saffron | 75 | Ancient Egypt under the Two Pharaohs — a king of the day and a king of the night who claim to be gods and are not: no god cards, only claims, beasts and relics. The set grew rules of its own: *Afterlife* (the first death each week is answered at dawn), *Tide*, *Plunder*, *Servant* and the *Decree* (a Legendary Effect in the court's words) |
+| Olive | 130 | Ancient Greece, a set that stands on its own — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the new *suppress* rule: a breach can switch the defender's city bonus off for a day (`The enemy castle's bonus is disabled today.`) — the Siege-Breaker, for good. Finished: all 130 cards |
+| Saffron | 108 | Ancient Egypt under the Two Pharaohs — a king of the day and a king of the night who claim to be gods and are not: no god cards, only claims, beasts and relics. The set grew rules of its own: *Afterlife* (the first death each week is answered at dawn), *Tide* (the river rises all week), *Plunder* (each landed hit fattens the raider), *Servant* (the clay answer for their masters) and the *Decree* (a Legendary Effect in the court's words) |
 
 Every face carries the name of its set, beside its faction's.
 
@@ -22,15 +22,10 @@ Every face carries the name of its set, beside its faction's.
 | --- | --- |
 | <a href="docs/vanilla-card-set.pdf"><img src="docs/pages/vanilla-card-set-1.png" alt="Vanilla: an open source trading card game — all 449 cards included" width="420"></a> | <a href="docs/power-creep.pdf"><img src="docs/pages/power-creep-1.png" alt="Power Creep: five Conquerors and the price of power" width="420"></a> |
 | **[Vanilla](docs/vanilla-card-set.pdf)** — two pages on what is open, how a card is made and where it comes from. | **[Power Creep](docs/power-creep.pdf)** — three pages: the Conquerors, the Pact rule, and the rest of the set. |
+| <a href="docs/olive.pdf"><img src="docs/pages/olive-1.png" alt="Olive: ancient Greece, finished — all 130 cards" width="420"></a> | <a href="docs/saffron.pdf"><img src="docs/pages/saffron-1.png" alt="Saffron: ancient Egypt, and one great river — all 108 cards" width="420"></a> |
+| **[Olive](docs/olive.pdf)** — twelve pages: how its cards are made, its five factions, and all 130 of them, finished. | **[Saffron](docs/saffron.pdf)** — ten pages: ancient Egypt under the Two Pharaohs, its keywords, and all 108 cards. |
 
-<a href="docs/olive-preview.pdf"><img src="docs/pages/olive-preview-1.png" alt="Olive: ancient Greece, a set in the making — not yet released" width="420"></a>
-
-**[Olive — a preview](docs/olive-preview.pdf)** — three pages on a set that
-was still being written when it was printed: how its cards are made, its
-five factions, and the cards that existed then. The set has grown since —
-[`print/olive/`](print/olive) now holds all 125.
-
-Every page of the three PDFs is also in [`docs/pages/`](docs/pages) as a
+Every page of the four PDFs is also in [`docs/pages/`](docs/pages) as a
 picture (PNG, 1588×2246).
 
 ## Find a card
@@ -39,7 +34,8 @@ picture (PNG, 1588×2246).
 
 - [`print/vanilla/`](print/vanilla) — the 449 cards of the base set
 - [`print/power-creep/`](print/power-creep) — the 55 cards of the expansion
-- [`print/olive/`](print/olive) — the 125 cards of Olive so far
+- [`print/olive/`](print/olive) — the 130 cards of Olive
+- [`print/saffron/`](print/saffron) — the 108 cards of Saffron
 
 A card is two files named by its id: `<id>.webp` is the full face,
 `<id>.s.webp` the small tile. To find a card by name, look it up in
@@ -56,7 +52,7 @@ defence (or a city's wall), and the artist and licence credit.
 
 | Path | What it holds |
 | --- | --- |
-| `print/<set>/<id>.webp` | The full card face, 630×880 — `<set>` is `vanilla`, `power-creep` or `olive` |
+| `print/<set>/<id>.webp` | The full card face, 630×880 — `<set>` is `vanilla`, `power-creep`, `olive` or `saffron` |
 | `print/<set>/<id>.s.webp` | The small tile, 252×352 |
 | `print/manifest.json` | A hash per card, used to tell which faces are out of date |
 | `cards.json`, `CARDS.md` | The card index: every card's id, name, set, faction, type, cost, artist and artwork source, and where its face is |
@@ -67,7 +63,7 @@ defence (or a city's wall), and the artist and licence credit.
 | `game.ts` | The game definition the pipeline reads: the set, the factions, the face, the designer's brief and the gate |
 | `proposals/` | Where new card designs land for review |
 | `docs/vanilla-table-rules.pdf` | A rule set for playing the cards at a table — a first draft |
-| `docs/vanilla-card-set.pdf`, `docs/power-creep.pdf`, `docs/olive-preview.pdf` | The sets on paper |
+| `docs/vanilla-card-set.pdf`, `docs/power-creep.pdf`, `docs/olive.pdf`, `docs/saffron.pdf` | The sets on paper |
 | `docs/pages/` | Every page of the PDFs as a picture (PNG, 1588×2246) |
 
 The whole `print` folder — every set — is also attached to each release as
@@ -213,9 +209,9 @@ edits those files directly is read as a proposal, not merged as it is.
 - **Rules texts** are this project's own, written in a small strict
   vocabulary that a rules engine reads directly. They replace the Arcmage
   rules prose.
-- **181 cards are this project's own** and are not Arcmage cards:
-  Reinforcements in Vanilla, all 55 of Power Creep and all 125 of Olive. In
-  `cards.json` they carry `"own": true`.
+- **294 cards are this project's own** and are not Arcmage cards:
+  Reinforcements in Vanilla, all 55 of Power Creep, all 130 of Olive and
+  all 108 of Saffron. In `cards.json` they carry `"own": true`.
 - **The faces** are printed with
   [card-pipeline](https://github.com/addiinnocent/card-pipeline).
 

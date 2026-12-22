@@ -52,9 +52,10 @@
  * PURE TypeScript. No DB, no clock, no platform imports.
  */
 
-import { type Faction, payCards } from './core.js';
+import { type Faction, FACTIONS, payCards } from './core.js';
 import {
   SIEGE_BATTLEFIELD,
+  SIEGE_EVERY_FACTION,
   SIEGE_FACTION_LABEL,
   SIEGE_LEGENDARY,
   isSiegeLasting,
@@ -2146,6 +2147,12 @@ export function resolveSiegeDay(
         return;
       case 'mana': {
         const pool = pools.get(actor)!;
+        if (effect.faction === SIEGE_EVERY_FACTION) {
+          // a coin of every colour in one hand
+          for (const colour of FACTIONS) pool.set(colour, (pool.get(colour) ?? 0) + effect.amount);
+          emit('strengthened', siegeEffectSummary(effect));
+          return;
+        }
         const colour = siegeManaColour(effect.faction, state.cityFaction);
         pool.set(colour, (pool.get(colour) ?? 0) + effect.amount);
         emit('strengthened', siegeEffectSummary(effect));
