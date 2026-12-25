@@ -68,7 +68,7 @@ defence (or a city's wall), and the artist and licence credit.
 | `rules/` | The rules reader: the card script and the engine that says whether a card is playable |
 | `game.ts` | The game definition the pipeline reads: the set, the factions, the face, the designer's brief and the gate |
 | `proposals/` | Where new card designs land for review |
-| `docs/vanilla-table-rules.pdf` | A rule set for playing the cards at a table — a first draft |
+| `docs/table-rules.pdf` | The duel — the 1v1 rule set for playing the cards at a table, all five sets (`docs/table-rules.html` is its source) |
 | `docs/vanilla-card-set.pdf`, `docs/power-creep.pdf` | The base sets on paper — the standalone sets keep their PDFs in their repositories |
 | `docs/pages/` | Every page of the PDFs as a picture (PNG, 1588×2246) |
 
@@ -77,16 +77,21 @@ one download, `print.zip`.
 
 ## Play at a table
 
-[`docs/vanilla-table-rules.pdf`](docs/vanilla-table-rules.pdf) is a rule set
-for two players with printed cards: each player has one city, the city is
-their life total and gives their mana — one more every turn — and creatures
-attack the other city while the other side blocks. The PDF also shows what
-changed from the official [Arcmage rules](https://arcmage.org/rules/) and
-how to read the words printed on the faces.
+The **duel** — [`docs/table-rules.pdf`](docs/table-rules.pdf) — is the 1v1
+rule set for two players with printed cards, all five sets: each player has
+one city, the city is their life total and gives their mana — one more every
+turn — your creatures attack the other city while the other side blocks, and
+the first wall at 0 loses. The PDF carries the deck-building rules per set,
+the twenty keywords, and every set mechanic on the cards (pact, suppress,
+afterlife, tide, plunder, servant, flow, multicast, decrees). It also shows
+what changed from the official [Arcmage rules](https://arcmage.org/rules/)
+and how to read the words printed on the faces.
 
-It is **draft 0.1 and has not been playtested**: the deck size, the hand
+It is **draft 0.2 and has not been playtested**: the deck size, the hand
 size and the mana cap are first guesses. If you play it, open an issue and
-say what broke.
+say what broke. Every page is also a picture in
+[`docs/pages/`](docs/pages) (table-rules-1 … 5), and the source of the
+document is [`docs/table-rules.html`](docs/table-rules.html).
 
 ## Make cards
 
