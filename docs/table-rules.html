@@ -163,15 +163,13 @@
       <tr><td>the attacker &middot; attackers</td><td class="wide">On a card you cast: the other player, and the other player's creatures. ("Attackers get -1/-1 today." weakens their whole row.)</td></tr>
       <tr><td>the defender's turn</td><td class="wide">The other player's next turn.</td></tr>
       <tr><td>the battlefield's faction</td><td class="wide">The faction of the city under attack this turn — in your turn, the other player's city.</td></tr>
-      <tr><td>freeze</td><td class="wide">Turn the creature sideways: it neither attacks nor blocks today.</td></tr>
       <tr><td>hits the castle (now)</td><td class="wide">It deals its attack straight to the enemy wall. It cannot be blocked.</td></tr>
       <tr><td>sideboard</td><td class="wide">Your deck. "Put three cards from your sideboard into your hand" — draw three.</td></tr>
-      <tr><td>neutralise</td><td class="wide">The card is paid, has no effect and goes to the discard pile.</td></tr>
-      <tr><td>flicker</td><td class="wide">The creature is cast but does not enter play: it stands up at its owner's next dawn, paid, without its Arrival and without attacking that day.</td></tr>
       <tr><td>token</td><td class="wide">Use the printed token card, or any placeholder. A token that dies ceases to exist.</td></tr>
       <tr><td>Arrival &middot; Fallen &middot; Wounded &middot; Breach</td><td class="wide">When the creature comes into play &middot; when it dies &middot; when it is dealt damage and lives &middot; each time its attack reaches a wall.</td></tr>
       <tr><td>Once &middot; Use &middot; Sacrifice &middot; Sacrifice another creature:</td><td class="wide">One time in the game &middot; once a turn, and the creature turns sideways &middot; the creature dies for it &middot; another of your creatures dies for it.</td></tr>
       <tr><td>Enchanted creature &middot; Bearer</td><td class="wide">The enchantment's lines hold for as long as that creature stands &middot; the equipment's bearer; it moves for free, once a turn, when the bearer dies.</td></tr>
+      <tr><td>freeze &middot; neutralise &middot; flicker</td><td class="wide">On page 4, with every keyword — the defender's answers each carry their rule.</td></tr>
       <tr><td>Legendary Effect &middot; Decree</td><td class="wide">Lasts the whole game. You have ONE in force at a time; casting a new one replaces it.</td></tr>
     </table>
   </div>
@@ -185,35 +183,81 @@
 <!-- page 4 — the twenty keywords -->
 <section class="page">
   <div class="brand"><img src="../card-back.png" alt=""><span>THE TABLE RULES</span></div>
-  <h2>The twenty keywords</h2>
-  <p class="body" style="margin-bottom: 32px;">As printed on the faces, with what follows at the table — the engine plays the same list.</p>
-  <div class="box">
-    <div class="cols">
-      <div>
-        <p class="kw"><b>Flying</b> — cannot be frozen.</p>
-        <p class="kw"><b>Ranged</b> — a spell that targets it costs 1 more.</p>
-        <p class="kw"><b>Deadly</b> — when a spell kills it, it deals its attack to the enemy wall.</p>
-        <p class="kw"><b>Overrun</b> — its attack cannot be reduced.</p>
-        <p class="kw"><b>Focussed strike</b> — its damage to the wall cannot be prevented.</p>
-        <p class="kw"><b>Dual attack</b> — the turn it arrives, it hits the enemy wall at once, double — and does not attack again that turn.</p>
-        <p class="kw"><b>Charge</b> — it only attacks together with another creature.</p>
-        <p class="kw"><b>Fatigue</b> — it does not attack the turn it arrives.</p>
-        <p class="kw"><b>Swarm</b> — +1/+0 for each other creature you have.</p>
-        <p class="kw"><b>Shifting</b> — arrives as X/X; roll a die, 1 to 4.</p>
+  <!-- keywords:start -->
+      <h2>The keywords</h2>
+      <p class="body" style="margin-bottom: 32px;">As printed on the faces, with what follows at the table — the engine plays the same list.</p>
+      <div class="box">
+        <p class="cap">THE ATTACKER’S KEYWORDS</p>
+        <p class="body" style="margin-bottom: 16px;">On the creatures.</p>
+        <div class="cols">
+          <div>
+          <p class="kw"><b>Flying</b> — cannot be frozen.</p>
+          <p class="kw"><b>Ranged</b> — a spell that targets it costs 1 more.</p>
+          <p class="kw"><b>Deadly</b> — when a spell kills it, it deals its attack to the enemy wall.</p>
+          <p class="kw"><b>Overrun</b> — its attack cannot be reduced.</p>
+          <p class="kw"><b>Focussed strike</b> — its damage to the wall cannot be prevented.</p>
+          <p class="kw"><b>Dual attack</b> — the turn it arrives, it hits the enemy wall at once, double — and does not attack again that turn.</p>
+          <p class="kw"><b>Charge</b> — it only attacks together with another creature.</p>
+          <p class="kw"><b>Fatigue</b> — it does not attack the turn it arrives.</p>
+          <p class="kw"><b>Swarm</b> — +1/+0 for each other creature you have.</p>
+          <p class="kw"><b>Shifting</b> — arrives as X/X; roll a die, 1 to 4.</p>
+          </div>
+          <div>
+          <p class="kw"><b>Sanctuary</b> — on the day it arrives and the day after, enemy spells cannot target it.</p>
+          <p class="kw"><b>Infiltrate</b> — a city's own text does not stop it.</p>
+          <p class="kw"><b>Bodyguard</b> — while it stands, enemy spells can only target creatures with bodyguard.</p>
+          <p class="kw"><b>Indestructible</b> — damage and "destroy" do nothing to it.</p>
+          <p class="kw"><b>Unstoppable</b> — cannot be neutralised.</p>
+          <p class="kw"><b>Afterlife</b> — the first time it dies this game, it stands up at its owner’s next dawn.</p>
+          <p class="kw"><b>Tide</b> — at each dawn, +1/+0.</p>
+          <p class="kw"><b>Plunder</b> — each time its attack reaches a wall, +1/+0 for good.</p>
+          <p class="kw"><b>Servant</b> — the first time one of its owner’s other creatures is destroyed in a turn, it dies instead.</p>
+          <p class="kw"><b>Flow</b> — +1/+1 whenever its owner casts a noncreature spell.</p>
+          </div>
+        </div>
       </div>
-      <div>
-        <p class="kw"><b>Sanctuary</b> — on the day it arrives and the day after, enemy spells cannot target it.</p>
-        <p class="kw"><b>Infiltrate</b> — a city's own text does not stop it.</p>
-        <p class="kw"><b>Bodyguard</b> — while it stands, enemy spells can only target creatures with bodyguard.</p>
-        <p class="kw"><b>Indestructible</b> — damage and "destroy" do nothing to it.</p>
-        <p class="kw"><b>Uncounterable</b> — cannot be neutralised or flickered.</p>
-        <p class="kw"><b>Afterlife</b> — the first time it dies this game, it stands up at its owner's next dawn.</p>
-        <p class="kw"><b>Tide</b> — at each dawn, +1/+0.</p>
-        <p class="kw"><b>Plunder</b> — each time its attack reaches a wall, +1/+0 for good.</p>
-        <p class="kw"><b>Servant</b> — the first time one of its owner's other creatures is destroyed in a turn, it dies instead.</p>
-        <p class="kw"><b>Flow</b> — +1/+1 whenever its owner casts a noncreature spell.</p>
+      <div class="box">
+        <p class="cap">THE DEFENDER’S KEYWORDS</p>
+        <p class="body" style="margin-bottom: 16px;">On the defender’s spells — the line names it; the rule is known.</p>
+        <div class="cols">
+          <div>
+          <p class="kw"><b>Destroy</b> — it dies outright, counters and all.</p>
+          <p class="kw"><b>Edict</b> — no target — the weakest enemy creature simply dies.</p>
+          <p class="kw"><b>Freeze</b> — it does not attack this turn. Flying answers it.</p>
+          <p class="kw"><b>Dampen</b> — it has no keywords this turn — indestructible can be killed, a flyer frozen, deadly fires no more.</p>
+          <p class="kw"><b>Bounce</b> — it goes back to its owner’s hand — its counters are lost, a token is gone for good.</p>
+          <p class="kw"><b>Weaken</b> — smaller until the turn ends — dead at 0 defence.</p>
+          <p class="kw"><b>Rout</b> — every attacker is smaller until the turn ends.</p>
+          <p class="kw"><b>Curse</b> — smaller for good, while the enchantment stays.</p>
+          <p class="kw"><b>Bind</b> — it cannot attack, while the enchantment stays.</p>
+          </div>
+          <div>
+          <p class="kw"><b>Peace</b> — no creature deals damage to your wall this turn.</p>
+          <p class="kw"><b>Palisade</b> — creatures with attack N or less deal no damage this turn — a pump gets a small one through.</p>
+          <p class="kw"><b>Ward</b> — the first N damage your wall takes this turn is prevented.</p>
+          <p class="kw"><b>Rampart</b> — your wall takes at most N damage this turn.</p>
+          <p class="kw"><b>Wall</b> — your wall rises, for good.</p>
+          <p class="kw"><b>Wipe</b> — every creature that stood there last turn dies.</p>
+          <p class="kw"><b>Blast</b> — N damage to every creature that stood there last turn.</p>
+          <p class="kw"><b>Flicker</b> — it waits: the next creature they cast is taken out and stands up next turn.</p>
+          </div>
+        </div>
       </div>
-    </div>
+      <div class="box">
+        <p class="cap">BOTH ROLES</p>
+        <p class="body" style="margin-bottom: 16px;">The answers either side may cast.</p>
+        <div class="cols">
+          <div>
+          <p class="kw"><b>Bolt</b> — a wound heals at the end of the turn; at 0 defence it dies. The big ones walk through it.</p>
+          <p class="kw"><b>Neutralise</b> — it waits, armed and seen, all week: the first cast of that kind with cost X or less is paid, spent and does nothing.</p>
+          </div>
+          <div>
+          <p class="kw"><b>Break</b> — every enchantment the opponent put on a creature is destroyed.</p>
+          </div>
+        </div>
+      </div>
+      <!-- keywords:end -->
+
   </div>
 
   <div class="note" style="margin-top: 20px;">

@@ -10,9 +10,14 @@
   },
   "scripts": {
     "render": "card-pipeline render --game game.ts",
-    "design": "card-pipeline design --game game.ts"
+    "design": "card-pipeline design --game game.ts",
+    "test": "tsx --test test/*.test.mjs"
   },
   "dependencies": {
-    "card-pipeline": "github:addiinnocent/card-pipeline"
+    "card-pipeline": "github:addiinnocent/card-pipeline",
+    "ffs-rules": "github:fantasy-fire-siege/ffs-rules"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3"
   }
 }

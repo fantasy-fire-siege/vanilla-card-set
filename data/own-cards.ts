@@ -14,7 +14,7 @@
  * The credit lines are printed as given — an own artwork carries no
  * Arcmage licence.
  */
-import type { Rarity } from '../rules/index.js';
+import type { Rarity } from 'ffs-rules';
 import type { ArcmageSnapshotCard } from './arcmage-cards.js';
 
 /** An own card names its rarity — Arcmage cards derive theirs from the

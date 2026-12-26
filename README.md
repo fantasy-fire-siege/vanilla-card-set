@@ -65,7 +65,7 @@ defence (or a city's wall), and the artist and licence credit.
 | `art/` | The artwork of each card, without the frame |
 | `backdrops/` | The parchment behind cut-out artwork, one per faction |
 | `data/` | The card data: the Arcmage snapshot, this project's rules texts, its own cards, and the sets |
-| `rules/` | The rules reader: the card script and the engine that says whether a card is playable |
+| `test/` | The checks: the book names exactly the keywords and answers the engine plays |
 | `game.ts` | The game definition the pipeline reads: the set, the factions, the face, the designer's brief and the gate |
 | `proposals/` | Where new card designs land for review |
 | `docs/table-rules.pdf` | The duel — the 1v1 rule set for playing the cards at a table, all five sets (`docs/table-rules.html` is its source) |
@@ -82,7 +82,7 @@ rule set for two players with printed cards, all five sets: each player has
 one city, the city is their life total and gives their mana — one more every
 turn — your creatures attack the other city while the other side blocks, and
 the first wall at 0 loses. The PDF carries the deck-building rules per set,
-the twenty keywords, and every set mechanic on the cards (pact, suppress,
+every keyword — the attacker's, the defender's, the shared ones — and every set mechanic on the cards (pact, suppress,
 afterlife, tide, plunder, servant, flow, multicast, decrees). It also shows
 what changed from the official [Arcmage rules](https://arcmage.org/rules/)
 and how to read the words printed on the faces.
@@ -197,7 +197,7 @@ npm run design -- --card "Mounted Eagle" --dry-run
 ### What the rules reader checks
 
 Every proposed text is read by the same code the game uses to play its
-cards (`rules/`). A text it cannot play is rejected and sent back to the
+cards (the `ffs-rules` package). A text it cannot play is rejected and sent back to the
 model with the reason, at most twice. What you get to choose from is marked
 `ok`, `ok, check` (playable, but look twice at its strength) or `REJECTED`.
 
@@ -208,8 +208,9 @@ it. To suggest a card, open an issue or a pull request with the proposal
 file, the picture, and where the picture comes from (the artist and
 licence, or that it is AI-generated). That credit is printed on the card.
 
-The card data (`data/`), the rules reader (`rules/`) and `game.ts` are
-copies: they are exported from the game this set belongs to. Accepted
+The card data (`data/`) and `game.ts` are copies: they are exported from
+the game this set belongs to (the rules reader is the `ffs-rules`
+package, and the keyword page of the table rules is generated from it). Accepted
 cards are added there and exported here again, so a pull request that
 edits those files directly is read as a proposal, not merged as it is.
 
@@ -233,7 +234,7 @@ The card faces are derivative works of Arcmage content and are shared under
 `LICENSE`. If you use them, credit Arcmage and the artist named on the card,
 and share what you make under the same licence.
 
-The code in `rules/` and `game.ts` is MIT licensed — see `LICENSE-CODE`.
+The code in `game.ts` and the card data is MIT licensed — see `LICENSE-CODE`.
 
 The table rules and the PDFs in `docs/` are shared under CC BY-SA 4.0 as
 well.

@@ -28,7 +28,7 @@ import {
   siegeTextLines,
   type Faction,
   type SiegeCard,
-} from './rules/index.js';
+} from 'ffs-rules';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)));
 const assets = root;
