@@ -2,7 +2,7 @@
 
 Printed card faces of the **Vanilla** set — all 448 cards of the libre
 card game [Arcmage](https://arcmage.org) with rules texts of this
-project's own — and its expansion **Power Creep**: 504 cards, free to
+project's own — and its expansion **Power Creep**: 505 cards, free to
 print, to change and to build on.
 
 The sets that stand alone grew into repositories of their own — each
@@ -11,10 +11,10 @@ with its card data, artwork, printed faces, preview PDF and its own CI:
 | Set | Cards | Repository |
 | --- | --- | --- |
 | Vanilla | 449 | **this repository** — the base set, and the home of the open network of card games |
-| Power Creep | 55 | **this repository** — the strong cards with a price: five Legendary Conquerors (creatures of two colours, whose cost needs one mana of a second faction — a *Pact*), sixteen relics, three time spells, five hate spells, and more |
-| [Olive](https://github.com/fantasy-fire-siege/olive-card-set) | 130 | ancient Greece, a set that stands alone — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the new *suppress* rule |
+| Power Creep | 56 | **this repository** — the strong cards with a price: five Legendary Conquerors (creatures of two colours, whose cost needs one mana of a second faction — a *Pact*), sixteen relics, three time spells, five hate spells, and more |
+| [Olive](https://github.com/fantasy-fire-siege/olive-card-set) | 141 | ancient Greece, a set that stands alone — not one Arcmage card in it. Two cities and a god per faction, each faction answering in its own way, and the *trap*: a `Neutralise` line that waits in play, armed and seen, all week |
 | [Saffron](https://github.com/fantasy-fire-siege/saffron-card-set) | 152 | ancient Egypt under the Two Pharaohs — a king of the day and a king of the night who claim to be gods and are not. Its own rules: *Afterlife*, *Tide*, *Plunder*, *Servant* and the *Decree* |
-| [Laurel](https://github.com/fantasy-fire-siege/laurel-card-set) | 79 | Rome under the Empty Throne: the senate keeps procedure, the legions march, a second Rome drowns beneath the harbour, and the dead legions keep their roll |
+| [Laurel](https://github.com/fantasy-fire-siege/laurel-card-set) | 142 | Rome under the Empty Throne: the senate keeps procedure, the legions march, a second Rome drowns beneath the harbour, and the dead legions keep their roll |
 | Yours? | — | [set-template](https://github.com/fantasy-fire-siege/set-template) — fork it, rename it, add cards: a set is a self-contained folder any game on the base can play |
 
 Every face carries the name of its set, beside its faction's.
@@ -25,9 +25,9 @@ Every face carries the name of its set, beside its faction's.
 | --- | --- |
 | <a href="docs/vanilla-card-set.pdf"><img src="docs/pages/vanilla-card-set-1.png?v=2" alt="Vanilla: an open source trading card game — all 449 cards included" width="420"></a> | <a href="docs/power-creep.pdf"><img src="docs/pages/power-creep-1.png?v=2" alt="Power Creep: five Conquerors and the price of power" width="420"></a> |
 | **[Vanilla](docs/vanilla-card-set.pdf)** — two pages on what is open, how a card is made and where it comes from. | **[Power Creep](docs/power-creep.pdf)** — three pages: the Conquerors, the Pact rule, and the rest of the set. |
-| <a href="https://github.com/fantasy-fire-siege/olive-card-set/blob/main/docs/olive.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/olive-card-set/main/docs/pages/olive-1.jpg?v=2" alt="Olive: ancient Greece, finished — all 130 cards" width="420"></a> | <a href="https://github.com/fantasy-fire-siege/saffron-card-set/blob/main/docs/saffron.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/saffron-card-set/main/docs/pages/saffron-1.jpg?v=2" alt="Saffron: ancient Egypt, one great river — all 152 cards" width="420"></a> |
-| **[Olive — the PDF in its repository](https://github.com/fantasy-fire-siege/olive-card-set/blob/main/docs/olive.pdf)** — twelve pages, all 130 cards. | **[Saffron — the PDF in its repository](https://github.com/fantasy-fire-siege/saffron-card-set/blob/main/docs/saffron.pdf)** — fourteen pages, all 152 cards. |
-| <a href="https://github.com/fantasy-fire-siege/laurel-card-set/blob/main/docs/laurel.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/laurel-card-set/main/docs/pages/laurel-1.jpg?v=2" alt="Laurel: Rome, and the Empty Throne — all 79 cards" width="420"></a> | **[Laurel — the PDF in its repository](https://github.com/fantasy-fire-siege/laurel-card-set/blob/main/docs/laurel.pdf)** — eight pages, all 79 cards. Each set's README carries the page pictures beside the PDF. |
+| <a href="https://github.com/fantasy-fire-siege/olive-card-set/blob/main/docs/olive.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/olive-card-set/main/docs/pages/olive-1.jpg?v=2" alt="Olive: ancient Greece, finished — all 141 cards" width="420"></a> | <a href="https://github.com/fantasy-fire-siege/saffron-card-set/blob/main/docs/saffron.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/saffron-card-set/main/docs/pages/saffron-1.jpg?v=2" alt="Saffron: ancient Egypt, one great river — all 152 cards" width="420"></a> |
+| **[Olive — the PDF in its repository](https://github.com/fantasy-fire-siege/olive-card-set/blob/main/docs/olive.pdf)** — thirteen pages, all 141 cards. | **[Saffron — the PDF in its repository](https://github.com/fantasy-fire-siege/saffron-card-set/blob/main/docs/saffron.pdf)** — fourteen pages, all 152 cards. Each set's README carries the page pictures beside the PDF. |
+| <a href="https://github.com/fantasy-fire-siege/laurel-card-set/blob/main/docs/laurel.pdf"><img src="https://raw.githubusercontent.com/fantasy-fire-siege/laurel-card-set/main/docs/pages/laurel-1.jpg?v=2" alt="Laurel: Rome, and the Empty Throne — all 142 cards" width="420"></a> | **[Laurel — the PDF in its repository](https://github.com/fantasy-fire-siege/laurel-card-set/blob/main/docs/laurel.pdf)** — thirteen pages, all 142 cards. Each set's README carries the page pictures beside the PDF. |
 
 Every page of the two base PDFs is also in [`docs/pages/`](docs/pages) as a
 picture (PNG, 1588×2246). Olive, Saffron and Laurel's pages live beside
